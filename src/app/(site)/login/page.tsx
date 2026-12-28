@@ -4,6 +4,7 @@ import { DevSignIn } from "@/components/DevSignIn";
 import { MagicLinkForm } from "@/components/MagicLinkForm";
 import { getSession } from "@/lib/auth";
 import { safeNext } from "@/lib/format";
+import { googleSignInEnabled } from "@/lib/providers";
 
 export default async function LoginPage({ searchParams }: PageProps<"/login">) {
   const params = await searchParams;
@@ -11,6 +12,8 @@ export default async function LoginPage({ searchParams }: PageProps<"/login">) {
   const error = typeof params.error === "string" ? params.error : null;
   const { user } = await getSession();
   if (user) redirect(next === "/" ? "/account" : next);
+
+  const google = await googleSignInEnabled();
 
   return (
     <section className="login">
@@ -20,13 +23,17 @@ export default async function LoginPage({ searchParams }: PageProps<"/login">) {
       <div className="panel">
         {error && <div className="notice">{error}</div>}
         <MagicLinkForm action={sendDinerMagicLink} label="Email address" next={next} destination="account" />
-        <p style={{ textAlign: "center" }}>or</p>
-        <form action={signInWithGoogle}>
-          <input type="hidden" name="next" value={next} />
-          <button className="outline" style={{ width: "100%" }}>
-            <span className="google-icon">G</span> &nbsp; Continue with Google
-          </button>
-        </form>
+        {google && (
+          <>
+            <p style={{ textAlign: "center" }}>or</p>
+            <form action={signInWithGoogle}>
+              <input type="hidden" name="next" value={next} />
+              <button className="outline" style={{ width: "100%" }}>
+                <span className="google-icon">G</span> &nbsp; Continue with Google
+              </button>
+            </form>
+          </>
+        )}
         <p style={{ fontSize: 12 }}>
           Restaurant teams: use the <a href="/business" style={{ textDecoration: "underline" }}>Business workspace</a> with the email address
           registered by your ESR admin.

@@ -2,6 +2,7 @@
 
 import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
+import { googleSignInEnabled } from "@/lib/providers";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { safeNext, siteUrl } from "@/lib/format";
 import type { ActionResult } from "@/lib/types";
@@ -30,6 +31,9 @@ export async function sendDinerMagicLink(_: ActionResult | null, form: FormData)
 /** Diner sign-in with Google. */
 export async function signInWithGoogle(form: FormData) {
   const next = safeNext(String(form.get("next") || ""), "/");
+  if (!(await googleSignInEnabled())) {
+    redirect(`/login?error=${encodeURIComponent("Google sign-in isn’t available yet. Use an email link instead.")}`);
+  }
   const supabase = await createClient();
   const { data, error } = await supabase.auth.signInWithOAuth({
     provider: "google",
