@@ -1,0 +1,1324 @@
+{
+ "0": {
+  "i": 0,
+  "conf": "none"
+ },
+ "1": {
+  "i": 1,
+  "conf": "none"
+ },
+ "2": {
+  "i": 2,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Gulberg",
+  "address": "AFOHS Club, PAF Falcon Complex, Gulberg III, Lahore",
+  "website": "https://afohsclub.pk",
+  "src": "wanderlog/leadstal"
+ },
+ "3": {
+  "i": 3,
+  "conf": "none"
+ },
+ "4": {
+  "i": 4,
+  "conf": "none"
+ },
+ "5": {
+  "i": 5,
+  "conf": "none"
+ },
+ "6": {
+  "i": 6,
+  "conf": "none",
+  "note": "Registry has 'Al Faisal Foods' at Qaddafi Stadium but CSV says Valencia Town; not merged"
+ },
+ "7": {
+  "i": 7,
+  "conf": "none"
+ },
+ "8": {
+  "i": 8,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "Gulberg",
+  "src": "foodpanda listing 'Al Khan Heritage - Gulberg'"
+ },
+ "9": {
+  "i": 9,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Johar Town",
+  "address": "52-GCP, Khayaban-e-Firdousi, Johar Town, Lahore",
+  "src": "trip.com"
+ },
+ "10": {
+  "i": 10,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "Gulberg",
+  "website": "https://alkhan.com.pk",
+  "src": "alkhan.com.pk"
+ },
+ "11": {
+  "i": 11,
+  "conf": "none"
+ },
+ "12": {
+  "i": 12,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "DHA Phase 6 (Raya)",
+  "address": "CP-005, Fairways Commercial, DHA Phase 6 (Raya), Lahore",
+  "src": "MCB Islamic Bank outlet list"
+ },
+ "13": {
+  "i": 13,
+  "conf": "none"
+ },
+ "14": {
+  "i": 14,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "DHA Phase 6 (Raya)",
+  "src": "MCB Islamic Bank outlet list"
+ },
+ "15": {
+  "i": 15,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Johar Town",
+  "address": "910-R1, Johar Town, Lahore",
+  "phone": "0304 4632878",
+  "src": "blogpakistan.pk iftar list (2024)"
+ },
+ "16": {
+  "i": 16,
+  "conf": "none"
+ },
+ "17": {
+  "i": 17,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Bahria Town",
+  "address": "Bahria Golf & Country Club, Bahria Town, Lahore",
+  "src": "menupoint/wanderlog"
+ },
+ "18": {
+  "i": 18,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "Chauburji",
+  "src": "foodpanda 'Bannu Beef Pulao - Turab Foods - Chuburji'"
+ },
+ "20": {
+  "i": 20,
+  "conf": "none"
+ },
+ "21": {
+  "i": 21,
+  "conf": "none"
+ },
+ "22": {
+  "i": 22,
+  "conf": "none"
+ },
+ "24": {
+  "i": 24,
+  "conf": "none"
+ },
+ "25": {
+  "i": 25,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Gulberg III",
+  "address": "Square One, 110-B/III MM Alam Road, Gulberg III, Lahore",
+  "phone": "+92 42 38028888",
+  "src": "bestwestern.com / booking.com"
+ },
+ "26": {
+  "i": 26,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Walled City (Delhi Gate)",
+  "address": "Gali Surjan Singh, Delhi Gate, Walled City, Lahore",
+  "src": "Arab News"
+ },
+ "27": {
+  "i": 27,
+  "conf": "none"
+ },
+ "28": {
+  "i": 28,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "Walton Road",
+  "src": "locallylahore.com"
+ },
+ "29": {
+  "i": 29,
+  "conf": "none"
+ },
+ "31": {
+  "i": 31,
+  "conf": "none"
+ },
+ "32": {
+  "i": 32,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Gulberg",
+  "address": "94-D Main Boulevard, Gulberg, Lahore",
+  "src": "blinkco.io (also Lake City branch on foodpanda)"
+ },
+ "34": {
+  "i": 34,
+  "conf": "none"
+ },
+ "36": {
+  "i": 36,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "DHA Phase 3",
+  "address": "257-Y Block, Commercial, DHA Phase 3, Lahore",
+  "src": "foodpanda 'Burning Brownie - DHA'"
+ },
+ "37": {
+  "i": 37,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "Faisal Town (Moon Market)",
+  "src": "CSV"
+ },
+ "38": {
+  "i": 38,
+  "conf": "none",
+  "note": "Possibly 'Butt Sweets & Bakers' chain; not confirmed"
+ },
+ "40": {
+  "i": 40,
+  "conf": "none"
+ },
+ "41": {
+  "i": 41,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Gulberg III",
+  "address": "Main Boulevard, Block D-1, Gulberg III, Lahore",
+  "phone": "042 35785383",
+  "src": "siddysays.com"
+ },
+ "42": {
+  "i": 42,
+  "conf": "none"
+ },
+ "43": {
+  "i": 43,
+  "conf": "none"
+ },
+ "44": {
+  "i": 44,
+  "conf": "none"
+ },
+ "45": {
+  "i": 45,
+  "conf": "none"
+ },
+ "46": {
+  "i": 46,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Gulberg II",
+  "address": "118-P, MM Alam Road, Gulberg II, Lahore",
+  "src": "leadstal / travelpal (CSV mentioned Raiwind; not found there)"
+ },
+ "47": {
+  "i": 47,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Johar Town",
+  "address": "76 G-II, Canal Bank Road, Johar Town, Lahore",
+  "phone": "042 35301898",
+  "lat": 31.4769,
+  "lng": 74.271,
+  "src": "restaurant iftar menu (slideshare)"
+ },
+ "48": {
+  "i": 48,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "DHA Phase 5",
+  "address": "20-A Commercial Area, Main Boulevard, DHA Phase 5, Lahore",
+  "src": "pakistantruth.com (chain: ~10 Lahore branches)"
+ },
+ "49": {
+  "i": 49,
+  "conf": "none"
+ },
+ "50": {
+  "i": 50,
+  "conf": "none"
+ },
+ "51": {
+  "i": 51,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Gulberg III",
+  "address": "227-A3, Gurumangat Road, Gulberg III, Lahore",
+  "src": "zameen.com / leadstal"
+ },
+ "56": {
+  "i": 56,
+  "conf": "none"
+ },
+ "57": {
+  "i": 57,
+  "conf": "none"
+ },
+ "58": {
+  "i": 58,
+  "conf": "none"
+ },
+ "59": {
+  "i": 59,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Gulberg III",
+  "address": "16-C MM Alam Road, Block C2, Gulberg III, Lahore",
+  "hours": "08:00–00:00",
+  "src": "propakistani.pk (Jade Cafe by China Town)"
+ },
+ "60": {
+  "i": 60,
+  "conf": "none"
+ },
+ "61": {
+  "i": 61,
+  "conf": "none"
+ },
+ "62": {
+  "i": 62,
+  "conf": "none"
+ },
+ "64": {
+  "i": 64,
+  "conf": "skipped",
+  "note": "No area/food details; not searched"
+ },
+ "76": {
+  "i": 76,
+  "conf": "skipped",
+  "note": "No area/food details; not searched"
+ },
+ "82": {
+  "i": 82,
+  "conf": "skipped",
+  "note": "No area/food details; not searched"
+ },
+ "85": {
+  "i": 85,
+  "conf": "skipped",
+  "note": "No area/food details; not searched"
+ },
+ "86": {
+  "i": 86,
+  "conf": "skipped",
+  "note": "No area/food details; not searched"
+ },
+ "89": {
+  "i": 89,
+  "conf": "skipped",
+  "note": "No area/food details; not searched"
+ },
+ "93": {
+  "i": 93,
+  "conf": "skipped",
+  "note": "No area/food details; not searched"
+ },
+ "97": {
+  "i": 97,
+  "conf": "skipped",
+  "note": "No area/food details; not searched"
+ },
+ "98": {
+  "i": 98,
+  "conf": "skipped",
+  "note": "No area/food details; not searched"
+ },
+ "114": {
+  "i": 114,
+  "conf": "skipped",
+  "note": "No area/food details; not searched"
+ },
+ "118": {
+  "i": 118,
+  "conf": "skipped",
+  "note": "No area/food details; not searched"
+ },
+ "119": {
+  "i": 119,
+  "conf": "skipped",
+  "note": "No area/food details; not searched"
+ },
+ "123": {
+  "i": 123,
+  "conf": "skipped",
+  "note": "No area/food details; not searched"
+ },
+ "125": {
+  "i": 125,
+  "conf": "skipped",
+  "note": "No area/food details; not searched"
+ },
+ "129": {
+  "i": 129,
+  "conf": "skipped",
+  "note": "No area/food details; not searched"
+ },
+ "135": {
+  "i": 135,
+  "conf": "skipped",
+  "note": "No area/food details; not searched"
+ },
+ "149": {
+  "i": 149,
+  "conf": "skipped",
+  "note": "No area/food details; not searched"
+ },
+ "158": {
+  "i": 158,
+  "conf": "skipped",
+  "note": "No area/food details; not searched"
+ },
+ "167": {
+  "i": 167,
+  "conf": "skipped",
+  "note": "No area/food details; not searched"
+ },
+ "169": {
+  "i": 169,
+  "conf": "skipped",
+  "note": "No area/food details; not searched"
+ },
+ "179": {
+  "i": 179,
+  "conf": "skipped",
+  "note": "No area/food details; not searched"
+ },
+ "182": {
+  "i": 182,
+  "conf": "skipped",
+  "note": "No area/food details; not searched"
+ },
+ "187": {
+  "i": 187,
+  "conf": "skipped",
+  "note": "No area/food details; not searched"
+ },
+ "193": {
+  "i": 193,
+  "conf": "skipped",
+  "note": "No area/food details; not searched"
+ },
+ "209": {
+  "i": 209,
+  "conf": "skipped",
+  "note": "No area/food details; not searched"
+ },
+ "212": {
+  "i": 212,
+  "conf": "skipped",
+  "note": "No area/food details; not searched"
+ },
+ "218": {
+  "i": 218,
+  "conf": "skipped",
+  "note": "No area/food details; not searched"
+ },
+ "226": {
+  "i": 226,
+  "conf": "skipped",
+  "note": "No area/food details; not searched"
+ },
+ "229": {
+  "i": 229,
+  "conf": "skipped",
+  "note": "No area/food details; not searched"
+ },
+ "230": {
+  "i": 230,
+  "conf": "skipped",
+  "note": "No area/food details; not searched"
+ },
+ "232": {
+  "i": 232,
+  "conf": "skipped",
+  "note": "No area/food details; not searched"
+ },
+ "234": {
+  "i": 234,
+  "conf": "skipped",
+  "note": "No area/food details; not searched"
+ },
+ "257": {
+  "i": 257,
+  "conf": "skipped",
+  "note": "No area/food details; not searched"
+ },
+ "197": {
+  "i": 197,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Gulberg II",
+  "address": "Shop No. 1, Old Auriga Centre, Gulberg II, Lahore",
+  "src": "foodpanda 'Royal Sajji & BBQ'"
+ },
+ "66": {
+  "i": 66,
+  "conf": "none"
+ },
+ "67": {
+  "i": 67,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Gulberg III",
+  "address": "Nine Tree Luxury Hotel & Suites, 32-C3, Gulberg III, Lahore",
+  "src": "hotels.com / expedia"
+ },
+ "69": {
+  "i": 69,
+  "conf": "none"
+ },
+ "72": {
+  "i": 72,
+  "conf": "none"
+ },
+ "73": {
+  "i": 73,
+  "conf": "none"
+ },
+ "74": {
+  "i": 74,
+  "conf": "none"
+ },
+ "75": {
+  "i": 75,
+  "conf": "none"
+ },
+ "77": {
+  "i": 77,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "The Mall",
+  "address": "Pearl Continental Hotel, Shahrah-e-Quaid-e-Azam (The Mall), Lahore",
+  "src": "food.tribune.com.pk"
+ },
+ "81": {
+  "i": 81,
+  "conf": "none"
+ },
+ "83": {
+  "i": 83,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Egerton Road",
+  "address": "24 Egerton Road, Lahore",
+  "src": "booking.com"
+ },
+ "84": {
+  "i": 84,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "Model Town Link Road",
+  "src": "reviewmaster.pk (single thin source)"
+ },
+ "87": {
+  "i": 87,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Gulberg III",
+  "address": "12-C2, MM Alam Road, Gulberg III, Lahore",
+  "phone": "042 35754416",
+  "hours": "13:00–00:00",
+  "src": "trip.com / propakistani (Freddy's Café)"
+ },
+ "88": {
+  "i": 88,
+  "conf": "area",
+  "city": "Faisalabad",
+  "area": "D Ground",
+  "src": "CSV"
+ },
+ "92": {
+  "i": 92,
+  "conf": "none"
+ },
+ "94": {
+  "i": 94,
+  "conf": "none"
+ },
+ "95": {
+  "i": 95,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Gulberg III",
+  "address": "57-C1, Gulberg III, Lahore",
+  "phone": "+92 304 4444292",
+  "hours": "13:00–00:00",
+  "src": "harrys-oven.pages.dev (also Ghirja Chowk, Cantt)"
+ },
+ "99": {
+  "i": 99,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "Shadman / Johar Town",
+  "src": "foodpanda branch listings (chain)"
+ },
+ "100": {
+  "i": 100,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "Gulberg",
+  "src": "foodpanda 'Jashan - Gulberg'"
+ },
+ "101": {
+  "i": 101,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "Johar Town (PIA Road)",
+  "src": "foodpanda 'Javed Nihari - Johar Town'"
+ },
+ "102": {
+  "i": 102,
+  "conf": "none"
+ },
+ "104": {
+  "i": 104,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Johar Town",
+  "address": "868 Shadewal Road, Block R1, Phase 2, Johar Town (4.30 Chowk), Lahore",
+  "src": "leadstal.com"
+ },
+ "105": {
+  "i": 105,
+  "conf": "none"
+ },
+ "106": {
+  "i": 106,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Gulberg III",
+  "address": "Plot 1, Block C1, Gulberg III, Lahore",
+  "phone": "0333 4363996",
+  "src": "graana / lamudi / peony guide"
+ },
+ "107": {
+  "i": 107,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "Ghaas Mandi, near Shalamar Garden",
+  "src": "CSV"
+ },
+ "109": {
+  "i": 109,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Faisal Town",
+  "address": "188-A, Block A, Faisal Town, Lahore",
+  "src": "foodpanda (chain; several Lahore branches)"
+ },
+ "110": {
+  "i": 110,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "Faisal Town (Moon Market)",
+  "src": "CSV"
+ },
+ "111": {
+  "i": 111,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Askari 11",
+  "address": "Plot 4, Ring Road service lane, near Nawaz Sharif Interchange, Askari 11, Bedian Road, Lahore",
+  "src": "Bank Alhabib partner listing"
+ },
+ "115": {
+  "i": 115,
+  "conf": "none"
+ },
+ "116": {
+  "i": 116,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "Johar Town / Gulberg",
+  "src": "blog review + foodpanda (Liu's Kim Mun)"
+ },
+ "117": {
+  "i": 117,
+  "conf": "none"
+ },
+ "65": {
+  "i": 65,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "EME Society (DHA EME Sector)",
+  "src": "CSV"
+ },
+ "70": {
+  "i": 70,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "Near Valencia Town",
+  "src": "CSV"
+ },
+ "91": {
+  "i": 91,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "Model Town",
+  "src": "CSV"
+ },
+ "120": {
+  "i": 120,
+  "conf": "none"
+ },
+ "121": {
+  "i": 121,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Qila Gujjar Singh",
+  "address": "Main Bazar, Qila Gujjar Singh, Lahore",
+  "src": "foodpanda / wanderlog (also a Secretariat branch)"
+ },
+ "126": {
+  "i": 126,
+  "conf": "none"
+ },
+ "127": {
+  "i": 127,
+  "conf": "none"
+ },
+ "128": {
+  "i": 128,
+  "conf": "none"
+ },
+ "130": {
+  "i": 130,
+  "conf": "none"
+ },
+ "131": {
+  "i": 131,
+  "conf": "none"
+ },
+ "132": {
+  "i": 132,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "Johar Town",
+  "src": "CSV"
+ },
+ "134": {
+  "i": 134,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Egerton Road",
+  "address": "Luxus Grand Hotel, 4 Egerton Road, opposite Aiwan-e-Iqbal, Lahore",
+  "phone": "042 111 999 555",
+  "src": "booking.com / northstarmeetingsgroup"
+ },
+ "161": {
+  "i": 161,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Johar Town",
+  "address": "The Nishat Hotel, 1 Abdul Haque Road (next to Emporium Mall), Johar Town, Lahore",
+  "src": "booking.com / northstarmeetingsgroup"
+ },
+ "188": {
+  "i": 188,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Gulberg II",
+  "address": "Ramada by Wyndham, N-23/25, Gurumangat Road, Gulberg II, Lahore",
+  "phone": "042 111 600 111",
+  "src": "wyndhamhotels.com / booking.com"
+ },
+ "198": {
+  "i": 198,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Airport Road",
+  "address": "Royal Swiss Lahore, Airport Road, Lahore",
+  "src": "trip.com / expedia"
+ },
+ "211": {
+  "i": 211,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Egerton Road",
+  "address": "Four Points by Sheraton, 25 Egerton Road, Lahore",
+  "phone": "+92 42 36310077",
+  "src": "marriott.com"
+ },
+ "138": {
+  "i": 138,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "The Mall",
+  "address": "Marco Polo, Pearl Continental Hotel, Shahrah-e-Quaid-e-Azam (The Mall), Lahore",
+  "src": "pchotels.com"
+ },
+ "174": {
+  "i": 174,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "The Mall",
+  "address": "Pearl Continental Hotel, Shahrah-e-Quaid-e-Azam (The Mall), Lahore",
+  "website": "https://www.pchotels.com/pclahore",
+  "src": "pchotels.com"
+ },
+ "175": {
+  "i": 175,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Raiwind Road",
+  "address": "Plot 1, Green Acres Housing Society, 7 km Raiwind Road, Lahore",
+  "src": "graana / dailytimes (2nd branch: CSD Mall rooftop, Cavalry Ground)"
+ },
+ "173": {
+  "i": 173,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Gulberg III",
+  "address": "Park Lane Hotel, 107-B3 MM Alam Road, Gulberg III, Lahore",
+  "src": "booking.com / expedia"
+ },
+ "147": {
+  "i": 147,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Gulberg III",
+  "address": "Rooftop, Park and Ride Plaza, Liberty Roundabout, Gulberg III, Lahore",
+  "phone": "042 35789823",
+  "src": "zameen blog / wanderlog (Monal Lahore)"
+ },
+ "220": {
+  "i": 220,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "Ali Tower, MM Alam Road",
+  "src": "CSV"
+ },
+ "247": {
+  "i": 247,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Gulberg III",
+  "address": "67 MM Alam Road, Block B1, Gulberg III, Lahore",
+  "phone": "0304 1111851",
+  "src": "lamudi / zameen (Villa The Grand Buffet; also Broadway & Lake City)"
+ },
+ "204": {
+  "i": 204,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "PIA Road / DHA",
+  "src": "CSV"
+ },
+ "208": {
+  "i": 208,
+  "conf": "none"
+ },
+ "159": {
+  "i": 159,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Gulberg III",
+  "address": "Nine Tree Luxury Hotel & Suites, 32-C3, Gulberg III, Lahore",
+  "src": "booking.com / cvent"
+ },
+ "152": {
+  "i": 152,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "PIA Housing Scheme",
+  "address": "Plaza 1-A-1, Main PIA Boulevard, Block A1, PIA Housing Scheme, Lahore",
+  "src": "foodpanda (Nalli Pur Biryani & Pulao)"
+ },
+ "156": {
+  "i": 156,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "Shadewal Chowk, Johar Town",
+  "src": "CSV"
+ },
+ "157": {
+  "i": 157,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "Johar Town",
+  "src": "CSV"
+ },
+ "166": {
+  "i": 166,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Bahria Town",
+  "address": "129-A Main Boulevard, Sector C Commercial, Bahria Town, Lahore",
+  "src": "foodpanda"
+ },
+ "168": {
+  "i": 168,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "DHA Phase 6 (Raya)",
+  "src": "dailytimes review (Olive Trail)"
+ },
+ "171": {
+  "i": 171,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Gulberg II",
+  "address": "23-A, H Block, Gulberg II, Lahore",
+  "src": "zabihah / restaurantsforkings"
+ },
+ "172": {
+  "i": 172,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Gulberg II",
+  "address": "23-A, H Block, Gulberg II, Lahore (upstairs at Cosa Nostra)",
+  "src": "zabihah (The Café Upstairs)"
+ },
+ "181": {
+  "i": 181,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Lake City",
+  "address": "Lake City Roundabout, Block M1, Lake City, Lahore",
+  "src": "leadstal"
+ },
+ "185": {
+  "i": 185,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Temple Road / Mozang",
+  "address": "45-A Mozang Road (Temple Road), Lahore",
+  "src": "restaurantguru / foodpanda"
+ },
+ "189": {
+  "i": 189,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Johar Town",
+  "address": "Emporium Mall, Abdul Haque Road, Johar Town, Lahore",
+  "src": "leadstal"
+ },
+ "191": {
+  "i": 191,
+  "conf": "address",
+  "city": "Islamabad",
+  "area": "I-8 Markaz",
+  "address": "1st Floor, Vista Plaza, I-8 Markaz, Islamabad",
+  "src": "foodpanda (Rewayat I-8)"
+ },
+ "195": {
+  "i": 195,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "Johar Town",
+  "src": "CSV"
+ },
+ "196": {
+  "i": 196,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Gulberg II",
+  "address": "Rose Palace Hotel, 55-N Gurumangat Road, Gulberg II, Lahore",
+  "src": "booking.com"
+ },
+ "203": {
+  "i": 203,
+  "conf": "area",
+  "city": "Islamabad",
+  "area": "DHA Phase 2",
+  "src": "CSV"
+ },
+ "215": {
+  "i": 215,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "Garden Town",
+  "src": "CSV"
+ },
+ "221": {
+  "i": 221,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Iqbal Avenue (Canal Road)",
+  "address": "184-A Main Canal Bank Road, Iqbal Avenue Phase 3, Lahore",
+  "phone": "0302 4554999",
+  "hours": "12:00–00:00",
+  "src": "graana / propakistani"
+ },
+ "224": {
+  "i": 224,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "Saddar Bazar, Cantt",
+  "src": "wanderlog"
+ },
+ "236": {
+  "i": 236,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "Model Town Link Road",
+  "src": "foodpanda (TLT - The Lost Tribe - Model Town)"
+ },
+ "241": {
+  "i": 241,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "DHA Phase 6",
+  "address": "145-MB Main Boulevard Commercial, DHA Phase 6, Lahore",
+  "src": "graana (also Gulberg branches)"
+ },
+ "250": {
+  "i": 250,
+  "conf": "address",
+  "city": "Islamabad",
+  "area": "New Blue Area",
+  "address": "Plot 3, Tazeem Tower, New Blue Area (F-9/G-9), Islamabad",
+  "src": "restaurantguru / Bank Alhabib listing"
+ },
+ "252": {
+  "i": 252,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "Falcon (PAF Falcon Complex)",
+  "src": "CSV"
+ },
+ "254": {
+  "i": 254,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "Faisal Town",
+  "src": "CSV"
+ },
+ "259": {
+  "i": 259,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "Gulberg III",
+  "src": "wanderlog"
+ },
+ "248": {
+  "i": 248,
+  "conf": "none"
+ },
+ "237": {
+  "i": 237,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Gulberg III",
+  "address": "6th Floor, Fred Hotel, Ghalib Road, Gulberg III, Lahore",
+  "hours": "12:00–00:00",
+  "src": "card-match listing / hmagpak review"
+ },
+ "205": {
+  "i": 205,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Gulberg",
+  "address": "Shop 101, MM Alam Mall, MM Alam Road, Gulberg, Lahore",
+  "src": "foodpanda"
+ },
+ "148": {
+  "i": 148,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "MM Alam Road, Gulberg III",
+  "src": "wanderlog"
+ },
+ "190": {
+  "i": 190,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Gulberg",
+  "address": "Rooftop, Gulberg Galleria, 18 Main Boulevard, Gulberg, Lahore",
+  "phone": "042 35776603",
+  "src": "restaurantguru / graana"
+ },
+ "165": {
+  "i": 165,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Gulberg III",
+  "address": "OBAN Hotel, 81-C2, off MM Alam Road, Gulberg III, Lahore",
+  "src": "travelocity / priceline"
+ },
+ "214": {
+  "i": 214,
+  "conf": "none"
+ },
+ "256": {
+  "i": 256,
+  "conf": "none"
+ },
+ "136": {
+  "i": 136,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "Gulberg II",
+  "address": "57-L, Block L, Gulberg II, Lahore",
+  "phone": "+92 340 0000116",
+  "website": "http://www.mandarin.pk/",
+  "src": "leadstal / wanderlog (Mandarin Kitchen; also MM Alam & DHA Ph 3)"
+ },
+ "141": {
+  "i": 141,
+  "conf": "address",
+  "city": "Lahore",
+  "area": "DHA Phase 6 (Raya)",
+  "address": "100-6 Raya Fairways, DHA Phase 6, Lahore",
+  "src": "restaurantguru"
+ },
+ "186": {
+  "i": 186,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "Gulberg",
+  "src": "andysworldjourneys travel blog"
+ },
+ "146": {
+  "i": 146,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "Johar Town (Nishat Hotel)",
+  "src": "restaurantguru (Misoso) — unconfirmed match"
+ },
+ "222": {
+  "i": 222,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "PIA Road",
+  "src": "CSV"
+ },
+ "164": {
+  "i": 164,
+  "conf": "area",
+  "city": "Lahore",
+  "area": "DHA Phase 3 (Y Block) / Gulberg",
+  "src": "tribune review / wanderlog"
+ },
+ "133": {
+  "i": 133,
+  "conf": "none",
+  "note": "not web-searched"
+ },
+ "139": {
+  "i": 139,
+  "conf": "none",
+  "note": "not web-searched"
+ },
+ "142": {
+  "i": 142,
+  "conf": "area",
+  "area": "Garden Town",
+  "src": "CSV",
+  "note": "not web-searched"
+ },
+ "144": {
+  "i": 144,
+  "conf": "none",
+  "note": "not web-searched"
+ },
+ "145": {
+  "i": 145,
+  "conf": "area",
+  "area": "Garden Town",
+  "src": "CSV",
+  "note": "not web-searched"
+ },
+ "150": {
+  "i": 150,
+  "conf": "none",
+  "note": "not web-searched"
+ },
+ "151": {
+  "i": 151,
+  "conf": "none",
+  "note": "not web-searched"
+ },
+ "154": {
+  "i": 154,
+  "conf": "area",
+  "area": "DHA Phase 2",
+  "src": "CSV",
+  "note": "not web-searched"
+ },
+ "155": {
+  "i": 155,
+  "conf": "none",
+  "note": "not web-searched"
+ },
+ "162": {
+  "i": 162,
+  "conf": "none",
+  "note": "not web-searched"
+ },
+ "163": {
+  "i": 163,
+  "conf": "none",
+  "note": "not web-searched"
+ },
+ "170": {
+  "i": 170,
+  "conf": "none",
+  "note": "not web-searched"
+ },
+ "178": {
+  "i": 178,
+  "conf": "area",
+  "area": "Shahdara",
+  "src": "CSV",
+  "note": "not web-searched"
+ },
+ "183": {
+  "i": 183,
+  "conf": "area",
+  "area": "B.O.R Society Johar Town",
+  "src": "CSV",
+  "note": "not web-searched"
+ },
+ "184": {
+  "i": 184,
+  "conf": "area",
+  "area": "Mozang Road",
+  "src": "CSV",
+  "note": "not web-searched"
+ },
+ "199": {
+  "i": 199,
+  "conf": "area",
+  "area": "Tajpura",
+  "src": "CSV",
+  "note": "not web-searched"
+ },
+ "200": {
+  "i": 200,
+  "conf": "area",
+  "area": "Qenchi",
+  "src": "CSV",
+  "note": "not web-searched"
+ },
+ "206": {
+  "i": 206,
+  "conf": "none",
+  "note": "not web-searched"
+ },
+ "210": {
+  "i": 210,
+  "conf": "area",
+  "area": "Rehmat Chowk Wapda Town",
+  "src": "CSV",
+  "note": "not web-searched"
+ },
+ "216": {
+  "i": 216,
+  "conf": "none",
+  "note": "not web-searched"
+ },
+ "225": {
+  "i": 225,
+  "conf": "none",
+  "note": "not web-searched"
+ },
+ "228": {
+  "i": 228,
+  "conf": "none",
+  "note": "not web-searched"
+ },
+ "233": {
+  "i": 233,
+  "conf": "area",
+  "area": "Gulberg",
+  "src": "CSV",
+  "note": "not web-searched"
+ },
+ "235": {
+  "i": 235,
+  "conf": "none",
+  "note": "not web-searched"
+ },
+ "238": {
+  "i": 238,
+  "conf": "none",
+  "note": "not web-searched"
+ },
+ "240": {
+  "i": 240,
+  "conf": "area",
+  "area": "Rafi Block event",
+  "src": "CSV",
+  "note": "not web-searched"
+ },
+ "243": {
+  "i": 243,
+  "conf": "none",
+  "note": "not web-searched"
+ },
+ "244": {
+  "i": 244,
+  "conf": "area",
+  "area": "Ada Plot RK Square Mall",
+  "src": "CSV",
+  "note": "not web-searched"
+ },
+ "246": {
+  "i": 246,
+  "conf": "area",
+  "area": "Punjab Society Lahore Cantt",
+  "src": "CSV",
+  "note": "not web-searched"
+ },
+ "249": {
+  "i": 249,
+  "conf": "none",
+  "note": "not web-searched"
+ },
+ "251": {
+  "i": 251,
+  "conf": "area",
+  "area": "Gulberg opposite Sumo",
+  "src": "CSV",
+  "note": "not web-searched"
+ },
+ "253": {
+  "i": 253,
+  "conf": "none",
+  "note": "not web-searched"
+ },
+ "255": {
+  "i": 255,
+  "conf": "area",
+  "area": "Wapda Town",
+  "src": "CSV",
+  "note": "not web-searched"
+ },
+ "258": {
+  "i": 258,
+  "conf": "area",
+  "area": "DHA",
+  "src": "CSV",
+  "note": "not web-searched"
+ },
+ "260": {
+  "i": 260,
+  "conf": "area",
+  "area": "Bahria Town",
+  "src": "CSV",
+  "note": "not web-searched"
+ }
+}
