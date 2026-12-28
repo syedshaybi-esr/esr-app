@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { getSession, getStaff } from "@/lib/auth";
 import { firstName } from "@/lib/format";
+import { BusinessLink } from "./BusinessLink";
 import { HeaderNav } from "./HeaderNav";
 import { NotificationsButton } from "./NotificationsButton";
 
@@ -17,9 +18,7 @@ export async function Header() {
       </Link>
       <HeaderNav />
       <NotificationsButton signedIn={!!user} />
-      <Link className="outline" href={staff?.status === "active" ? "/business/overview" : "/business"}>
-        Business workspace ↗
-      </Link>
+      <BusinessLink href={staff?.status === "active" ? "/business/overview" : "/business"} />
       <Link className="primary" href={user ? "/account" : "/login"}>
         {user ? `${firstName(name)} · Account` : "Login / Sign up"}
       </Link>
