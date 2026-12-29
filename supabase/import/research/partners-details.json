@@ -1,749 +1,3356 @@
 {
- "_note": "Details found by web search for docs/restaurants_data.md partners. Key: 'name|area'. Only facts a cited source states.",
- "Hotsi BBQ Shawarma|Allama Iqbal Town": {
-  "address": "Plot 505, opposite Pizza Place, near Chaman Ice Cream, Karim Block, Allama Iqbal Town, Lahore",
-  "categories": [
-   "BBQ"
-  ],
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/v6zc"
-  ]
- },
- "Villa The Grand Buffet|Gulberg": {
-  "address": "67-A, Block B-I, MM Alam Road, Gulberg III, Lahore",
-  "phone": "0300 4500756",
-  "hours": "Dinner 7:00 pm – 11:00 pm",
-  "price_per_person": 3395,
-  "sources": [
-   "https://dts.punjab.gov.pk/system/files/registered-restaurants.pdf",
-   "https://blogpakistan.pk/best-dinner-buffet-restaurants-in-lahore"
-  ]
- },
- "Villa The Grand Buffet|Lake City": {
-  "address": "Plot C43-25, Canal Commercial, Block M-3A, Lake City, Lahore",
-  "phone": "0304 1110852",
-  "sources": [
-   "https://app.wanderlog.com/place/details/2924095"
-  ]
- },
- "Tofu|Lake City": {
-  "categories": [
-   "Chinese"
-  ],
-  "description_extra": "Chinese and Thai.",
-  "sources": [
-   "https://foodpanda.pk/restaurant/f288/tofu-chinese-and-thai-lake-city"
-  ]
- },
- "Super Grill Burger|Allama Iqbal Town": {
-  "categories": [
-   "Burgers"
-  ],
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/v7rx/super-grill-burger-v7rx"
-  ]
- },
- "Laal Qila|Barkat Market": {
-  "address": "11-A, Main Boulevard, Babar Block, New Garden Town, Lahore",
-  "phone": "0311 1525551",
-  "hours": "Dinner buffet from 7:00 pm",
-  "categories": [
-   "Pakistani",
-   "Buffet"
-  ],
-  "sources": [
-   "https://app.wanderlog.com/place/details/1990494",
-   "https://blogpakistan.pk/best-dinner-buffet-restaurants-in-lahore"
-  ]
- },
- "Ranchers|Baghbanpura": {
-  "address": "Near UET, Baghbanpura, Lahore",
-  "categories": [
-   "Burgers"
-  ],
-  "website": "https://rancherscafe.com",
-  "sources": [
-   "https://dts.punjab.gov.pk/system/files/registered-restaurants.pdf"
-  ]
- },
- "Ranchers|Johar Town": {
-  "categories": [
-   "Burgers"
-  ],
-  "website": "https://rancherscafe.com",
-  "sources": [
-   "https://wanderlog.com/place/details/11584477/ranchers",
-   "https://www.foodpanda.pk/restaurant/ao5j/ranchers-cafe"
-  ],
-  "address": "Plot 439, G3, Tikka Chowk, Johar Town, Lahore"
- },
- "Ranchers|Gulberg": {
-  "categories": [
-   "Burgers"
-  ],
-  "website": "https://rancherscafe.com",
-  "sources": [
-   "https://wanderlog.com/place/details/11584477/ranchers",
-   "https://www.foodpanda.pk/restaurant/xnsd/ranchers-gulberg"
-  ],
-  "address": "Shop UG5, Mall 1, 94-D Main Boulevard, Gulberg III, Lahore"
- },
- "Steak Studio|Johar Town": {
-  "address": "Iqbal Avenue Phase 1, Lahore",
-  "phone": "0300 4554999",
-  "hours": "12:00 pm – 12:00 am",
-  "categories": [
-   "Continental",
-   "BBQ"
-  ],
-  "sources": [
-   "https://graana.com/blog/finding-the-best-steakhouse-in-lahore",
-   "https://dts.punjab.gov.pk/system/files/registered-restaurants.pdf",
-   "https://propakistani.pk/foodnama/10-best-juicy-grilled-steaks-places-in-lahore/"
-  ]
- },
- "Fiery|Cantt": {
-  "name": "Fiery Fried Chicken",
-  "address": "Shop 1 & 2, PAF Market, Sarfraz Rafiqui Road, Lahore Cantt",
-  "categories": [
-   "Burgers"
-  ],
-  "description_extra": "Fried chicken, burgers and fries.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/ys45/fiery-fried-chicken-cantt"
-  ]
- },
- "DUMx|Shalimar Link Road": {
-  "address": "9 Shalimar Link Road, Muslim Colony, Lahore",
-  "categories": [
-   "Burgers"
-  ],
-  "description_extra": "Spicy broast.",
-  "sources": [
-   "https://foodpanda.pk/restaurant/gtyo/dumx-broast-shalamar"
-  ]
- },
- "Steak Studio|Canal Bank Road": {
-  "address": "184-A, Iqbal Avenue Phase 3, Main Canal Bank Road, Lahore",
-  "phone": "0302 4554999",
-  "hours": "12:00 pm – 12:00 am",
-  "categories": [
-   "Continental",
-   "BBQ"
-  ],
-  "sources": [
-   "https://graana.com/blog/finding-the-best-steakhouse-in-lahore"
-  ]
- },
- "Craft Burger|DHA": {
-  "address": "232, Sector FF, DHA Phase 4, Lahore",
-  "categories": [
-   "Burgers"
-  ],
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/yos1/craft-burger"
-  ]
- },
- "Jaybees|DHA": {
-  "address": "Street 8, Civic Commercial Area, Sector T, DHA Phase 2 (Lalik Chowk), Lahore",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/koxz/jay-bees-t-block-dha-koxz"
-  ]
- },
- "Saudi Xpress|DHA": {
-  "address": "21-H, DHA Phase 1, Lahore",
-  "hours": "12:30 pm – 5:30 am",
-  "categories": [
-   "BBQ"
-  ],
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/x4yd/saudi-xpress"
-  ]
- },
- "Thalii Restaurant|DHA": {
-  "address": "84, H Block Market, DHA Phase 1, Lahore",
-  "categories": [
-   "Pakistani",
-   "BBQ"
-  ],
-  "description_extra": "BBQ, karahi and handi.",
-  "sources": [
-   "https://foodpanda.pk/restaurant/new/u1mc/thalii-restaurant"
-  ]
- },
- "What a Paratha|DHA": {
-  "address": "Shop 85, H Block, DHA Phase 1, Lahore",
-  "categories": [
-   "Pakistani"
-  ],
-  "description_extra": "Stuffed parathas, from pizza paratha to Nutella paratha.",
-  "sources": [
-   "https://www.foodpanda.pk/chain/cn3bc/what-a-paratha-fortress-stadium"
-  ]
- },
- "What a Paratha|Johar Town": {
-  "address": "391, F Block, Main Boulevard, Johar Town, Lahore",
-  "categories": [
-   "Pakistani"
-  ],
-  "description_extra": "Stuffed parathas, from pizza paratha to Nutella paratha.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/s6ko/what-a-paratha-johar-town/reviews"
-  ]
- },
- "Artisano Cheese Factor|DHA": {
-  "address": "Lalik Jan Chowk, Sector T, DHA Phase 2, Lahore",
-  "categories": [
-   "Pizza"
-  ],
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/u6e1/artisano-cheese-factory"
-  ]
- },
- "Kunafa House|Gulberg": {
-  "address": "Mall 94, Gaba Street, D1 Block (near Tim Hortons), Gulberg III, Lahore",
-  "categories": [
-   "Cafés"
-  ],
-  "description_extra": "Kunafa desserts: cheese, Lotus, Nutella and pistachio.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/u6jd/kunafa-house-u6jd"
-  ]
- },
- "New Beijing Chinese|Gulberg": {
-  "address": "162-G, Raja Center, Block A, Gulberg II, Lahore",
-  "categories": [
-   "Chinese"
-  ],
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/mhb8/new-beijing-express-chinese-restaurant"
-  ]
- },
- "Ocean Cup|Gulberg": {
-  "address": "Mall 1, Block D1, Gulberg III, Lahore",
-  "hours": "9:00 am – 12:00 am",
-  "categories": [
-   "Cafés",
-   "Continental"
-  ],
-  "description_extra": "Coffee, tea, desserts and continental food.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/jxqx/ocean-cup"
-  ]
- },
- "Butcher’s Burger|Faisal Town": {
-  "categories": [
-   "Burgers"
-  ],
-  "sources": [
-   "https://foodpanda.pk/restaurant/tm94/butchers-burger-faisal-town"
-  ]
- },
- "Swad by Siddique Sons Premium|Gulberg": {
-  "address": "29-C1, Ghalib Road, Gulberg III, Lahore",
-  "categories": [
-   "Pakistani"
-  ],
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/k5os/swad-premium-by-siddique-sons-k5os",
-   "https://reviewmaster.pk/?p=7520"
-  ]
- },
- "The Nishat|Gulberg": {
-  "address": "Mian Mehmood Ali Kasoori Road, Block A3, Gulberg III, Lahore",
-  "phone": "+92 42 111 000 777",
-  "hours": "Hi-Tea 3:00 pm – 6:00 pm",
-  "website": "https://nishatemporium.com/nishat-hotel-gulberg/",
-  "categories": [
-   "Buffet"
-  ],
-  "description_extra": "Hotel restaurant serving Hi-Tea and dinner buffets.",
-  "sources": [
-   "https://nishatemporium.com/nishat-hotel-gulberg/"
-  ],
-  "images": [
-   "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/6aa23422-b79e-5f42-9913-fa6cf888c8ae/photos/cover.jpg"
-  ],
-  "image_source": "https://nishatemporium.com/nishat-hotel-gulberg/wp-content/uploads/2021/02/slide1.jpg"
- },
- "Zero Degree|Gulberg": {
-  "address": "Shop G9, Block C3, near Noor Jehan Road, Liberty Market, Gulberg III, Lahore",
-  "description_extra": "Discount valid at all Zero Degree branches.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/hkoy/zero-degree"
-  ]
- },
- "Keprek|Gulberg": {
-  "address": "119-P, near Mini Market, Block P, Gulberg II, Lahore",
-  "categories": [
-   "Chinese"
-  ],
-  "description_extra": "Smashed chicken rice bowls with sambal, baos and spring rolls.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/x3t6/keprek-smashed-chicken"
-  ]
- },
- "Bun Man|Johar Town": {
-  "address": "Plot 579, Block F, Phase 1, Johar Town, Lahore",
-  "categories": [
-   "Burgers"
-  ],
-  "description_extra": "Premium smash burgers.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/ylw4/bunman-premium-smash-burgers"
-  ]
- },
- "Buqayvia|Johar Town": {
-  "address": "Building 6, Block H, Main Canal Road, Phase 2, Johar Town, Lahore",
-  "sources": [
-   "https://www.leadstal.com/sb/buqayvia-restaurant",
-   "https://joinpearl.co/restaurants/lahore/buqayvia-restaurant"
-  ]
- },
- "Doctor’s Cafe|Johar Town": {
-  "address": "44 Service Road, Airline Society (near UCP), Lahore",
-  "phone": "+92 346 4625114",
-  "categories": [
-   "Cafés",
-   "Chinese"
-  ],
-  "description_extra": "Chinese, fast food, wraps and drinks.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/avq7/doctors-cafe-ucp"
-  ]
- },
- "Kyber Koyla Karahi|Johar Town": {
-  "address": "17-F, Main Boulevard, Block F, Phase 1, Johar Town, Lahore",
-  "categories": [
-   "BBQ",
-   "Pakistani"
-  ],
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/c9dd/khyber-koyla-karahi-c9dd"
-  ]
- },
- "Grill’d Abu Shawarma|Johar Town": {
-  "address": "436-G1, Usman Plaza, opposite Butt Sweets, Abdul Haq Road, Johar Town, Lahore",
-  "categories": [
-   "BBQ"
-  ],
-  "description_extra": "Shawarma and platters.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/l900/abu-shawarma-pia-l900"
-  ]
- },
- "Hunger Bites|Johar Town": {
-  "address": "424, Block E, PIA Main Boulevard, Lahore",
-  "categories": [
-   "Burgers",
-   "Pizza"
-  ],
-  "description_extra": "Burgers, pizza, pasta, rolls and loaded fries.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/e75s/hunger-bites-pia-road"
-  ]
- },
- "Little Olives|Johar Town": {
-  "address": "5-A1, PIA Main Boulevard, Block A1, PIA Housing Scheme, Lahore",
-  "categories": [
-   "Chinese"
-  ],
-  "description_extra": "Chinese food.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/uc0d/little-olives"
-  ]
- },
- "Mister Broast|Johar Town": {
-  "address": "Shop 2 & 4, Mian Plaza, Plot 32, Civic Centre, Block D2, Phase 1, Johar Town, Lahore",
-  "categories": [
-   "Burgers"
-  ],
-  "description_extra": "Broast, wings and burgers.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/pf5l/mister-broast"
-  ]
- },
- "Soda Voda|Johar Town": {
-  "address": "Shop 2, Block C, PIA Main Boulevard, PIA Housing Scheme, Lahore",
-  "hours": "1:00 pm – 12:00 am",
-  "categories": [
-   "Cafés"
-  ],
-  "description_extra": "Flavoured sodas and ice cream.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/wnqx/soda-voda-wnqx"
-  ]
- },
- "The Dollar Cafe|Johar Town": {
-  "address": "Khayaban-e-Jinnah, next to UCP, Johar Town, Lahore",
-  "hours": "2:00 pm – 12:00 am",
-  "categories": [
-   "Cafés",
-   "Burgers"
-  ],
-  "description_extra": "Burgers, wings, pasta, churros and boba tea.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/h3dm/the-dollar-cafe-h3dm"
-  ]
- },
- "XO Chinese|Johar Town": {
-  "address": "Food Court, 2nd Floor, Emporium Mall, Johar Town, Lahore",
-  "hours": "11:00 am – 12:00 am",
-  "categories": [
-   "Chinese"
-  ],
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/xvc1/xo-chinese-chips-jt"
-  ]
- },
- "SteamIn|Johar Town": {
-  "address": "871, Block R1, Phase 2, Johar Town, Lahore",
-  "categories": [
-   "Chinese"
-  ],
-  "description_extra": "Dumplings, momos and noodles.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/xi9k/steamin-dumplings-momos-and-noodles"
-  ]
- },
- "Meemus|Lake City": {
-  "address": "Lake City Roundabout, Block M-1, Lake City, Lahore",
-  "hours": "11:00 am – 11:00 pm",
-  "categories": [
-   "Cafés"
-  ],
-  "description_extra": "Cakes, bakery, desserts and ice cream.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/xiuy/meemus-kitchen-lake-city"
-  ]
- },
- "Amjad Sweets|Model Town": {
-  "address": "Circular Road, Model Town, Lahore",
-  "categories": [
-   "Cafés",
-   "Pakistani"
-  ],
-  "description_extra": "Sweets, samosas and halwa puri breakfast.",
-  "sources": [
-   "https://www.openstreetmap.org/",
-   "https://www.foodpanda.pk/restaurant/p3ax/amjad-sweet"
-  ],
-  "lat": 31.482919,
-  "lng": 74.3301926
- },
- "French Corner|Model Town": {
-  "address": "Shop 34, Bank Square Market (near Sindh Bank), Block C, Model Town, Lahore",
-  "categories": [
-   "Cafés",
-   "Continental"
-  ],
-  "description_extra": "Sandwiches, pasta, coffee and desserts.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/umjz/french-corner-umjz"
-  ]
- },
- "Punjtoon|Model Town": {
-  "address": "Shop 162, Bank Square Market, Block C, Model Town, Lahore",
-  "phone": "+92 313 4322562",
-  "categories": [
-   "Pakistani"
-  ],
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/mo5e/punjtoon-model-town"
-  ]
- },
- "Yum Bao|Model Town": {
-  "categories": [
-   "Chinese"
-  ],
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/dwi9/yum-bao"
-  ]
- },
- "Chinese Golden Wok|Pak Arab": {
-  "address": "Main Boulevard, Block B, Pak Arab Housing Scheme, Lahore",
-  "hours": "From 5:00 pm",
-  "categories": [
-   "Chinese"
-  ],
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/sp4f/chinese-golden-wok"
-  ]
- },
- "Tofu|PIA Road": {
-  "address": "3, PIA Main Boulevard, Block E, PIA Housing Scheme, Lahore",
-  "categories": [
-   "Chinese"
-  ],
-  "description_extra": "Chinese and Thai.",
-  "sources": [
-   "https://www.foodpanda.pk/city/lahore/cuisine/thai"
-  ]
- },
- "Tofu|Bahria Town": {
-  "categories": [
-   "Chinese"
-  ],
-  "description_extra": "Chinese and Thai.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/kc75/tofu-bahria-town"
-  ]
- },
- "PizzaBank|PIA Road": {
-  "address": "16-F, PIA Society, near Wapda Town, Lahore",
-  "categories": [
-   "Pizza",
-   "Burgers"
-  ],
-  "description_extra": "Pizza, burgers, pasta and fries.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/gvix/pizza-bank-gvix",
-   "https://dts.punjab.gov.pk/system/files/registered-restaurants.pdf"
-  ]
- },
- "Chick o Flame|Raiwind": {
-  "address": "Ali Raza Abad, Hassanabad, Raiwind Road, Lahore",
-  "categories": [
-   "Burgers",
-   "Pizza"
-  ],
-  "description_extra": "Broast, zinger burgers and pizza.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/jz7d/chick-o-flame"
-  ]
- },
- "Faisal Restaurant|Township": {
-  "address": "687-4-A2, Main Haider Road, Township, Lahore",
-  "categories": [
-   "Pakistani",
-   "Seafood"
-  ],
-  "description_extra": "Karahi, handi, fish and halwa puri breakfast.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/czdo/faisal-restaurant-czdo"
-  ]
- },
- "BUN|Valencia Town": {
-  "address": "Jinnah Tower, Valencia Main Boulevard, Valencia Town, Lahore",
-  "categories": [
-   "Burgers"
-  ],
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/u6z4/the-bun"
-  ]
- },
- "London Melt|Wapda Town": {
-  "address": "11-J2, Wapda Town, Lahore",
-  "categories": [
-   "Pizza",
-   "Burgers"
-  ],
-  "description_extra": "Pizza, burgers, wraps and pasta.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/s2ob/london-melt-wapda-town"
-  ]
- },
- "Wrap City|Wapda Town": {
-  "address": "11-K2, Wapda Town, Lahore",
-  "categories": [
-   "Burgers"
-  ],
-  "description_extra": "Wraps and rolls.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/n3qc/wrap-city"
-  ]
- },
- "Yumyard|Wapda Town": {
-  "address": "Block M, Wapda Town Phase 2, Lahore",
-  "hours": "12:00 pm – 12:00 am",
-  "categories": [
-   "Pakistani",
-   "Chinese"
-  ],
-  "description_extra": "Karahi, handi, biryani and Chinese.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/vwzr/yum-yard-haute-cuisine"
-  ]
- },
- "Corny Kabab|Wapda Town": {
-  "address": "7-D, PIA Main Boulevard, Block D, PIA Housing Scheme (near Wapda Town), Lahore",
-  "categories": [
-   "BBQ"
-  ],
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/a9e7/corny-kabab-wapda-town"
-  ]
- },
- "Sugar Valley|Wapda Town": {
-  "address": "21-F, Wapda Town, Lahore",
-  "categories": [
-   "Cafés"
-  ],
-  "description_extra": "Ice cream, waffles and iced coffee.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/y54j/sugar-valley-ice-cream-parlor"
-  ]
- },
- "Mangal|Packages Mall": {
-  "address": "Food Court, Packages Mall, Main Walton Road, Nishtar Town, Lahore",
-  "hours": "11:00 am – 12:00 am",
-  "categories": [
-   "BBQ"
-  ],
-  "description_extra": "Arabian shawarma, BBQ platters, mandi and broast.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/p4zn/mangal-arabian-kitchen-packages"
-  ]
- },
- "Besterio|Packages Mall": {
-  "address": "Food Court, Packages Mall, Main Walton Road, Nishtar Town, Lahore",
-  "phone": "+92 322 8054464",
-  "categories": [
-   "BBQ",
-   "Burgers"
-  ],
-  "description_extra": "Portuguese rotisserie chicken, burgers and rice bowls.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/l9pc/besteiro-portuguese-chicken-packages"
-  ]
- },
- "IceCurl|DHA": {
-  "address": "20-TT, Lalak Chowk, Sector T, DHA Phase 2, Lahore",
-  "hours": "2:00 pm – 11:30 pm",
-  "categories": [
-   "Cafés"
-  ],
-  "description_extra": "Rolled ice cream.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/t7na/ice-curl"
-  ]
- },
- "Frozi|DHA": {
-  "address": "Lalak Chowk, Sector T, DHA Phase 2, Lahore",
-  "hours": "3:00 pm – 12:00 am",
-  "categories": [
-   "Cafés"
-  ],
-  "description_extra": "Frozen desserts and popsicles.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/wswe/frozi-wswe"
-  ]
- },
- "DUMx|Johar Town": {
-  "address": "13, Block G, Phase 1, Johar Town, Lahore",
-  "categories": [
-   "Burgers"
-  ],
-  "description_extra": "Spicy broast.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/ilo0/dumx-broast-johar-town"
-  ]
- },
- "DUMx|Bahria Town": {
-  "address": "Shop 4-5, Zainab Center, near Talwar Chowk, Bahria Town, Lahore",
-  "categories": [
-   "Burgers"
-  ],
-  "description_extra": "Spicy broast.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/n9qc/dumx-broast-bahria"
-  ]
- },
- "DUMx|DHA": {
-  "address": "Plaza 5, Block F, DHA Phase 1, Lahore",
-  "categories": [
-   "Burgers"
-  ],
-  "description_extra": "Spicy broast.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/unqt/dumx-unqt"
-  ]
- },
- "DUMx|Jail Road": {
-  "address": "Shadman 1, Jail Road, Lahore",
-  "categories": [
-   "Burgers"
-  ],
-  "description_extra": "Spicy broast.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/m4e2/dumx-broast-jail-road"
-  ]
- },
- "Qabail|Johar Town": {
-  "address": "429 Main Boulevard, Block G4, Phase 2, Johar Town, Lahore",
-  "phone": "+92 42 35290204",
-  "hours": "12:00 pm – 1:00 am",
-  "lat": 31.474236,
-  "lng": 74.2712004,
-  "categories": [
-   "BBQ",
-   "Pakistani"
-  ],
-  "description_extra": "Afghan, BBQ and Pakistani food.",
-  "sources": [
-   "https://www.openstreetmap.org/"
-  ]
- },
- "IceCurl|Johar Town": {
-  "address": "Emporium Mall, Abdul Haq Road, Johar Town, Lahore",
-  "lat": 31.4676982,
-  "lng": 74.2645377,
-  "categories": [
-   "Cafés"
-  ],
-  "description_extra": "Rolled ice cream.",
-  "sources": [
-   "https://www.openstreetmap.org/"
-  ]
- },
- "Deenz Food|Ferozpur Road": {
-  "address": "18 KM Ferozpur Road, near GO Petrol Pump, Lahore",
-  "categories": [
-   "Pakistani"
-  ],
-  "sources": [
-   "https://dts.punjab.gov.pk/system/files/registered-restaurants.pdf"
-  ]
- },
- "Eighty Twenty|Askari": {
-  "categories": [
-   "Burgers"
-  ],
-  "description_extra": "Smash burgers, wraps and loaded fries.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/rvny/eighty-twenty-fazaiya"
-  ]
- },
- "Eighty Twenty|Johar Town": {
-  "categories": [
-   "Burgers"
-  ],
-  "description_extra": "Smash burgers, wraps and loaded fries.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/dqia/eighty-twenty-smash-burger-johar-town"
-  ]
- },
- "The Cheese Factor|DHA": {
-  "address": "32/5, Sector A, DHA Phase 1, Lahore",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/a2fa/the-cheese-factor-dha"
-  ]
- },
- "Bhooka Brigade|DHA": {
-  "categories": [
-   "Pizza"
-  ],
-  "description_extra": "Pizza and fast food.",
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/s5lp/bhooka-brigade"
-  ]
- },
- "Grill Badshah|Cantt": {
-  "categories": [
-   "BBQ"
-  ],
-  "sources": [
-   "https://www.foodpanda.pk/restaurant/fm1p/grill-badshah-saddar"
-  ]
- }
+  "_note": "Details found by web search for docs/restaurants_data.md partners. Key: 'name|area'. Only facts a cited source states.",
+  "Hotsi BBQ Shawarma|Allama Iqbal Town": {
+    "address": "Plot 505, Karim Block Allama Iqbal Town",
+    "categories": [
+      "BBQ"
+    ],
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/v6zc",
+      "https://www.google.com/maps/search/?api=1&query=Hotsi%20BBQ%20Shawarma&query_place_id=ChIJCTXLSPEDGTkRrqi7UsW62qA",
+      "https://www.instagram.com/hotsi_official/"
+    ],
+    "phone": "+92 340 4112112",
+    "lat": 31.507344,
+    "lng": 74.277911,
+    "hours": "2:00 pm – 4:00 am",
+    "website": "https://www.facebook.com/HotsiShawarma1",
+    "google_maps": {
+      "title": "Hotsi BBQ Shawarma",
+      "place_id": "ChIJCTXLSPEDGTkRrqi7UsW62qA",
+      "rating": 3.8,
+      "reviews": 388,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi0m-dgRM32hWJKocmDCDoN5EyIsJIjnJoCarJairzn3d-uuWOqH1XwJmhKV-9zS3NKlHYWAZq9t1p2DGs4w-VMw9rvTD2IuJCkOF0JVtQSR7IbNg_RK-E8vJJ53A0P7rJG0tjUvg=w408-h306-k-no",
+      "category": "Restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/aff83acc-bb34-5f42-8ffa-18ca56b4ad6c/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/aff83acc-bb34-5f42-8ffa-18ca56b4ad6c/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/aff83acc-bb34-5f42-8ffa-18ca56b4ad6c/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/hotsi_official/"
+  },
+  "Villa The Grand Buffet|Gulberg": {
+    "address": "67 MM Alam Rd, Block B1 Block B 1 Gulberg III",
+    "phone": "+92 311 1777241",
+    "hours": "Dinner 7:00 pm – 11:00 pm",
+    "price_per_person": 3395,
+    "sources": [
+      "https://dts.punjab.gov.pk/system/files/registered-restaurants.pdf",
+      "https://blogpakistan.pk/best-dinner-buffet-restaurants-in-lahore",
+      "https://www.google.com/maps/search/?api=1&query=Villa%20%7C%20The%20Grand%20Buffet&query_place_id=ChIJzVjKHacFGTkR1B_Hr2EH9iA",
+      "https://www.instagram.com/villagrandbuffet/"
+    ],
+    "lat": 31.516521,
+    "lng": 74.352765,
+    "website": "https://www.instagram.com/villagrandbuffet/",
+    "google_maps": {
+      "title": "Villa | The Grand Buffet",
+      "place_id": "ChIJzVjKHacFGTkR1B_Hr2EH9iA",
+      "rating": 3.9,
+      "reviews": 7232,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiH-ODlUHwoBy9LvylQb7yMGq6EGr2JIJ6yWv45B37KZ_R58NRJUsDK-C47T-z3MbecMCN213_twR7o_H7KoM-SdPc4De3u5RL99wGYObJoG-3UHFpZreXerHTgK8KBHz43odkdQ0ipWBZU=w408-h544-k-no",
+      "category": "Buffet restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/9d0d8f94-8509-553e-91cd-17201d88f97b/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/villagrandbuffet/"
+  },
+  "Villa The Grand Buffet|Lake City": {
+    "address": "Plot No.C43-25, Canal Commercial, Street 44, Canal Commercial, Block M 3 A Lake City",
+    "phone": "+92 311 1777480",
+    "sources": [
+      "https://app.wanderlog.com/place/details/2924095",
+      "https://www.google.com/maps/search/?api=1&query=Villa%20The%20Grand%20Buffet%20Lake%20City&query_place_id=ChIJZck-DcKrGTkRBSK-X-eMAxc",
+      "https://www.instagram.com/villalakecity/"
+    ],
+    "lat": 31.369136,
+    "lng": 74.256099,
+    "hours": "12:00 pm – 11:00 pm",
+    "google_maps": {
+      "title": "Villa The Grand Buffet Lake City",
+      "place_id": "ChIJZck-DcKrGTkRBSK-X-eMAxc",
+      "rating": 3.8,
+      "reviews": 3044,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiA9f0qmAOjAU3EqEmOU8irg1WVHpF2_nJV_RwFNdDtg0BaIYY4-mBBK-dfDTUqOIgsevoSxr797Ho2JVGC_29wfQtK7Dr5SrNoCMEgRUTlLqli0_mexVscbLJY1L9ZGmG-X_4y=w426-h240-k-no",
+      "category": "Buffet restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/c6f28e2a-5607-5331-a6b8-bc60135e184b/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/c6f28e2a-5607-5331-a6b8-bc60135e184b/photos/g-2.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/villalakecity/"
+  },
+  "Tofu|Lake City": {
+    "categories": [
+      "Chinese"
+    ],
+    "description_extra": "Chinese and Thai.",
+    "sources": [
+      "https://foodpanda.pk/restaurant/f288/tofu-chinese-and-thai-lake-city",
+      "https://www.google.com/maps/search/?api=1&query=TOFU%20Chinese%20%26%20Thai%20Lake%20City&query_place_id=ChIJ_cAXMgCrGTkRCyELvLHbZ7E"
+    ],
+    "address": "C3-4, Business Bay, Lake City, Business, Block M 1 Bay",
+    "phone": "+92 322 2333016",
+    "lat": 31.35614,
+    "lng": 74.239338,
+    "hours": "1:00 pm – 2:00 am",
+    "google_maps": {
+      "title": "TOFU Chinese & Thai Lake City",
+      "place_id": "ChIJ_cAXMgCrGTkRCyELvLHbZ7E",
+      "rating": 4.2,
+      "reviews": 47,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgbX1ncF3FOHsj4t1vZlmi6mMc3G_zf1WSBcy00KthjsY5QO1xgXfYhaSBP425cYDgIZc3kq9wJFIiYgjC8jp0rlxRJuBU7mWph6xH51kxr0QorJu530of6Kab9cR6gQyMXJljLZUp9uDCM=w408-h544-k-no",
+      "category": "Chinese restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/73504804-b51f-5029-ac40-005ea831c75b/photos/g-1.jpg"
+    ],
+    "image_source": "google_maps"
+  },
+  "Super Grill Burger|Allama Iqbal Town": {
+    "categories": [
+      "Burgers"
+    ],
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/v7rx/super-grill-burger-v7rx",
+      "https://www.google.com/maps/search/?api=1&query=Super%20Grill%20Burger&query_place_id=ChIJLdFmyiIdGTkRXZuKMvturek"
+    ],
+    "address": "674 Umer block, Al Qamar plaza, Kareem park, Umar Block Allama Iqbal Town",
+    "phone": "+92 300 7191012",
+    "lat": 31.507208,
+    "lng": 74.280217,
+    "hours": "3:00 pm – 4:00 am",
+    "google_maps": {
+      "title": "Super Grill Burger",
+      "place_id": "ChIJLdFmyiIdGTkRXZuKMvturek",
+      "rating": 4.3,
+      "reviews": 1744,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjuyQeanQG4pU8Y7ukmkQSXLcEjZ3TnXDCjGSo67vjMlcZ4Ov8Cm8nMSQFHhtwd2NsUgL_WhaMG1HtoLSH4-76egOYVRRPWWEaoRhyIGD8mfp2QgorLWcEANLHY4rFy-ZVrnDVEZlZTPoWg=w408-h544-k-no",
+      "category": "Fast food restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/1f1b670a-dd75-5dfd-94dd-517521f6f53c/photos/g-1.jpg"
+    ],
+    "image_source": "google_maps"
+  },
+  "Laal Qila|Barkat Market": {
+    "address": "12 Main Boulevard Garden Town, Babar Block Garden Town",
+    "phone": "+92 304 1115745",
+    "hours": "Dinner buffet from 7:00 pm",
+    "categories": [
+      "Pakistani",
+      "Buffet"
+    ],
+    "sources": [
+      "https://app.wanderlog.com/place/details/1990494",
+      "https://blogpakistan.pk/best-dinner-buffet-restaurants-in-lahore",
+      "https://www.google.com/maps/search/?api=1&query=LalQila%20Restaurant&query_place_id=ChIJGxel0HEEGTkRqIgEYNreomE",
+      "https://www.instagram.com/lalqilalahore/"
+    ],
+    "lat": 31.501385,
+    "lng": 74.323139,
+    "website": "http://www.lalqila.com/lahore/",
+    "google_maps": {
+      "title": "LalQila Restaurant",
+      "place_id": "ChIJGxel0HEEGTkRqIgEYNreomE",
+      "rating": 4.1,
+      "reviews": 10047,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg0HuLRuvnmn5hNMsLqqmrqvzl796AhCk792YEe7OqWHXs28cGSWqPOBaexvh6-RIWn9P2zqTpNjJXnqFU_VsBFRPw9Rwye_PTXkV7wCMAYw_Z4K4yulg64FcD7FoGLDRcsSE6SRQ=w426-h240-k-no",
+      "category": "Buffet restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/55dd5af8-9bfc-5dea-8f53-f512adee3b88/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/55dd5af8-9bfc-5dea-8f53-f512adee3b88/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/55dd5af8-9bfc-5dea-8f53-f512adee3b88/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/lalqilalahore/"
+  },
+  "Ranchers|Baghbanpura": {
+    "address": "Grand Trunk Rd, Baghbanpura",
+    "categories": [
+      "Burgers"
+    ],
+    "website": "https://rancherscafe.com/",
+    "sources": [
+      "https://dts.punjab.gov.pk/system/files/registered-restaurants.pdf",
+      "https://www.google.com/maps/search/?api=1&query=Ranchers&query_place_id=ChIJH1ebEQAbGTkR3s8IaJGv5lM",
+      "https://www.instagram.com/rancherscafe/"
+    ],
+    "phone": "+92 51 111 577 677",
+    "lat": 31.579012,
+    "lng": 74.368358,
+    "hours": "11:00 am – 1:45 am",
+    "google_maps": {
+      "title": "Ranchers",
+      "place_id": "ChIJH1ebEQAbGTkR3s8IaJGv5lM",
+      "rating": 4.8,
+      "reviews": 7256,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiAZ55my0SC4sqoa-EWY5ANq1fsjPyHxFfjUavitXxbTvpBMK966IUlB5Iv3CNIuKLGlm4EjNUuK85ViIbUtSPgBVbuCoV7iiu-FiqUWt5cDOe7yJ6mz2sDE4tG2i6t_vknOVyoVA=w408-h408-k-no",
+      "category": "Fast food restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/71ffcc32-e83f-53b4-97b7-023129eff4a6/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/71ffcc32-e83f-53b4-97b7-023129eff4a6/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/71ffcc32-e83f-53b4-97b7-023129eff4a6/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/rancherscafe/"
+  },
+  "Ranchers|Johar Town": {
+    "categories": [
+      "Burgers"
+    ],
+    "website": "https://www.rancherscafe.com/",
+    "sources": [
+      "https://wanderlog.com/place/details/11584477/ranchers",
+      "https://www.foodpanda.pk/restaurant/ao5j/ranchers-cafe",
+      "https://www.google.com/maps/search/?api=1&query=Ranchers&query_place_id=ChIJ08-iZ7wBGTkRDCRcGP1U9B4",
+      "https://www.instagram.com/rancherscafe/"
+    ],
+    "address": "Block G3 Block G Phase 2 Johar Town",
+    "phone": "+92 51 111 577 677",
+    "lat": 31.471619,
+    "lng": 74.277464,
+    "hours": "11:00 am – 1:45 am",
+    "google_maps": {
+      "title": "Ranchers",
+      "place_id": "ChIJ08-iZ7wBGTkRDCRcGP1U9B4",
+      "rating": 4.6,
+      "reviews": 9229,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiTCodYYT0BPYZvxpbB7EUudT2djMUjhH_0fvVcy1GzTtVP0Uj2lqzmGfPKDlmfo9TQyaRMQ4HJm3RSwv3guCX3ELBi9RfVApSdh8Gz6s9Xm0f2K0mJtu-kpSewlq6uSVoaGjdH=w408-h408-k-no",
+      "category": "Fast food restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/044939cc-9720-5a1c-916a-f9940cd669d3/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/044939cc-9720-5a1c-916a-f9940cd669d3/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/044939cc-9720-5a1c-916a-f9940cd669d3/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/rancherscafe/"
+  },
+  "Ranchers|Gulberg": {
+    "categories": [
+      "Burgers"
+    ],
+    "website": "https://rancherscafe.com/",
+    "sources": [
+      "https://wanderlog.com/place/details/11584477/ranchers",
+      "https://www.foodpanda.pk/restaurant/xnsd/ranchers-gulberg",
+      "https://www.google.com/maps/search/?api=1&query=Ranchers&query_place_id=ChIJiZHar6IFGTkRMQT2JdtAqXk",
+      "https://www.instagram.com/rancherscafe/"
+    ],
+    "address": "Mall 1Gulberg, Block D1 Gulberg III",
+    "phone": "+92 42 35878855",
+    "lat": 31.518603,
+    "lng": 74.345869,
+    "hours": "11:00 am – 1:45 am",
+    "google_maps": {
+      "title": "Ranchers",
+      "place_id": "ChIJiZHar6IFGTkRMQT2JdtAqXk",
+      "rating": 4.7,
+      "reviews": 7490,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjvIKWF0qidBwlIzPuIkZoGWPnW447--ig1YB37dOtDz1a8mq69uf1R3pNX4ZclAb6-XERjr4l6-ddXz-zVN2gS7VpPM_bIj9DTI_yaFpvDUfGW5P-5nUhyJh_ZtsmFXcUYDNp4dA=w408-h306-k-no",
+      "category": "Fast food restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/fe71fe1d-1e01-5601-8605-57ec48cdd01e/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/fe71fe1d-1e01-5601-8605-57ec48cdd01e/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/fe71fe1d-1e01-5601-8605-57ec48cdd01e/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/rancherscafe/"
+  },
+  "Steak Studio|Johar Town": {
+    "address": "69, Iqbal Avenue Cooperative Housing Society - Phase I Iqbal Avenue Housing Society",
+    "phone": "+92 300 4554999",
+    "hours": "Mon–Wed 12:00 pm – 1:00 am · Thu 12:00 pm – 2:00 am · Fri 12:00 pm – 1:30 am · Sat 12:00 pm – 1:00 am · Sun 12:00 pm – 1:30 am",
+    "categories": [
+      "Continental",
+      "BBQ"
+    ],
+    "sources": [
+      "https://graana.com/blog/finding-the-best-steakhouse-in-lahore",
+      "https://dts.punjab.gov.pk/system/files/registered-restaurants.pdf",
+      "https://propakistani.pk/foodnama/10-best-juicy-grilled-steaks-places-in-lahore/",
+      "https://www.google.com/maps/search/?api=1&query=Steak%20Studio%20-%20Johar%20Town&query_place_id=ChIJYRQ8KLEBGTkRfLTPERBKuVU",
+      "https://www.instagram.com/steak_studio_jt_lahore/"
+    ],
+    "lat": 31.446617,
+    "lng": 74.270472,
+    "google_maps": {
+      "title": "Steak Studio - Johar Town",
+      "place_id": "ChIJYRQ8KLEBGTkRfLTPERBKuVU",
+      "rating": 4.3,
+      "reviews": 2665,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whed7IaPnAW87mZzRhlhRSDcMJ_yHzhaMl6umYJLsyPRh4Imj2SY6r_Pqh0H2uU5Ny_7aYxzzQdosSg6lJIvTfjNoC79YPHtI_E7TDdAQPFaKr3tUvzcez-iMB2ij4J7IOSydfu=w408-h306-k-no",
+      "category": "Steak house"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/31b4fa95-0832-50e4-aab7-45211c2a5b58/photos/g-1.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/steak_studio_jt_lahore/"
+  },
+  "Fiery|Cantt": {
+    "name": "Fiery Fried Chicken",
+    "address": "1, PAF Market, Sarfaraz Rafiqui Rd, Cantt",
+    "categories": [
+      "Burgers"
+    ],
+    "description_extra": "Fried chicken, burgers and fries.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/ys45/fiery-fried-chicken-cantt",
+      "https://www.google.com/maps/search/?api=1&query=Fiery%20Fried%20Chicken&query_place_id=ChIJZ81uQT4HGTkRg7xNJcDjaw4",
+      "https://www.instagram.com/fieryfriedchicken/"
+    ],
+    "phone": "+92 311 1134379",
+    "lat": 31.519889,
+    "lng": 74.381835,
+    "hours": "12:00 pm – 2:00 am",
+    "google_maps": {
+      "title": "Fiery Fried Chicken",
+      "place_id": "ChIJZ81uQT4HGTkRg7xNJcDjaw4",
+      "rating": 4.1,
+      "reviews": 197,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjaxG9sBaRdSXNk9cuZ9APltoI6EYv5-wmQEsqwsynKLurzAj2KDhA-wqF5TxrTtrsPhqVo2H1U4__qHOhKuavxVXPtODuumWDrIqnsH9n5XjuM2vVUUJUKsAfZPM-cHLqiWYJCRqieTeW2=w408-h544-k-no",
+      "category": "Fast food restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/938e3430-f25e-552d-864c-ed5b97ce6eb7/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/938e3430-f25e-552d-864c-ed5b97ce6eb7/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/938e3430-f25e-552d-864c-ed5b97ce6eb7/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/fieryfriedchicken/"
+  },
+  "DUMx|Shalimar Link Road": {
+    "address": "Shalimar Link Road, Singhpura",
+    "categories": [
+      "Burgers"
+    ],
+    "description_extra": "Spicy broast.",
+    "sources": [
+      "https://foodpanda.pk/restaurant/gtyo/dumx-broast-shalamar",
+      "https://www.google.com/maps/search/?api=1&query=DUMx%20Broast%20%7C%20Shalamar&query_place_id=ChIJJyBzSvUbGTkRZ6JK9faNmBo",
+      "https://www.instagram.com/dumx_official/"
+    ],
+    "phone": "+92 311 1113869",
+    "lat": 31.578831,
+    "lng": 74.381064,
+    "hours": "Mon–Sat 12:30 pm – 3:00 am · Sun 1:00 pm – 3:00 am",
+    "website": "https://dumxbroast.com/",
+    "google_maps": {
+      "title": "DUMx Broast | Shalamar",
+      "place_id": "ChIJJyBzSvUbGTkRZ6JK9faNmBo",
+      "rating": 4.6,
+      "reviews": 1316,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wje1tr3adfnw657SdCNYm_b04zmMUlwlXU5xBdcgdEjdm-gN27SKiPZ-cIyIW3UFfa_YKb4Th5Z2Cg6yh58MKXQZqKuH2W-HwPxEv47K2MHkqGYC3sFKQjdI2FvBZ2yrAaS2t9ynA=w408-h408-k-no",
+      "category": "American restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/c6afabe8-ddf3-5522-b4b9-1de7e6aaaaa6/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/c6afabe8-ddf3-5522-b4b9-1de7e6aaaaa6/photos/g-2.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/dumx_official/"
+  },
+  "Steak Studio|Canal Bank Road": {
+    "address": "Main Canal Bank Road, 184 A, Block A Iqbal Avenue Phase 3 Iqbal Avenue - Phase 3",
+    "phone": "+92 302 4554999",
+    "hours": "1:00 pm – 1:00 am",
+    "categories": [
+      "Continental",
+      "BBQ"
+    ],
+    "sources": [
+      "https://graana.com/blog/finding-the-best-steakhouse-in-lahore",
+      "https://www.google.com/maps/search/?api=1&query=Steak%20Studio%20-%20Canal%20Branch&query_place_id=ChIJQaVpPPn_GDkR7ZcppptBfM0",
+      "https://www.instagram.com/steak_studio_cb_lahore/"
+    ],
+    "lat": 31.427665,
+    "lng": 74.184817,
+    "website": "https://steakstudio.com.pk/",
+    "google_maps": {
+      "title": "Steak Studio - Canal Branch",
+      "place_id": "ChIJQaVpPPn_GDkR7ZcppptBfM0",
+      "rating": 4.4,
+      "reviews": 2633,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgV8vJUJyJtTYB_K4LqwDoklzkT43OXC4sNGw0d3VqcRnNCOwsvzDznd4zOZL8yUqD7TeGQFyfxeV-dPtIZBfA78FKnZTSHSk7hJkSxXEPccmRCSxMLg4B8P2yncWyWAXQU_VrbNQ=w426-h240-k-no",
+      "category": "Steak house"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/262dd991-d0c8-5929-9f62-761b057495ae/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/262dd991-d0c8-5929-9f62-761b057495ae/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/262dd991-d0c8-5929-9f62-761b057495ae/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/steak_studio_cb_lahore/"
+  },
+  "Craft Burger|DHA": {
+    "address": "232, Sector FF, DHA Phase 4, Lahore",
+    "categories": [
+      "Burgers"
+    ],
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/yos1/craft-burger",
+      "https://www.instagram.com/craft_burger_pk/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/e75f334c-8551-5a65-a5dc-baf5fa1da30b/photos/ig-1.jpg"
+    ],
+    "image_source": "instagram",
+    "instagram": "https://www.instagram.com/craft_burger_pk/"
+  },
+  "Jaybees|DHA": {
+    "address": "DHA T-Block, Street No. 8, Civic Commercial Area Sector T DHA Phase 2",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/koxz/jay-bees-t-block-dha-koxz",
+      "https://www.google.com/maps/search/?api=1&query=Jay%20Bee's%20DHA%20T-Block&query_place_id=ChIJ87SfJt0FGTkRxudnFl5YRbw"
+    ],
+    "phone": "+92 321 4440845",
+    "lat": 31.473837,
+    "lng": 74.401589,
+    "hours": "Mon–Fri 3:00 pm – 1:00 am · Sat 3:00 pm – 2:30 am · Sun 2:00 pm – 2:30 am",
+    "website": "https://jaybeesicecream.com/",
+    "google_maps": {
+      "title": "Jay Bee's DHA T-Block",
+      "place_id": "ChIJ87SfJt0FGTkRxudnFl5YRbw",
+      "rating": 4.3,
+      "reviews": 4146,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgQU0GoyHK8RkQ_Mbga1hpy7h84UnDswJUW5RPtKn3EgUgjZUceECyvyTk3RzurBnJRX7BDaBoc6dogKKZFEcSoRpyRsoHdMJ5BCCQowoES7InWtMUlqG01nXBKytp3h3OJ6VV21Jmq3Pro=w408-h307-k-no",
+      "category": "Ice cream shop"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/1d28dfcb-827d-5d1e-9f66-51ee1c1d1e84/photos/g-1.jpg"
+    ],
+    "image_source": "google_maps"
+  },
+  "Saudi Xpress|DHA": {
+    "address": "Sector H Dha Phase 1",
+    "hours": "1:00 pm – 5:30 am",
+    "categories": [
+      "BBQ"
+    ],
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/x4yd/saudi-xpress",
+      "https://www.google.com/maps/search/?api=1&query=Saudi%20Xpress&query_place_id=ChIJTUAREzgFGTkRoCZVzgTQvBQ",
+      "https://www.instagram.com/saudixpress_official/"
+    ],
+    "phone": "+92 311 1100735",
+    "lat": 31.481498,
+    "lng": 74.395364,
+    "google_maps": {
+      "title": "Saudi Xpress",
+      "place_id": "ChIJTUAREzgFGTkRoCZVzgTQvBQ",
+      "rating": 4.1,
+      "reviews": 204,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjX0oJ6fj7GgMiGvFnoi-ri2zmeQvB5t9x4JVy3rAlyVJJM90sBzejxoza4LJ_1tERFdZJ32BCgwkgNYdphVEAi1Z1emZib6mYivWZk8vhAR_Ssk7gpxEo1ux5bfOLzdDLyqqX2Ur7dcvWr=w408-h544-k-no",
+      "category": "Fast food restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/2a56cb74-e62e-546c-bdb8-43acf4105fb2/photos/g-1.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/saudixpress_official/"
+  },
+  "Thalii Restaurant|DHA": {
+    "address": "84, H Block Market, DHA Phase 1, Lahore",
+    "categories": [
+      "Pakistani",
+      "BBQ"
+    ],
+    "description_extra": "BBQ, karahi and handi.",
+    "sources": [
+      "https://foodpanda.pk/restaurant/new/u1mc/thalii-restaurant",
+      "https://www.instagram.com/thaliipk/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/1c3eca92-c107-59ab-a8ca-8adfb4a35f39/photos/ig-1.jpg"
+    ],
+    "image_source": "instagram",
+    "instagram": "https://www.instagram.com/thaliipk/"
+  },
+  "What a Paratha|DHA": {
+    "address": "Plaza H 85, Sector H Dha Phase 1",
+    "categories": [
+      "Pakistani"
+    ],
+    "description_extra": "Stuffed parathas, from pizza paratha to Nutella paratha.",
+    "sources": [
+      "https://www.foodpanda.pk/chain/cn3bc/what-a-paratha-fortress-stadium",
+      "https://www.google.com/maps/search/?api=1&query=What%20a%20Paratha!&query_place_id=ChIJqbAwF_0FGTkR0qU9Dkr_g20",
+      "https://www.instagram.com/whataparatha/"
+    ],
+    "phone": "+92 311 1100927",
+    "lat": 31.482388,
+    "lng": 74.395707,
+    "hours": "Open 24 hours",
+    "website": "https://whataparatha.com.pk/",
+    "google_maps": {
+      "title": "What a Paratha!",
+      "place_id": "ChIJqbAwF_0FGTkR0qU9Dkr_g20",
+      "rating": 4.5,
+      "reviews": 1768,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhNd1WGArNc6qZLoLTb76YBIBAAf92T88rMo11XoaAWVMrpGDPn6px53ZQ275vuA-tYFJso7ANUEcVoYcHFyWLYP0pKkThxumIuWhwEsF1-ZaH2x1VI4SY2h-fRYqtuN4jbgaA=w408-h301-k-no",
+      "category": "Fast food restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/28d261f2-5b54-5e32-b80f-b42f899c73cb/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/28d261f2-5b54-5e32-b80f-b42f899c73cb/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/28d261f2-5b54-5e32-b80f-b42f899c73cb/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/whataparatha/"
+  },
+  "What a Paratha|Johar Town": {
+    "address": "391-F M A Road, Block F Phase 1 Johar Town",
+    "categories": [
+      "Pakistani"
+    ],
+    "description_extra": "Stuffed parathas, from pizza paratha to Nutella paratha.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/s6ko/what-a-paratha-johar-town/reviews",
+      "https://www.google.com/maps/search/?api=1&query=What%20a%20Paratha!&query_place_id=ChIJD_t0t18BGTkRSlk8UM7VQSk",
+      "https://www.instagram.com/whataparatha/"
+    ],
+    "phone": "+92 311 1100927",
+    "lat": 31.464965,
+    "lng": 74.289823,
+    "hours": "Open 24 hours",
+    "website": "http://whataparatha.com.pk/",
+    "google_maps": {
+      "title": "What a Paratha!",
+      "place_id": "ChIJD_t0t18BGTkRSlk8UM7VQSk",
+      "rating": 4.3,
+      "reviews": 6987,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wia-9dONaI-ZLhPlv6mkWnXmEgkqDVQ76DFnwH0Zx7ySpYu6ljii005IluQIw1ckNGc-J8ECvQWPpks3XJEg8PoUBKxvxvt-9lXD6yVx_iCyKXOGekgj6cAcuZXzyqxf437M46N9Q=w426-h240-k-no",
+      "category": "Fast food restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/a9615867-c4ea-5999-a96d-19084ca74ba2/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/a9615867-c4ea-5999-a96d-19084ca74ba2/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/a9615867-c4ea-5999-a96d-19084ca74ba2/photos/g-3.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/a9615867-c4ea-5999-a96d-19084ca74ba2/photos/g-4.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/whataparatha/"
+  },
+  "Artisano Cheese Factor|DHA": {
+    "address": "Lalik jan chowk, Sector C Sector T DHA Phase 2",
+    "categories": [
+      "Pizza"
+    ],
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/u6e1/artisano-cheese-factory",
+      "https://www.google.com/maps/search/?api=1&query=ARTISANO%20CHEESE%20FACTORY&query_place_id=ChIJDdE5VdsJGTkR_XOpe3ZG6jI"
+    ],
+    "phone": "+92 301 0606777",
+    "lat": 31.474144,
+    "lng": 74.401752,
+    "hours": "12:05 pm – 2:00 am",
+    "google_maps": {
+      "title": "ARTISANO CHEESE FACTORY",
+      "place_id": "ChIJDdE5VdsJGTkR_XOpe3ZG6jI",
+      "rating": 4.4,
+      "reviews": 116,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgMKiIBt7fU76cwV-0_0X9enABAMu8LverWLFPzGDFTENfEceXgVc4f2CT1l8F_0rXisAi_jDPzBhVztLL4kpUynHNp-c-jDZBhzKv9I_faZvrS1MwpRJ7nOpOJ0bwUvJ5LUGg3gzR9cuw=w408-h306-k-no",
+      "category": "Pizza restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/9c5f8bdc-71be-51ec-9131-f411a6043c78/photos/g-1.jpg"
+    ],
+    "image_source": "google_maps"
+  },
+  "Kunafa House|Gulberg": {
+    "address": "94-D/1 Gaba St, Block D1 Gulberg III",
+    "categories": [
+      "Cafés"
+    ],
+    "description_extra": "Kunafa desserts: cheese, Lotus, Nutella and pistachio.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/u6jd/kunafa-house-u6jd",
+      "https://www.google.com/maps/search/?api=1&query=Kunafa%20House&query_place_id=ChIJuxXnQj4FGTkRUWxTmmrA52w",
+      "https://www.instagram.com/kunafahousepk/"
+    ],
+    "phone": "+92 333 7401931",
+    "lat": 31.518593,
+    "lng": 74.346376,
+    "hours": "Mon–Thu 3:00 pm – 1:30 am · Fri–Sat 3:00 pm – 2:00 am · Sun 3:00 pm – 1:30 am",
+    "website": "http://www.kunafahouse.pk/",
+    "google_maps": {
+      "title": "Kunafa House",
+      "place_id": "ChIJuxXnQj4FGTkRUWxTmmrA52w",
+      "rating": 4.2,
+      "reviews": 46,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjy-2gzdE749yIktjwr0Rg2ZMrblH1Ugl_Dg73z2pUvE7eBUH7kw07-N2yx9JC_txhLkuAiqrQHB96WTmVdep66lrIox49EhFo_U-q5v1WoVF-s_NtvJfq_3kForE28RtBGavaRIlryME1U=w408-h428-k-no",
+      "category": "Dessert shop"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/8781bda6-567d-5d2d-8ee0-2fac4d4c1955/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/8781bda6-567d-5d2d-8ee0-2fac4d4c1955/photos/g-3.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/8781bda6-567d-5d2d-8ee0-2fac4d4c1955/photos/g-4.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/kunafahousepk/"
+  },
+  "New Beijing Chinese|Gulberg": {
+    "address": "Block A Gulberg 2",
+    "categories": [
+      "Chinese"
+    ],
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/mhb8/new-beijing-express-chinese-restaurant",
+      "https://www.google.com/maps/search/?api=1&query=New%20Beijing%20Chinese%20Restaurant&query_place_id=ChIJ7cvvYfcEGTkRzLhNsLFMTeo",
+      "https://www.instagram.com/new.beijing.chinese.restaurant/"
+    ],
+    "phone": "+92 42 35757806",
+    "lat": 31.522773,
+    "lng": 74.346961,
+    "hours": "12:00 pm – 1:00 am",
+    "website": "https://m.facebook.com/Newbeijingchineserestaurant.lahore/",
+    "google_maps": {
+      "title": "New Beijing Chinese Restaurant",
+      "place_id": "ChIJ7cvvYfcEGTkRzLhNsLFMTeo",
+      "rating": 4.1,
+      "reviews": 1184,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wit6g_aYVMpyywi2gOD49CAKG1jFgbBa8HDzhRVX9FQGpsLh1XxfRBZWtv4PyTmTc1noiK3Xuze_dAaChc6_jrhC2BPNS8zlFjUc6dnQb59Vp4ZH5k1zuEBNXEc8Y6JNOoEykUm6mabhaGV=w408-h306-k-no",
+      "category": "Chinese restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/8f49b85b-c4c5-5d2e-8ad2-2f654ef07920/photos/g-1.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/new.beijing.chinese.restaurant/"
+  },
+  "Ocean Cup|Gulberg": {
+    "address": "Mall 94 fashion ave, Gaba St, Block D1 Gulberg III",
+    "hours": "11:00 am – 1:00 am",
+    "categories": [
+      "Cafés",
+      "Continental"
+    ],
+    "description_extra": "Coffee, tea, desserts and continental food.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/jxqx/ocean-cup",
+      "https://www.google.com/maps/search/?api=1&query=Ocean%20Cup&query_place_id=ChIJSQtsKRYFGTkRgtmmOPBxOI8",
+      "https://www.instagram.com/oceancup.pk/"
+    ],
+    "phone": "+92 302 0078601",
+    "lat": 31.518603,
+    "lng": 74.346359,
+    "google_maps": {
+      "title": "Ocean Cup",
+      "place_id": "ChIJSQtsKRYFGTkRgtmmOPBxOI8",
+      "rating": 3.9,
+      "reviews": 106,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjnhEgOGlFTTRUkzGxs_CrMSI3fREPzNloP2Ab_N_qALPLCjGVacbhzLoUyLiMSQyGNgQhahYAaiGPU2oI7tossstGyYPxBLtQAwKTSWacaSX00hNd5Aqh7gXc9_qYga9S33ODim8jl5pLw=w408-h544-k-no",
+      "category": "Coffee shop"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/f180a168-d731-5162-b596-8c270323ec80/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/f180a168-d731-5162-b596-8c270323ec80/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/f180a168-d731-5162-b596-8c270323ec80/photos/g-3.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/f180a168-d731-5162-b596-8c270323ec80/photos/g-4.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/oceancup.pk/"
+  },
+  "Butcher’s Burger|Faisal Town": {
+    "categories": [
+      "Burgers"
+    ],
+    "sources": [
+      "https://foodpanda.pk/restaurant/tm94/butchers-burger-faisal-town",
+      "https://www.google.com/maps/search/?api=1&query=Butcher's%20Burger&query_place_id=ChIJdQ_VzvIDGTkRfoKbR4pQonQ",
+      "https://www.instagram.com/butchersburger/"
+    ],
+    "address": "Plot 10 C1, moon market, Civic Center Commercial Area Faisal Town",
+    "phone": "+92 304 4700262",
+    "lat": 31.475215,
+    "lng": 74.305721,
+    "hours": "4:00 pm – 4:00 am",
+    "google_maps": {
+      "title": "Butcher's Burger",
+      "place_id": "ChIJdQ_VzvIDGTkRfoKbR4pQonQ",
+      "rating": 4.1,
+      "reviews": 740,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whv0_jKHiTECbkSv5ivk_wJdPGitmM0Hu23BNNrLulwJg9S28B-NLBaxcLFEag0bTBzWJft7_I0W0sqsP3CboPFElu7tx8ViK-qXaFKYQvqtKBSvxLLXX24qqga5IHOHRvpNiS0Kw=w408-h305-k-no",
+      "category": "Restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/4e1315d3-3746-5d6b-8a4f-1a7caae53789/photos/g-1.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/butchersburger/"
+  },
+  "Swad by Siddique Sons Premium|Gulberg": {
+    "address": "Ghalib Rd, Block C1 Block C 1 Gulberg III",
+    "categories": [
+      "Pakistani"
+    ],
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/k5os/swad-premium-by-siddique-sons-k5os",
+      "https://reviewmaster.pk/?p=7520",
+      "https://www.google.com/maps/search/?api=1&query=Swad%20Premium%20by%20Siddique%20Sons&query_place_id=ChIJawIJ4QUFGTkRLAEqnPzezTQ",
+      "https://www.instagram.com/premium_sawad_by_siddique_sons/"
+    ],
+    "phone": "+92 328 2822252",
+    "lat": 31.513407,
+    "lng": 74.349666,
+    "google_maps": {
+      "title": "Swad Premium by Siddique Sons",
+      "place_id": "ChIJawIJ4QUFGTkRLAEqnPzezTQ",
+      "rating": 4.7,
+      "reviews": 3875,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg9foQOHiJUSHDEHCgAZJe1jfdhBdogPCPpmzayM-ktqkd10pZVX3bquiVy9iitfNsabKCmtT8iKjtYETbkBLDDu1zqB_ZD_YRmK7-aNuOZxoUxu2oIjevSlLNCEBxvJeXrv29oQFeYmTMZ=w426-h240-k-no",
+      "category": "Asian restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/c152bfb5-e4aa-503e-b1cd-198987e8dae8/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/c152bfb5-e4aa-503e-b1cd-198987e8dae8/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/c152bfb5-e4aa-503e-b1cd-198987e8dae8/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/premium_sawad_by_siddique_sons/"
+  },
+  "The Nishat|Gulberg": {
+    "address": "9-A Mian Mehmood Ali Kasoori Rd, Block A3 Block A 3 Gulberg III",
+    "phone": "+92 42 111 000 777",
+    "hours": "Hi-Tea 3:00 pm – 6:00 pm",
+    "website": "https://nishathotels.com/explore/gulberg/",
+    "categories": [
+      "Buffet"
+    ],
+    "description_extra": "Hotel restaurant serving Hi-Tea and dinner buffets.",
+    "sources": [
+      "https://nishatemporium.com/nishat-hotel-gulberg/",
+      "https://www.google.com/maps/search/?api=1&query=The%20Nishat%20Hotel%20-%20Gulberg&query_place_id=ChIJ-aN4wE0EGTkRX5t87J08fgo"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/6aa23422-b79e-5f42-9913-fa6cf888c8ae/photos/cover.jpg"
+    ],
+    "image_source": "https://nishatemporium.com/nishat-hotel-gulberg/wp-content/uploads/2021/02/slide1.jpg",
+    "lat": 31.506842,
+    "lng": 74.356067,
+    "google_maps": {
+      "title": "The Nishat Hotel - Gulberg",
+      "place_id": "ChIJ-aN4wE0EGTkRX5t87J08fgo",
+      "rating": 4.4,
+      "reviews": 4037,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgosrSRsmNDFOe1klR39G4q5WdECZ4FvVg00sqLqXjo_c5ri-bHQ8g0GYPPxcrmpsTI52jfM3Y3fHuz7vOtOxU0GsQCXa2v_GKMdGfLsyGWe21rhssqgYgA4Si8-wMXJoDMCLkj=w408-h408-k-no",
+      "category": "Hotel"
+    }
+  },
+  "Zero Degree|Gulberg": {
+    "address": "shop # G9, Noor Jahan Rd Block c3 Near Liberty Market, Opp Raja Sahib Block C3, Block C 3 Gulberg III",
+    "description_extra": "Discount valid at all Zero Degree branches.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/hkoy/zero-degree",
+      "https://www.google.com/maps/search/?api=1&query=Zero%20Degree%20-%20Gulberg&query_place_id=ChIJLY53sY0FGTkRgeaApgDHe9E",
+      "https://www.instagram.com/0degreepak/"
+    ],
+    "phone": "+92 337 0334733",
+    "lat": 31.507404,
+    "lng": 74.347375,
+    "hours": "Mon–Sat 10:00 am – 3:00 am · Sun 12:00 pm – 3:00 am",
+    "website": "http://www.zerodegreepak.com/",
+    "google_maps": {
+      "title": "Zero Degree - Gulberg",
+      "place_id": "ChIJLY53sY0FGTkRgeaApgDHe9E",
+      "rating": 4.4,
+      "reviews": 883,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgsopXnvBaFIqR7LwBIXZ4YHur-EN7PhkP6a20zzsei8WaDrxcqmWMUCRq460y6P3SBRZWoYBMmy-8ytkmYlihimQVP47PsF-1wQ3pDM7CmJPkJTFrnMw4bEeEjZj6dDXiRFIDD=w408-h307-k-no",
+      "category": "Dessert shop"
+    },
+    "categories": [
+      "Cafés"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/e7643171-fc48-544d-8f66-da74ad814050/photos/g-2.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/0degreepak/"
+  },
+  "Keprek|Gulberg": {
+    "address": "119 P, Mini Market Round About, opposite Outfitters, Block P Gulberg 2",
+    "categories": [
+      "Chinese"
+    ],
+    "description_extra": "Smashed chicken rice bowls with sambal, baos and spring rolls.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/x3t6/keprek-smashed-chicken",
+      "https://www.google.com/maps/search/?api=1&query=Keprek%20Smashed%20Chicken&query_place_id=ChIJB5T9oE8FGTkRBwGoml9Nu9w",
+      "https://www.instagram.com/keprek.pk/"
+    ],
+    "phone": "+92 321 0842000",
+    "lat": 31.521947,
+    "lng": 74.351078,
+    "hours": "Mon–Thu 12:00 pm – 12:00 am · Fri–Sun 12:00 pm – 1:00 am",
+    "website": "https://www.keprek.pk/",
+    "google_maps": {
+      "title": "Keprek Smashed Chicken",
+      "place_id": "ChIJB5T9oE8FGTkRBwGoml9Nu9w",
+      "rating": 4.6,
+      "reviews": 1944,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj9HEpUcg4LPqLYRrZWV34IDNv69I0nyn1WfDFK4ds_mn5LCes0DfytPZEosdVDcKwHT3W8mmN89mCjpNVetDbXQDNmnnc8VCTEZAbjP64DYgGDjhDENKEM7fRlJthXMutRdGmN=w408-h544-k-no",
+      "category": "Fast food restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/ccc21f43-f731-5d33-bd7b-53a79676df7c/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/ccc21f43-f731-5d33-bd7b-53a79676df7c/photos/ig-1.jpg"
+    ],
+    "image_source": "instagram+google_maps",
+    "instagram": "https://www.instagram.com/keprek.pk/"
+  },
+  "Bun Man|Johar Town": {
+    "address": "579 Block F Phase 1 Johar town, Street 13, Johar Block F Phase 1 town",
+    "categories": [
+      "Burgers"
+    ],
+    "description_extra": "Premium smash burgers.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/ylw4/bunman-premium-smash-burgers",
+      "https://www.google.com/maps/search/?api=1&query=BunMan%20-Premium%20smash%20Burgers-&query_place_id=ChIJJVrkcQADGTkRh5Krz0xIgMA",
+      "https://www.instagram.com/bunman_pk/"
+    ],
+    "phone": "+92 323 4873183",
+    "lat": 31.464627,
+    "lng": 74.285023,
+    "hours": "Mon Closed · Tue–Sun 7:00 pm – 2:00 am",
+    "google_maps": {
+      "title": "BunMan -Premium smash Burgers-",
+      "place_id": "ChIJJVrkcQADGTkRh5Krz0xIgMA",
+      "rating": 4.6,
+      "reviews": 61,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgdI_Z-iKEcCZdx1bgtRDBLJgpdE6FcT3vkTqh8hYWVtu28Pnsi7knvMuE4lPV6EGuMiDNroUSrs40b4WZrHduq4iBiNHHI78EYu_J1BilFiXIiQXdPvQJnvP_GbzeoP4liUtfA=w408-h306-k-no",
+      "category": "Hamburger restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/db73ac52-c090-56a4-a6e4-a3663dd9389e/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/db73ac52-c090-56a4-a6e4-a3663dd9389e/photos/ig-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/db73ac52-c090-56a4-a6e4-a3663dd9389e/photos/ig-2.jpg"
+    ],
+    "image_source": "instagram+google_maps",
+    "instagram": "https://www.instagram.com/bunman_pk/"
+  },
+  "Buqayvia|Johar Town": {
+    "address": "Building No.6, Block H, Main Canal Rd, Block H Phase 2 Johar Town",
+    "sources": [
+      "https://www.leadstal.com/sb/buqayvia-restaurant",
+      "https://joinpearl.co/restaurants/lahore/buqayvia-restaurant",
+      "https://www.google.com/maps/search/?api=1&query=Buqayvia%20Restaurant&query_place_id=ChIJ_22Qz34FGTkRlJUqNuoNhZE",
+      "https://www.instagram.com/buqayawea/"
+    ],
+    "phone": "+92 300 1780808",
+    "lat": 31.475823,
+    "lng": 74.265388,
+    "hours": "Mon–Thu 1:00 pm – 11:00 pm · Fri 2:00 pm – 11:00 pm · Sat–Sun 1:00 pm – 11:00 pm",
+    "website": "https://buqayvia.pk/",
+    "google_maps": {
+      "title": "Buqayvia Restaurant",
+      "place_id": "ChIJ_22Qz34FGTkRlJUqNuoNhZE",
+      "rating": 4.8,
+      "reviews": 1378,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhcSEV3_igyPFlD5lMHPQWNYJEX5VDPa4rN9gY9IvjnzLVPULPyLJZEX99z9WHrWH-4wl7SirevvCByiy0FQrtJhH6dR0oVLfLysfjs1YUX2SXcgoT1g00wQ_WV2U5tLHujLdDMIlzdUqM1=w408-h397-k-no",
+      "category": "Restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/27fb3343-9f5f-5195-af11-d1266c27cf89/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/27fb3343-9f5f-5195-af11-d1266c27cf89/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/27fb3343-9f5f-5195-af11-d1266c27cf89/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/buqayawea/"
+  },
+  "Doctor’s Cafe|Johar Town": {
+    "address": "10 A, Gushan-e-mustafa society Block C 2 Phase 1 Johar Town",
+    "phone": "+92 315 7111167",
+    "categories": [
+      "Cafés",
+      "Chinese"
+    ],
+    "description_extra": "Chinese, fast food, wraps and drinks.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/avq7/doctors-cafe-ucp",
+      "https://www.google.com/maps/search/?api=1&query=Doctors%20Cafe&query_place_id=ChIJY3xP3rUBGTkRNlqfOCNG53s",
+      "https://www.instagram.com/doctorscafe.pk/"
+    ],
+    "lat": 31.452063,
+    "lng": 74.290063,
+    "hours": "4:00 pm – 4:00 am",
+    "google_maps": {
+      "title": "Doctors Cafe",
+      "place_id": "ChIJY3xP3rUBGTkRNlqfOCNG53s",
+      "rating": 5,
+      "reviews": 1,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wiq4cZIVzqe_C2iW2ayhX4JH3ZxDoR0uFnFy8OfjazfEHv62h1-gZX3eDcGZLA8jOldp0w6D9DPawaMgF05Jvk4qDtvo4B6RcqqvfzfCEBZPDo747Y9ytB7cT7kQLFU1TVM5RzQj1qriDc=w408-h307-k-no",
+      "category": "Fast food restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/4226f3aa-3b09-5631-a666-05a1d2016af7/photos/ig-1.jpg"
+    ],
+    "image_source": "instagram",
+    "instagram": "https://www.instagram.com/doctorscafe.pk/"
+  },
+  "Kyber Koyla Karahi|Johar Town": {
+    "address": "17 F main Boulevard, Block F Phase 1 Johar Town",
+    "categories": [
+      "BBQ",
+      "Pakistani"
+    ],
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/c9dd/khyber-koyla-karahi-c9dd",
+      "https://www.google.com/maps/search/?api=1&query=Khyber%20Koyla%20Karahi%20Lahore&query_place_id=ChIJEREOCJgBGTkRp2_8hEjagE8",
+      "https://www.instagram.com/ilovekhyber/"
+    ],
+    "phone": "+92 304 0093333",
+    "lat": 31.466175,
+    "lng": 74.292155,
+    "hours": "3:00 pm – 2:00 am",
+    "google_maps": {
+      "title": "Khyber Koyla Karahi Lahore",
+      "place_id": "ChIJEREOCJgBGTkRp2_8hEjagE8",
+      "rating": 4.8,
+      "reviews": 2537,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg4RyiaF_hsjVSGUdQDHktDAr90z2n4F4wio_pFHZtd0zjyvLhjA6joMtZwZL5BTNanbTHMziy_U7Jt9DuTwsPy2nKi2FzEBW5llpa1LwaA_RMAmY83rlIz_yisFPXhZWvjcM0T1ezDMjCV=w408-h307-k-no",
+      "category": "Pakistani restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/2d0246e9-0ca2-5931-b435-9bb483b3133b/photos/g-1.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/ilovekhyber/"
+  },
+  "Grill’d Abu Shawarma|Johar Town": {
+    "address": "436, Block G1 Block G 1 Phase 1 Johar Town",
+    "categories": [
+      "BBQ"
+    ],
+    "description_extra": "Shawarma and platters.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/l900/abu-shawarma-pia-l900",
+      "https://www.google.com/maps/search/?api=1&query=Grilled%20Abu%20Shawarma&query_place_id=ChIJVXk9eWwDGTkR6Plkxr7NzXQ",
+      "https://www.instagram.com/abushawarmapakistan/"
+    ],
+    "phone": "+92 300 8134700",
+    "lat": 31.472602,
+    "lng": 74.278372,
+    "hours": "4:15 pm – 2:00 am",
+    "google_maps": {
+      "title": "Grilled Abu Shawarma",
+      "place_id": "ChIJVXk9eWwDGTkR6Plkxr7NzXQ",
+      "rating": 2.9,
+      "reviews": 36,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh0AakIX8SZAjY7ynh-8qHCpGbaTEKREu32jIzslFaZ1qbdFoM0uDhTsUyEsaec4DCnxYVxzGjZfYEuQHv9zDo7JTwdZWpYegRlz05I34hqsKhLxt9F9Jk5t_m7MlOQH397y5snnA=w408-h543-k-no",
+      "category": "Fast food restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/e0dfa79e-cf40-53b8-a380-88ce2f9d82cf/photos/g-1.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/abushawarmapakistan/"
+  },
+  "Hunger Bites|Johar Town": {
+    "address": "424 PIA Main Boulevard, Block E Pia Housing Scheme",
+    "categories": [
+      "Burgers",
+      "Pizza"
+    ],
+    "description_extra": "Burgers, pizza, pasta, rolls and loaded fries.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/e75s/hunger-bites-pia-road",
+      "https://www.google.com/maps/search/?api=1&query=HUNGER%20BITES%20-%20PIA%20ROAD&query_place_id=ChIJqfhWbgABGTkRbQP9-w1xnOE",
+      "https://www.instagram.com/thehungerbites.pk/"
+    ],
+    "phone": "+92 328 9020000",
+    "lat": 31.445085,
+    "lng": 74.27883,
+    "hours": "2:00 pm – 2:00 am",
+    "website": "https://hungerbites.pk/",
+    "google_maps": {
+      "title": "HUNGER BITES - PIA ROAD",
+      "place_id": "ChIJqfhWbgABGTkRbQP9-w1xnOE",
+      "rating": 4.7,
+      "reviews": 208,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjMgcLbA07Zi3pfpR9ggsQa6Mxl4K3zw0qDR6QT263GNO-25Q19byJAB_YfnDF-kX1DnhzQtTrvM9suWV6ADWr-yTJYnR2IAXFjf8zySzrd_Fc1K6k3WYrWqIUobM1EZEs733PHJRo8n9qV=w408-h613-k-no",
+      "category": "Fast food restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/182d95b7-39fd-523e-aaed-08e365761d06/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/182d95b7-39fd-523e-aaed-08e365761d06/photos/g-3.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/182d95b7-39fd-523e-aaed-08e365761d06/photos/g-4.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/thehungerbites.pk/"
+  },
+  "Little Olives|Johar Town": {
+    "address": "269C PIA Main Boulevard, Block A1 Block C Pia Housing Scheme",
+    "categories": [
+      "Chinese"
+    ],
+    "description_extra": "Chinese food.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/uc0d/little-olives",
+      "https://www.google.com/maps/search/?api=1&query=Little%20Olives&query_place_id=ChIJxUelR9YBGTkRRDYlQhjr_Gs",
+      "https://www.instagram.com/little_olives.pk/"
+    ],
+    "phone": "+92 309 1116789",
+    "lat": 31.448486,
+    "lng": 74.283444,
+    "hours": "1:00 pm – 4:00 am",
+    "google_maps": {
+      "title": "Little Olives",
+      "place_id": "ChIJxUelR9YBGTkRRDYlQhjr_Gs",
+      "rating": 4.6,
+      "reviews": 1119,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjl4ZCsfFL-Hy8fiN7xFKmsDs7wn4pPL6bu5Xijhf7MPGjtziZDA_K9EP8Jk6ocahZFAMvy-5SdpP9ueGrrf67h7eBqhF1s9Qn1jl1kl3Jl-7lczEQSTj-Qi-O7qgp8j_ZAOPWVD4XDHcM=w408-h544-k-no",
+      "category": "Asian fusion restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/a79c5445-2113-5a55-bdf9-3c3755ad09d4/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/a79c5445-2113-5a55-bdf9-3c3755ad09d4/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/a79c5445-2113-5a55-bdf9-3c3755ad09d4/photos/ig-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/a79c5445-2113-5a55-bdf9-3c3755ad09d4/photos/ig-2.jpg"
+    ],
+    "image_source": "instagram+google_maps",
+    "instagram": "https://www.instagram.com/little_olives.pk/"
+  },
+  "Mister Broast|Johar Town": {
+    "address": "Shop 2 & 4, Mian Plaza, Plot 32, Civic Centre, Block D2, Phase 1, Johar Town, Lahore",
+    "categories": [
+      "Burgers"
+    ],
+    "description_extra": "Broast, wings and burgers.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/pf5l/mister-broast"
+    ]
+  },
+  "Soda Voda|Johar Town": {
+    "address": "249 shop, 2 PIA Main Boulevard, Block C Pia Housing Scheme",
+    "hours": "1:00 pm – 3:00 am",
+    "categories": [
+      "Cafés"
+    ],
+    "description_extra": "Flavoured sodas and ice cream.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/wnqx/soda-voda-wnqx",
+      "https://www.google.com/maps/search/?api=1&query=Soda%20Voda&query_place_id=ChIJe9cdfgABGTkRAyhUxj6pkU4"
+    ],
+    "phone": "+92 300 4132132",
+    "lat": 31.44874,
+    "lng": 74.282847,
+    "google_maps": {
+      "title": "Soda Voda",
+      "place_id": "ChIJe9cdfgABGTkRAyhUxj6pkU4",
+      "rating": 4.1,
+      "reviews": 136,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WixAXi2iHrwcHd-0x17Wm54omXL9sMjQEAkMGTLuQJEjl2e0eQgEaR37qTj0jnkUzn93L7KGCXRKNkzNf7AKqAPJEY1t_0u0HXB0Q6w6-p8mOVVmnrEUOUN6Ng3OHdeHiYqjsrmHw=w408-h544-k-no",
+      "category": "Soft drinks shop"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/d42ca499-3a2c-5323-95e8-d97459331e69/photos/g-1.jpg"
+    ],
+    "image_source": "google_maps"
+  },
+  "The Dollar Cafe|Johar Town": {
+    "address": "Avenue, Khayaban-e-Jinnah, next to UCP, Pir Mansur Johar Town",
+    "hours": "Mon–Fri 12:00 pm – 12:00 am · Sat–Sun 2:00 pm – 12:00 am",
+    "categories": [
+      "Cafés",
+      "Burgers"
+    ],
+    "description_extra": "Burgers, wings, pasta, churros and boba tea.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/h3dm/the-dollar-cafe-h3dm",
+      "https://www.google.com/maps/search/?api=1&query=The%20dollar%20cafe%20by%20Usama%20Ahmed&query_place_id=ChIJJ9WVhiwBGTkR_5z6_zTJ1EY",
+      "https://www.instagram.com/the.dollar.cafe/"
+    ],
+    "phone": "+92 320 1427765",
+    "lat": 31.447645,
+    "lng": 74.269142,
+    "google_maps": {
+      "title": "The dollar cafe by Usama Ahmed",
+      "place_id": "ChIJJ9WVhiwBGTkR_5z6_zTJ1EY",
+      "rating": 4.2,
+      "reviews": 195,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjZRm2uZviLpqlZLK7ghnrfwo5N4FqJdWDMsLNgpT4LdfCfnNMC_f80YEW1U_gQVuVP2_iICfJJn-Rt4Qo7L0EZvaggJTtjxB8t6hwjEdQCUaylCR201ySYrsXAJIq3j38APkeRAzNKkFE=w408-h882-k-no",
+      "category": "Restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/dce52abe-e10b-5cb7-b544-1eb20a2a94a9/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/dce52abe-e10b-5cb7-b544-1eb20a2a94a9/photos/g-2.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/the.dollar.cafe/"
+  },
+  "XO Chinese|Johar Town": {
+    "address": "4th Floor, Emporium Mall by Nishat Group, Trade Centre Commercial Area Phase 2 Johar Town",
+    "hours": "11:00 am – 12:00 am",
+    "categories": [
+      "Chinese"
+    ],
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/xvc1/xo-chinese-chips-jt",
+      "https://www.google.com/maps/search/?api=1&query=XO%20Chinese%20Chips%2C%20Emporium%20Mall&query_place_id=ChIJq5JMTQADGTkR2_ML4wcBqTU",
+      "https://www.instagram.com/x.o_chinese_chips/"
+    ],
+    "lat": 31.467098,
+    "lng": 74.265785,
+    "google_maps": {
+      "title": "XO Chinese Chips, Emporium Mall",
+      "place_id": "ChIJq5JMTQADGTkR2_ML4wcBqTU",
+      "rating": 3,
+      "reviews": 40,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgK5N5KASg4FDpvszWTeD0ezYpE5iJkZIXCcWz4tS6SOJUQ0ZIW_NW3MQcYgoRekE47x_YlT8gJIwYbj0hfwLryTCGiLGXSkimV6XVybAWEKwFUfrM1Zj8zQ0sZmHU_PF2TxQjJcSo7hC27=w408-h544-k-no",
+      "category": "Chinese restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/05ff9e59-e161-5ae3-9ee4-cd6a1625a371/photos/g-1.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/x.o_chinese_chips/"
+  },
+  "SteamIn|Johar Town": {
+    "address": "871, R1 block, Block R1 Block R 1 Phase 2 Johar Town",
+    "categories": [
+      "Chinese"
+    ],
+    "description_extra": "Dumplings, momos and noodles.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/xi9k/steamin-dumplings-momos-and-noodles",
+      "https://www.google.com/maps/search/?api=1&query=Steamin'%20-%20Momo%2C%20Dumplings%20and%20Noodles&query_place_id=ChIJz8rMMgABGTkRVNtMgLxhhJQ"
+    ],
+    "phone": "+92 329 9853865",
+    "lat": 31.455354,
+    "lng": 74.275872,
+    "google_maps": {
+      "title": "Steamin' - Momo, Dumplings and Noodles",
+      "place_id": "ChIJz8rMMgABGTkRVNtMgLxhhJQ",
+      "rating": 4.3,
+      "reviews": 148,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wiovoq8-mKx7ODQSwAUT29WhoYYepHmXmW8niTVlf5-oJtGkKO_2Y58ht7gr7klAFYVuNSO1e8OQjUpt8Zk_e49jDx2wN-3FbETE6DYSg5SRu-IqgiLSAq1ZzVMcqF686lSgx99=w408-h306-k-no",
+      "category": "Asian fusion restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/ab7160ff-c885-5102-a174-4f2a0c746ac6/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/ab7160ff-c885-5102-a174-4f2a0c746ac6/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/ab7160ff-c885-5102-a174-4f2a0c746ac6/photos/g-3.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/ab7160ff-c885-5102-a174-4f2a0c746ac6/photos/g-4.jpg"
+    ],
+    "image_source": "google_maps"
+  },
+  "Meemus|Lake City": {
+    "address": "Lake city mall, Lake City Roundabout, Block M 1 Lake City",
+    "hours": "11:00 am – 11:00 pm",
+    "categories": [
+      "Cafés"
+    ],
+    "description_extra": "Cakes, bakery, desserts and ice cream.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/xiuy/meemus-kitchen-lake-city",
+      "https://www.google.com/maps/search/?api=1&query=Meemus%20Bakeshop%20%7C%20Customized%20Cakes%2C%20Birthday%20%26%20Wedding%20Cakes%20in%20Lahore&query_place_id=ChIJ7zAMRGGrGTkRLZCNCuCGjW4",
+      "https://www.instagram.com/meemuspk/"
+    ],
+    "phone": "+92 300 0633687",
+    "lat": 31.35406,
+    "lng": 74.251645,
+    "website": "http://www.meemuskitchen.store/",
+    "google_maps": {
+      "title": "Meemus Bakeshop | Customized Cakes, Birthday & Wedding Cakes in Lahore",
+      "place_id": "ChIJ7zAMRGGrGTkRLZCNCuCGjW4",
+      "rating": 4.4,
+      "reviews": 73,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjd8y8KbMZnryFGgCJ2cvCQLLLBSp1fY7V8XkuNHt8D_SZF2TXmOXmwxXZqU1ctBoZbp_Ra6-Mu4H6lPjvKSyIw0qXLRw1AZS3gQSU0uzM4sE4GbNDjE0uEf_IZ1ei0n-z9oEtH=w426-h240-k-no",
+      "category": "Bakery"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/7bc15a5b-dc0a-5689-8acb-f661c8c564d6/photos/g-2.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/meemuspk/"
+  },
+  "Amjad Sweets|Model Town": {
+    "address": "A Block, Store Market, Model Town Circular Road, Model Town",
+    "categories": [
+      "Cafés",
+      "Pakistani"
+    ],
+    "description_extra": "Sweets, samosas and halwa puri breakfast.",
+    "sources": [
+      "https://www.openstreetmap.org/",
+      "https://www.foodpanda.pk/restaurant/p3ax/amjad-sweet",
+      "https://www.google.com/maps/search/?api=1&query=Amjad%20Sweets%20%26%20Milk%20Shop&query_place_id=ChIJsXyQ5BkEGTkRW7_2_Rpc5fk"
+    ],
+    "lat": 31.482996,
+    "lng": 74.330361,
+    "phone": "+92 321 4244261",
+    "hours": "6:00 am – 11:00 pm",
+    "google_maps": {
+      "title": "Amjad Sweets & Milk Shop",
+      "place_id": "ChIJsXyQ5BkEGTkRW7_2_Rpc5fk",
+      "rating": 4.2,
+      "reviews": 581,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whzp0AeNlwJ8UI5pgFt_c_Exy_Qm7eFgc1uzicwKAGACg5zdrpiAaNTl4qKMPaO9cm9-7rr8ySnl6yzuxRUPahtJHlKlu9IWF4nh3UxWBIcUSHxPqPiXf5e4wni7hZcbYbMvvLS_qyvnPlK=w408-h544-k-no",
+      "category": "Breakfast restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/9f1c01e6-7928-5f3c-8197-daf7e30abd8d/photos/g-1.jpg"
+    ],
+    "image_source": "google_maps"
+  },
+  "French Corner|Model Town": {
+    "address": "100-C, F8QG+6CC, Block C Model Town",
+    "categories": [
+      "Cafés",
+      "Continental"
+    ],
+    "description_extra": "Sandwiches, pasta, coffee and desserts.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/umjz/french-corner-umjz",
+      "https://www.google.com/maps/search/?api=1&query=French%20Corner%20-%20Model%20Town&query_place_id=ChIJw6iofgAFGTkRiZXeuA1J9X0",
+      "https://www.instagram.com/frenchcornerofficial/"
+    ],
+    "phone": "+92 328 4440001",
+    "lat": 31.488063,
+    "lng": 74.326066,
+    "hours": "2:00 pm – 2:00 am",
+    "website": "https://www.instagram.com/frenchcornerofficial?igsh=eHM2dTQwOG1yOHMx",
+    "google_maps": {
+      "title": "French Corner - Model Town",
+      "place_id": "ChIJw6iofgAFGTkRiZXeuA1J9X0",
+      "rating": 4.4,
+      "reviews": 124,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjE0fvUCcxXstTHYRJO8NAzlbTbFQ_VLXHHwGTt3HKFFdv9CC-bAdDBweXWmIyJVpVsl0z0yPba19a-RVB3pqs2F7pDrDg-GypvJM-EVjSlDs2fR9APNxOePiZc2Tmp8XN__1Xg=w408-h408-k-no",
+      "category": "Cafe"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/b673800e-f266-58c0-9a0f-c8bac1e26d4f/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/b673800e-f266-58c0-9a0f-c8bac1e26d4f/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/b673800e-f266-58c0-9a0f-c8bac1e26d4f/photos/g-3.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/b673800e-f266-58c0-9a0f-c8bac1e26d4f/photos/ig-1.jpg"
+    ],
+    "image_source": "instagram+google_maps",
+    "instagram": "https://www.instagram.com/frenchcornerofficial/"
+  },
+  "Punjtoon|Model Town": {
+    "address": "Bank Square Market 151 152, Model Town",
+    "phone": "+92 318 6338699",
+    "categories": [
+      "Pakistani"
+    ],
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/mo5e/punjtoon-model-town",
+      "https://www.google.com/maps/search/?api=1&query=PunjToon&query_place_id=ChIJD--mJQAFGTkRyE1YaZI7P80",
+      "https://www.instagram.com/punjtoon/"
+    ],
+    "lat": 31.488314,
+    "lng": 74.325846,
+    "hours": "Mon–Fri 12:00 pm – 1:45 am · Sat–Sun 12:00 pm – 2:00 am",
+    "google_maps": {
+      "title": "PunjToon",
+      "place_id": "ChIJD--mJQAFGTkRyE1YaZI7P80",
+      "rating": 4.2,
+      "reviews": 559,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiAdfVl7fQ4S_wtSG1VGBqXgYFYG62uUJlc4pfs1Zii6h920Ra88VoUIEtYLSxCpboZOddCbZY7L9FCyRbTMX_wf3qgtro1toGFV9Ff2FizEO6UA_yLn8HGQZxshcoh6N9rneZtS5ZQXt4=w408-h544-k-no",
+      "category": "Pakistani restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/66cb96c2-3c25-5c1d-924f-7f0e6593206a/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/66cb96c2-3c25-5c1d-924f-7f0e6593206a/photos/g-2.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/punjtoon/"
+  },
+  "Yum Bao|Model Town": {
+    "categories": [
+      "Chinese"
+    ],
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/dwi9/yum-bao",
+      "https://www.instagram.com/yumbaolahore/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/7d32a0e1-3e03-5184-b4a2-63f389b239e8/photos/ig-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/7d32a0e1-3e03-5184-b4a2-63f389b239e8/photos/ig-3.jpg"
+    ],
+    "image_source": "instagram",
+    "instagram": "https://www.instagram.com/yumbaolahore/"
+  },
+  "Chinese Golden Wok|Pak Arab": {
+    "address": "Main boulevard, near to UBL bank PAk Arab Br, Block B Pak-Arab Housing Scheme",
+    "hours": "From 5:00 pm",
+    "categories": [
+      "Chinese"
+    ],
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/sp4f/chinese-golden-wok",
+      "https://www.google.com/maps/search/?api=1&query=Chinese%20Golden%20Wok&query_place_id=ChIJi8gHW1QHGTkR7xFQnsA1UHE",
+      "https://www.instagram.com/chinese_golden_wok_lahore/"
+    ],
+    "phone": "+92 300 4296091",
+    "lat": 31.432735,
+    "lng": 74.353931,
+    "google_maps": {
+      "title": "Chinese Golden Wok",
+      "place_id": "ChIJi8gHW1QHGTkR7xFQnsA1UHE",
+      "rating": 4,
+      "reviews": 55,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh3H8iErEmOkbTSVC8LWeudJYdQUOYXcfIn9Bp7qaRYVGEHLOme6G_Zo1nCN3uk4ZsGJwzmM9Ajqziqe_BvRYj5zXLyxNs2FZcTsE5WR0xw_UZQf03yvuecMxNP6uFT03mzM5qU3A=w408-h279-k-no",
+      "category": "Restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/73f3db0b-3352-54c1-9e97-e0f802784b49/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/73f3db0b-3352-54c1-9e97-e0f802784b49/photos/g-2.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/chinese_golden_wok_lahore/"
+  },
+  "Tofu|PIA Road": {
+    "address": "3, PIA Main Boulevard, Block E, PIA Housing Scheme, Lahore",
+    "categories": [
+      "Chinese"
+    ],
+    "description_extra": "Chinese and Thai.",
+    "sources": [
+      "https://www.foodpanda.pk/city/lahore/cuisine/thai",
+      "https://www.instagram.com/tofu_chinese_lahore/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/8d62b415-bfd0-5ef7-9c9f-94d9ee837e87/photos/ig-2.jpg"
+    ],
+    "image_source": "instagram",
+    "instagram": "https://www.instagram.com/tofu_chinese_lahore/"
+  },
+  "Tofu|Bahria Town": {
+    "categories": [
+      "Chinese"
+    ],
+    "description_extra": "Chinese and Thai.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/kc75/tofu-bahria-town",
+      "https://www.google.com/maps/search/?api=1&query=Tofu%20bahria%20Town%20chinese%20%26thai%20restaurant&query_place_id=ChIJk08ySQBVGDkR-rhrNmkQ_Gs"
+    ],
+    "address": "85 b, Rafi Block Bahria Town",
+    "phone": "+92 339 4293631",
+    "lat": 31.364506,
+    "lng": 74.187376,
+    "hours": "2:00 pm – 2:00 am",
+    "google_maps": {
+      "title": "Tofu bahria Town chinese &thai restaurant",
+      "place_id": "ChIJk08ySQBVGDkR-rhrNmkQ_Gs",
+      "rating": 4.5,
+      "reviews": 97,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiY80ONNmeoznGnRfcv--J1_SvfDdeVtfvJG7U9cz6dGslz2h02y1f2zJfSLNX_7owT5NnSm-7pujTn-cFgKyfDRbzi5snbcYjcLZAMTMk1yBI5IXbbvBvhJVwtKN5fBkOV3wd0mn4Liv6p=w424-h240-k-no",
+      "category": "Chinese restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/b218c180-cce6-5c96-96b9-bf412e4d618a/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/b218c180-cce6-5c96-96b9-bf412e4d618a/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/b218c180-cce6-5c96-96b9-bf412e4d618a/photos/g-3.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/b218c180-cce6-5c96-96b9-bf412e4d618a/photos/g-4.jpg"
+    ],
+    "image_source": "google_maps"
+  },
+  "PizzaBank|PIA Road": {
+    "address": "PIA Main Boulevard, Wapda Avenue Block F Pia Housing Scheme",
+    "categories": [
+      "Pizza",
+      "Burgers"
+    ],
+    "description_extra": "Pizza, burgers, pasta and fries.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/gvix/pizza-bank-gvix",
+      "https://dts.punjab.gov.pk/system/files/registered-restaurants.pdf",
+      "https://www.google.com/maps/search/?api=1&query=Pizza%20Bank&query_place_id=ChIJrTNVvvsBGTkRaFXv4IAiguE"
+    ],
+    "phone": "+92 323 2222830",
+    "lat": 31.442774,
+    "lng": 74.276366,
+    "hours": "2:00 pm – 3:00 am",
+    "website": "https://www.pizzabank.pk/",
+    "google_maps": {
+      "title": "Pizza Bank",
+      "place_id": "ChIJrTNVvvsBGTkRaFXv4IAiguE",
+      "rating": 3.9,
+      "reviews": 3015,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgzo7ol6rAwF--Drd5HQvaugcACNqZrTyY-ViH-GUjpd9DsXe9yYrA8m52fVQtlFpZhgTHog8lrOyuSGjX-zQDAZ9w2il5hnb1plDfBfAyb-AT1_fObE5y6J6ZX3TcMOq3BkpZKTQ=w426-h240-k-no",
+      "category": "Fast food restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/de145f9a-2f05-52b8-8f74-955779d28b92/photos/g-1.jpg"
+    ],
+    "image_source": "google_maps"
+  },
+  "Chick o Flame|Raiwind": {
+    "address": "Ali Raza Abad Hassanabad",
+    "categories": [
+      "Burgers",
+      "Pizza"
+    ],
+    "description_extra": "Broast, zinger burgers and pizza.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/jz7d/chick-o-flame",
+      "https://www.google.com/maps/search/?api=1&query=Chick%20O%20Flame&query_place_id=ChIJ97JRcgABGTkRX0JSVcfuFTg"
+    ],
+    "phone": "+92 311 1177990",
+    "lat": 31.43159,
+    "lng": 74.231278,
+    "hours": "11:00 am – 2:00 am",
+    "website": "https://chickoflame.co/",
+    "google_maps": {
+      "title": "Chick O Flame",
+      "place_id": "ChIJ97JRcgABGTkRX0JSVcfuFTg",
+      "rating": 4.6,
+      "reviews": 2658,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhdvFTlaLRr6O-53KpDTSjAJ3PtHKQdX9d6zyOWy9YSwkJGGKV_aLVsKKLvTfgImCyvggbTdtoSjmZAGvmjfdkkCEKuW7Y8SKtSWl-JoqGa3kKgafKAWUBzNG5L_dCJsif2FkoS105sYTNz=w408-h271-k-no",
+      "category": "Fast food restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/d69c2598-667b-5c1c-b3eb-42dd16d41279/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/d69c2598-667b-5c1c-b3eb-42dd16d41279/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/d69c2598-667b-5c1c-b3eb-42dd16d41279/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps"
+  },
+  "Faisal Restaurant|Township": {
+    "address": "Haider Rd, Sector A2 Block 4 Sector A 2",
+    "categories": [
+      "Pakistani",
+      "Seafood"
+    ],
+    "description_extra": "Karahi, handi, fish and halwa puri breakfast.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/czdo/faisal-restaurant-czdo",
+      "https://www.google.com/maps/search/?api=1&query=Faisal%20Restaurant&query_place_id=ChIJ--JbujkHGTkRZ1jEBuRYxTQ"
+    ],
+    "phone": "+92 349 4924540",
+    "lat": 31.454109,
+    "lng": 74.319532,
+    "hours": "Open 24 hours",
+    "google_maps": {
+      "title": "Faisal Restaurant",
+      "place_id": "ChIJ--JbujkHGTkRZ1jEBuRYxTQ",
+      "rating": 4,
+      "reviews": 423,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WirytMumT30Hc629Lwbjjf9dJYCdrbr2HKsq-bELk3Zcm_cbn67bD8ufrL7E0VWIBOn7lb2hXLQrYjt6ZrmCDj7dQQi2UPGS6slLMBRjxWwMJZZTURGvlKAY0RnDsvd_V0u931b4RVPS4_Z=w408-h412-k-no",
+      "category": "Restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/6a8bf361-6a90-564d-ba2f-402c97e6a087/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/6a8bf361-6a90-564d-ba2f-402c97e6a087/photos/g-2.jpg"
+    ],
+    "image_source": "google_maps"
+  },
+  "BUN|Valencia Town": {
+    "address": "G 2, Jinnah Tower, Block A Valencia",
+    "categories": [
+      "Burgers"
+    ],
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/u6z4/the-bun",
+      "https://www.google.com/maps/search/?api=1&query=BUN&query_place_id=ChIJ1Wq3EwAJGTkRN0ac-n8J8Es",
+      "https://www.instagram.com/thebunpk/"
+    ],
+    "phone": "+92 327 7286286",
+    "lat": 31.414756,
+    "lng": 74.255039,
+    "hours": "6:30 pm – 4:30 am",
+    "website": "http://www.itsthebun.com/",
+    "google_maps": {
+      "title": "BUN",
+      "place_id": "ChIJ1Wq3EwAJGTkRN0ac-n8J8Es",
+      "rating": 4.5,
+      "reviews": 171,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh36aR8TbDuN6tBoeyL8nMFf6wWxWU2IkElLIeniG0UGYoO7qxZoZVYt12sT8TycCsOS_UJn25PLkqfTqxzGOlN2oCBHks5zOgvbUh1uKUY26uu29FVbWv8JyljAWDQQZ1Orv1iGKJ75D0r=w426-h240-k-no",
+      "category": "Fast food restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/5ee98e59-9d61-58b7-9581-4fd1a0e287f1/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/5ee98e59-9d61-58b7-9581-4fd1a0e287f1/photos/g-2.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/thebunpk/"
+  },
+  "London Melt|Wapda Town": {
+    "address": "11 j2 Abbaseen Ave, WAPDA Town Block J 2 Wapda Town Phase 1",
+    "categories": [
+      "Pizza",
+      "Burgers"
+    ],
+    "description_extra": "Pizza, burgers, wraps and pasta.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/s2ob/london-melt-wapda-town",
+      "https://www.google.com/maps/search/?api=1&query=London%20Melt&query_place_id=ChIJuekscwABGTkR9SQ3WlZGgUU",
+      "https://www.instagram.com/london.melt/"
+    ],
+    "phone": "+92 331 4145145",
+    "lat": 31.424803,
+    "lng": 74.2653,
+    "hours": "5:00 pm – 4:00 am",
+    "website": "http://www.londonmelt.com/",
+    "google_maps": {
+      "title": "London Melt",
+      "place_id": "ChIJuekscwABGTkR9SQ3WlZGgUU",
+      "rating": 4.1,
+      "reviews": 581,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wiq9zX-mDpgCOvOECC6-sDYtYP8n2G8WeWJgiNrBwu4mJ1B8H7rLf8w2hhgaRnMKTbBB27sYaSwwPvN9tlWi8alObL-y8rtS22EB6_ko5K1TQiksRSx8aHf7QlZkmV6OcOM9XzP=w426-h240-k-no",
+      "category": "Pizza restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/7a5e405e-1588-5644-b410-aa683aeb2baf/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/7a5e405e-1588-5644-b410-aa683aeb2baf/photos/g-3.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/7a5e405e-1588-5644-b410-aa683aeb2baf/photos/g-4.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/london.melt/"
+  },
+  "Wrap City|Wapda Town": {
+    "address": "11 K2, WAPDA Town Block K 2 Wapda Town Phase 1",
+    "categories": [
+      "Burgers"
+    ],
+    "description_extra": "Wraps and rolls.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/n3qc/wrap-city",
+      "https://www.google.com/maps/search/?api=1&query=WrapCity&query_place_id=ChIJCUboucwBGTkR9pYKT7-X0fE",
+      "https://www.instagram.com/wrapcity888/"
+    ],
+    "phone": "+92 302 1457055",
+    "lat": 31.42051,
+    "lng": 74.265348,
+    "hours": "4:00 pm – 2:15 am",
+    "google_maps": {
+      "title": "WrapCity",
+      "place_id": "ChIJCUboucwBGTkR9pYKT7-X0fE",
+      "rating": 4,
+      "reviews": 672,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhKpO9_O9Ilus7Jbjsm3lNd4WDV9qt_vHb6lrOtKFKu0kJI9BJlqfiuLVcE1OJb5R2H_sCzsM0voXPnkgoh1D4ekkGXBIgkKs5lHhbwXu2vMdYMIeKHpDf4L-V1jausRLC5cN0gnIIrVCxO=w408-h544-k-no",
+      "category": "Fast food restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/117d4b43-fbde-5fb1-b604-512f65e50e7a/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/117d4b43-fbde-5fb1-b604-512f65e50e7a/photos/g-2.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/wrapcity888/"
+  },
+  "Yumyard|Wapda Town": {
+    "address": "Block M Wapda Town Phase 2",
+    "hours": "Mon–Sat 12:00 pm – 11:30 pm · Sun 9:00 am – 11:30 pm",
+    "categories": [
+      "Pakistani",
+      "Chinese"
+    ],
+    "description_extra": "Karahi, handi, biryani and Chinese.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/vwzr/yum-yard-haute-cuisine",
+      "https://www.google.com/maps/search/?api=1&query=Yum%20Yard%20(Haute%20Cuisine)&query_place_id=ChIJLWC2JgQBGTkRgo3lof7DN4Q",
+      "https://www.instagram.com/yumyard.restaurant/"
+    ],
+    "phone": "+92 307 2197777",
+    "lat": 31.434566,
+    "lng": 74.256811,
+    "google_maps": {
+      "title": "Yum Yard (Haute Cuisine)",
+      "place_id": "ChIJLWC2JgQBGTkRgo3lof7DN4Q",
+      "rating": 4.5,
+      "reviews": 2653,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiKlE-UMfHY_o8I_sEmUMcPBXd6zFtLDxHvr-eW1YrRFlxTCtDBa70U0I3Hes2OEIfxUcA0ukR9FXzIiW9ME3J7UZC5nr_zaD5KwIMCViAyfZw55AByFxA0r5eow2geSBkvMkd_KYyg6rSt=w426-h240-k-no",
+      "category": "Buffet restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/504d1c74-6134-50c8-9aa9-2659d33886cc/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/504d1c74-6134-50c8-9aa9-2659d33886cc/photos/g-2.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/yumyard.restaurant/"
+  },
+  "Corny Kabab|Wapda Town": {
+    "address": "7-D PIA Main Boulevard, Block D Pia Housing Scheme",
+    "categories": [
+      "BBQ"
+    ],
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/a9e7/corny-kabab-wapda-town",
+      "https://www.google.com/maps/search/?api=1&query=Corny%20Kabab&query_place_id=ChIJU28DkEkBGTkRcOlOxQnqkPY",
+      "https://www.instagram.com/cornykababofficial/"
+    ],
+    "phone": "+92 311 4141200",
+    "lat": 31.446725,
+    "lng": 74.281344,
+    "hours": "3:00 pm – 2:00 am",
+    "website": "https://order.cornykabab.com/pia-road",
+    "google_maps": {
+      "title": "Corny Kabab",
+      "place_id": "ChIJU28DkEkBGTkRcOlOxQnqkPY",
+      "rating": 4.4,
+      "reviews": 38,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiwY3DnpXIP6igaR3mGPCA4B_iNbftawh0zFZvMGmFSEkPDMwc6adEYQIiB70PtNiBrvwPNpGI4zRTh4qrrmiDnNGan3-0PsbTJAXowLknAwRO2BHGQcVC1AEVXVf9ZR2RjEHLMIbUT9n5s=w408-h544-k-no",
+      "category": "Fast food restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/f05e7f69-79c0-56c4-a9b4-54c73d803437/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/f05e7f69-79c0-56c4-a9b4-54c73d803437/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/f05e7f69-79c0-56c4-a9b4-54c73d803437/photos/g-3.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/f05e7f69-79c0-56c4-a9b4-54c73d803437/photos/g-4.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/cornykababofficial/"
+  },
+  "Sugar Valley|Wapda Town": {
+    "address": "21-F1 Main Boulevard, WAPDA Town Block F 1 Wapda Town Phase 1",
+    "categories": [
+      "Cafés"
+    ],
+    "description_extra": "Ice cream, waffles and iced coffee.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/y54j/sugar-valley-ice-cream-parlor",
+      "https://www.google.com/maps/search/?api=1&query=Sugar%20Valley&query_place_id=ChIJyQlwNAIBGTkRwN7qMEpR5YQ",
+      "https://www.instagram.com/sugarvalley.pk/"
+    ],
+    "phone": "+92 324 4370263",
+    "lat": 31.433013,
+    "lng": 74.266631,
+    "hours": "4:00 pm – 2:00 am",
+    "google_maps": {
+      "title": "Sugar Valley",
+      "place_id": "ChIJyQlwNAIBGTkRwN7qMEpR5YQ",
+      "rating": 4.8,
+      "reviews": 471,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whf-5QYmxliNyOo4RtRsDjYn6yzGnzOYxQpzYYdRVw5V5FwbHbBxDtAqdJnsihbzUxFVMV4C39OS3I4cRqQWLvR0VDhFd3N9vVfy24B7z0KRAU6jQzIHWtqdUInpBJyUxQQLtR-fP8hKmz9=w408-h306-k-no",
+      "category": "Dessert shop"
+    },
+    "instagram": "https://www.instagram.com/sugarvalley.pk/"
+  },
+  "Mangal|Packages Mall": {
+    "address": "Packages Mall, Food court, Road, Walton",
+    "hours": "Mon–Thu 11:00 am – 11:00 pm · Fri–Sat 11:00 am – 11:30 pm · Sun 2:00 pm – 11:00 pm",
+    "categories": [
+      "BBQ"
+    ],
+    "description_extra": "Arabian shawarma, BBQ platters, mandi and broast.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/p4zn/mangal-arabian-kitchen-packages",
+      "https://www.google.com/maps/search/?api=1&query=Mangal%20Arabian%20Kitchen&query_place_id=ChIJu8sjtdQHGTkRvlLVjz25P2M",
+      "https://www.instagram.com/mangalarabiankitchen/"
+    ],
+    "phone": "+92 311 1626425",
+    "lat": 31.470028,
+    "lng": 74.354506,
+    "google_maps": {
+      "title": "Mangal Arabian Kitchen",
+      "place_id": "ChIJu8sjtdQHGTkRvlLVjz25P2M",
+      "rating": 3.6,
+      "reviews": 150,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjMMOHXosmg5QW9qv2izxLtyQLhhjPDHekPsoXDO-8pS2VZiHkJdeOMBzVZLMpJrG5sKFBAlPqdhz8FCK0DtwqvpU8ZNMR18_sqnY-7Klu-aiVkLhBoIkRjvzzfdkvAKtVwQuyCfQ=w408-h544-k-no",
+      "category": "Restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/88641b3c-86b8-5b01-9c14-707d9d454d58/photos/g-1.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/mangalarabiankitchen/"
+  },
+  "Besterio|Packages Mall": {
+    "address": "Packages Mall, Besteiro, Foodcourt, Nishtar Town",
+    "phone": "+92 311 1272272",
+    "categories": [
+      "BBQ",
+      "Burgers"
+    ],
+    "description_extra": "Portuguese rotisserie chicken, burgers and rice bowls.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/l9pc/besteiro-portuguese-chicken-packages",
+      "https://www.google.com/maps/search/?api=1&query=Besteiro%20Portuguese%20Chicken&query_place_id=ChIJ0fLSVfMHGTkRXZlkaHYRiYY",
+      "https://www.instagram.com/besteiropakistan/"
+    ],
+    "lat": 31.470063,
+    "lng": 74.354563,
+    "hours": "Mon–Thu 10:00 am – 11:00 pm · Fri–Sat 10:00 am – 12:00 am · Sun 10:00 am – 11:00 pm",
+    "google_maps": {
+      "title": "Besteiro Portuguese Chicken",
+      "place_id": "ChIJ0fLSVfMHGTkRXZlkaHYRiYY",
+      "rating": 4,
+      "reviews": 190,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhREU9etsjChyecNjKtzFcUNiQz5DsFy56Ek0QSJHSi9axEwrhDRaSCby3XjVgaMTQHocoFTqVDvxf3aCAGe90_e2VtEkd0WP3CDJoKg6gafE5akJ7QXL07rPfe_3AL_lj8-FDwOlD0SUs5=w408-h544-k-no",
+      "category": "Portuguese restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/29d924a8-1a81-5d20-9462-945444c98bd7/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/29d924a8-1a81-5d20-9462-945444c98bd7/photos/g-2.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/besteiropakistan/"
+  },
+  "IceCurl|DHA": {
+    "address": "20 T Lalak Chowk, Civic Commercial Area Sector T DHA",
+    "hours": "3:00 pm – 1:00 am",
+    "categories": [
+      "Cafés"
+    ],
+    "description_extra": "Rolled ice cream.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/t7na/ice-curl",
+      "https://www.google.com/maps/search/?api=1&query=iceCurl%20-%20DHA%20Phase%202%20-%20Best%20ice%20cream&query_place_id=ChIJseGz0dQDGTkRpJljc_UJHjo",
+      "https://www.instagram.com/icecurl/"
+    ],
+    "phone": "+92 311 1549549",
+    "lat": 31.473915,
+    "lng": 74.401591,
+    "website": "http://icecurl.com/",
+    "google_maps": {
+      "title": "iceCurl - DHA Phase 2 - Best ice cream",
+      "place_id": "ChIJseGz0dQDGTkRpJljc_UJHjo",
+      "rating": 4,
+      "reviews": 314,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj-HeEJxAd6_N_vKFXMQ21Vsicn876hCOEBtVvrKn1ZY5BgxadSt9fjIOxYxR8FvXbR91hlJN3w2RbRDB0mUD8XA-CxfUwFGclyewVmuO7NSJbSTsrEW27BXAPSSmcNXudO0Exw1d2_c6c7=w426-h240-k-no",
+      "category": "Ice cream shop"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/b2239251-112d-50f5-a6b7-cbb888bb9cac/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/b2239251-112d-50f5-a6b7-cbb888bb9cac/photos/g-3.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/b2239251-112d-50f5-a6b7-cbb888bb9cac/photos/ig-1.jpg"
+    ],
+    "image_source": "instagram+google_maps",
+    "instagram": "https://www.instagram.com/icecurl/"
+  },
+  "Frozi|DHA": {
+    "address": "20T, Lalak Jan chowk, Sector T DHA Phase 2",
+    "hours": "Mon–Thu 3:00 pm – 1:00 am · Fri–Sun 3:00 pm – 2:00 am",
+    "categories": [
+      "Cafés"
+    ],
+    "description_extra": "Frozen desserts and popsicles.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/wswe/frozi-wswe",
+      "https://www.google.com/maps/search/?api=1&query=FROZI%20iceCurl%20-%20DHA%20phase%202%20-%20Best%20ice%20cream%20Popsicle&query_place_id=ChIJ_9qBJ74HGTkRQLCLkdLbXt8",
+      "https://www.instagram.com/frozi.pk/"
+    ],
+    "phone": "+92 316 4442580",
+    "lat": 31.474106,
+    "lng": 74.40159,
+    "website": "http://www.frozi.pk/",
+    "google_maps": {
+      "title": "FROZI iceCurl - DHA phase 2 - Best ice cream Popsicle",
+      "place_id": "ChIJ_9qBJ74HGTkRQLCLkdLbXt8",
+      "rating": 4.3,
+      "reviews": 84,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjMrGfh4E9PNlIEDx5Dope88EzGFr4rNKt9K55bKsa9sGM4y-zrmWi-aIhPI8ZBv4cy6k3Uz0KEwOU7aHbJ7UjpEn_2j-Rl4ZN9elZmHlypt3SR3RQyOm0zJahw65XU_amjiWWdYA=w408-h439-k-no",
+      "category": "Ice cream shop"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/b8c48980-9e28-5753-9fee-210837f6c5c7/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/b8c48980-9e28-5753-9fee-210837f6c5c7/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/b8c48980-9e28-5753-9fee-210837f6c5c7/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/frozi.pk/"
+  },
+  "DUMx|Johar Town": {
+    "address": "DUMx Tower, B-12, G1 Market, Block G Phase 1 Johar Town",
+    "categories": [
+      "Burgers"
+    ],
+    "description_extra": "Spicy broast.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/ilo0/dumx-broast-johar-town",
+      "https://www.google.com/maps/search/?api=1&query=DUMx%20Broast%20Johar%20Town&query_place_id=ChIJlfaScAADGTkRcT6DkfFJeRo",
+      "https://www.instagram.com/dumx_official/"
+    ],
+    "phone": "+92 311 1113869",
+    "lat": 31.474464,
+    "lng": 74.280287,
+    "hours": "12:00 pm – 3:00 am",
+    "website": "http://www.dumxbroast.com/",
+    "google_maps": {
+      "title": "DUMx Broast Johar Town",
+      "place_id": "ChIJlfaScAADGTkRcT6DkfFJeRo",
+      "rating": 4.6,
+      "reviews": 2218,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh_ccO3yNhlnr6kuhysklsGF-so1z18vljB9m8QwCbtXJUmzwkqsnIF_ej6f_0Wtbj8iGdmT29FymeEZJ20oUpltHWaVsQWah9WdTi2F8uE0msjNSJpYygdg9Jo1Yo20S_RHen1lQ=w408-h318-k-no",
+      "category": "Fast food restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/2b32436b-7235-576d-94cb-32071c90771c/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/2b32436b-7235-576d-94cb-32071c90771c/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/2b32436b-7235-576d-94cb-32071c90771c/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/dumx_official/"
+  },
+  "DUMx|Bahria Town": {
+    "address": "&, Commercial near Talwar Chowk, behind Baskin Robbins, Sector C Gulmahar Block Sector C Bahria Town",
+    "categories": [
+      "Burgers"
+    ],
+    "description_extra": "Spicy broast.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/n9qc/dumx-broast-bahria",
+      "https://www.google.com/maps/search/?api=1&query=DUMx%20Broast%20%7C%20Bahria%20Town&query_place_id=ChIJQ1UCwqX_GDkREojktkrjNbg",
+      "https://www.instagram.com/dumx_official/"
+    ],
+    "phone": "+92 311 1113869",
+    "lat": 31.375394,
+    "lng": 74.184945,
+    "hours": "1:00 pm – 4:00 am",
+    "website": "https://dumxbroast.com/",
+    "google_maps": {
+      "title": "DUMx Broast | Bahria Town",
+      "place_id": "ChIJQ1UCwqX_GDkREojktkrjNbg",
+      "rating": 4.4,
+      "reviews": 1246,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh-RN8nFDcAXN4UqJKehZVJxh--gUoUaVRpXLZBrmLjKAT0ZWKuLvMT7tK5egNry1TDhpLvGur8QDyCqM7RaPGMmzA0buyHop_5hKzNatOCPu7L3F2i5yjBmRodht89jPGG_cFv=w408-h544-k-no",
+      "category": "Fast food restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/e4eae1db-e831-5df2-803c-b686337bf875/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/e4eae1db-e831-5df2-803c-b686337bf875/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/e4eae1db-e831-5df2-803c-b686337bf875/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/dumx_official/"
+  },
+  "DUMx|DHA": {
+    "address": "Plaza No.05 Block - F Dha Phase 1C, Sector H Dha Phase 1",
+    "categories": [
+      "Burgers"
+    ],
+    "description_extra": "Spicy broast.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/unqt/dumx-unqt",
+      "https://www.google.com/maps/search/?api=1&query=DUMx%20Broast%20%7C%20Defence&query_place_id=ChIJbab7sswFGTkR1ybD9WmZF5U",
+      "https://www.instagram.com/dumx_official/"
+    ],
+    "phone": "+92 304 1113869",
+    "lat": 31.481914,
+    "lng": 74.396216,
+    "hours": "12:00 pm – 4:00 pm",
+    "website": "https://dumxbroast.com/",
+    "google_maps": {
+      "title": "DUMx Broast | Defence",
+      "place_id": "ChIJbab7sswFGTkR1ybD9WmZF5U",
+      "rating": null,
+      "reviews": null,
+      "image": null,
+      "category": "Fast food restaurant"
+    },
+    "instagram": "https://www.instagram.com/dumx_official/"
+  },
+  "DUMx|Jail Road": {
+    "address": "Shadman Rd, Shadman 1 Shadman",
+    "categories": [
+      "Burgers"
+    ],
+    "description_extra": "Spicy broast.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/m4e2/dumx-broast-jail-road",
+      "https://www.google.com/maps/search/?api=1&query=DUMx%20Broast%20%7C%20Jail%20Road&query_place_id=ChIJKdLIlM4FGTkRB0OrqkSQj-Y",
+      "https://www.instagram.com/dumx_official/"
+    ],
+    "phone": "+92 311 1113869",
+    "lat": 31.540187,
+    "lng": 74.329313,
+    "hours": "12:30 pm – 3:00 am",
+    "website": "https://dumxbroast.com/",
+    "google_maps": {
+      "title": "DUMx Broast | Jail Road",
+      "place_id": "ChIJKdLIlM4FGTkRB0OrqkSQj-Y",
+      "rating": 4.5,
+      "reviews": 1838,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjhutENGo6Fq3LE_Ruibf_Zf1HaVELA7biKmLujqhxpMwPee3uminXRtR-kiXWxP-DiGXWGo_9vFUV1bajbNVCOci4OYngKATTS0uc8PS4v7-BJzZhK7aqnBegfk_zUcMei3dtie0lD-oCz=w408-h544-k-no",
+      "category": "Chicken restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/2f434dee-ba57-57d0-ab9b-01a4945d3891/photos/g-1.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/dumx_official/"
+  },
+  "Qabail|Johar Town": {
+    "address": "429 Main Boulevard, Block G4, Phase 2, Johar Town, Lahore",
+    "phone": "+92 42 35290204",
+    "hours": "12:00 pm – 1:00 am",
+    "lat": 31.474236,
+    "lng": 74.2712004,
+    "categories": [
+      "BBQ",
+      "Pakistani"
+    ],
+    "description_extra": "Afghan, BBQ and Pakistani food.",
+    "sources": [
+      "https://www.openstreetmap.org/"
+    ]
+  },
+  "IceCurl|Johar Town": {
+    "address": "16M Abdul Haque Rd, Trade Centre Commercial Area Phase 2 Johar Town",
+    "lat": 31.467559,
+    "lng": 74.265604,
+    "categories": [
+      "Cafés"
+    ],
+    "description_extra": "Rolled ice cream.",
+    "sources": [
+      "https://www.openstreetmap.org/",
+      "https://www.google.com/maps/search/?api=1&query=iceCurl%20-%20Emporium%20Mall%20-%20Best%20ice%20cream%20in%20Lahore&query_place_id=ChIJ-Tz2hd0DGTkRkdSvWAdf0N8",
+      "https://www.instagram.com/icecurl/"
+    ],
+    "phone": "+92 311 1549549",
+    "hours": "Mon–Fri 10:00 am – 11:00 pm · Sat–Sun 10:00 am – 12:00 am",
+    "website": "https://www.icecurl.com/",
+    "google_maps": {
+      "title": "iceCurl - Emporium Mall - Best ice cream in Lahore",
+      "place_id": "ChIJ-Tz2hd0DGTkRkdSvWAdf0N8",
+      "rating": 3.6,
+      "reviews": 7,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhZeTei7nVRkGrn-7-KECOUOUtWPC8qrLaDy_VU-_gizrS0-b0KlOQ1YyYEyAUUL8Mm0MdC_5A5JkXSv2RFZ0Ak-wu8F7G98AUc0DNkd5ZeCuLWj_wFN7HHJXcp5imql1gXfUt-=w408-h544-k-no",
+      "category": "Ice cream shop"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/a7ded855-ff0e-5d56-918e-94237b820422/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/a7ded855-ff0e-5d56-918e-94237b820422/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/a7ded855-ff0e-5d56-918e-94237b820422/photos/ig-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/a7ded855-ff0e-5d56-918e-94237b820422/photos/ig-2.jpg"
+    ],
+    "image_source": "instagram+google_maps",
+    "instagram": "https://www.instagram.com/icecurl/"
+  },
+  "Deenz Food|Ferozpur Road": {
+    "address": "Service Road, Lahore – Kasur Rd, Shadab Garden",
+    "categories": [
+      "Pakistani"
+    ],
+    "sources": [
+      "https://dts.punjab.gov.pk/system/files/registered-restaurants.pdf",
+      "https://www.google.com/maps/search/?api=1&query=Deenz%20Foods&query_place_id=ChIJzXvdlRYHGTkRVXEgvixleZM",
+      "https://www.instagram.com/deenzfoods/"
+    ],
+    "phone": "+92 300 0448233",
+    "lat": 31.428205,
+    "lng": 74.35676,
+    "hours": "Mon–Sat 12:00 pm – 1:30 am · Sun 2:00 am – 1:30 am",
+    "website": "http://www.deenzfoods.com/",
+    "google_maps": {
+      "title": "Deenz Foods",
+      "place_id": "ChIJzXvdlRYHGTkRVXEgvixleZM",
+      "rating": 4.6,
+      "reviews": 1361,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiQLv4M_ZAIQPDfb9LiGf19AVUbfPbUxdW7YEYTv4nkV5h9s5K_b4qslu-Wh1ZDgPKDoVzqoSRrTUsnkpmS8Pu2O94S5RVxEICixKkaR6oUVWo_jYqmRzTNpa9MG7vXciNN3WVC9ypQxBan=w408-h340-k-no",
+      "category": "Fast food restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/67b4ff64-ec9c-5904-ac37-e526e5abf65a/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/67b4ff64-ec9c-5904-ac37-e526e5abf65a/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/67b4ff64-ec9c-5904-ac37-e526e5abf65a/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/deenzfoods/"
+  },
+  "Eighty Twenty|Askari": {
+    "categories": [
+      "Burgers"
+    ],
+    "description_extra": "Smash burgers, wraps and loaded fries.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/rvny/eighty-twenty-fazaiya",
+      "https://www.google.com/maps/search/?api=1&query=Eighty%20Twenty%20(%20ASKARI%2011)&query_place_id=ChIJHXuyrAcJGTkR6-sYrI9LLFg"
+    ],
+    "address": "Rehman center 2, DHA phase 5 underpass, gate no. 3, near Askari 11, Sector M Extension Natha Singh Wala",
+    "phone": "+92 304 6662932",
+    "lat": 31.460706,
+    "lng": 74.425408,
+    "hours": "12:00 pm – 5:00 am",
+    "website": "https://eightytwentyburgers.pk/",
+    "google_maps": {
+      "title": "Eighty Twenty ( ASKARI 11)",
+      "place_id": "ChIJHXuyrAcJGTkR6-sYrI9LLFg",
+      "rating": 4.1,
+      "reviews": 244,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WglBF6WSDFZolRyI4qfH9xY3C4rrgcIGFJtTWwqDkFREuqFkKbpdfyPdXl-ZT9-BNsMFqe76ooE6k49m88jHIXyjA348liJMfkRMnyYBVOTjb7aF4C1WHq82JcwA0F2sdf1Hi5O=w408-h560-k-no",
+      "category": "Fast food restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/34a9c5d4-55f0-5cae-a08a-acf66c90d3b2/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/34a9c5d4-55f0-5cae-a08a-acf66c90d3b2/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/34a9c5d4-55f0-5cae-a08a-acf66c90d3b2/photos/g-3.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/34a9c5d4-55f0-5cae-a08a-acf66c90d3b2/photos/g-4.jpg"
+    ],
+    "image_source": "google_maps"
+  },
+  "Eighty Twenty|Johar Town": {
+    "categories": [
+      "Burgers"
+    ],
+    "description_extra": "Smash burgers, wraps and loaded fries.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/dqia/eighty-twenty-smash-burger-johar-town",
+      "https://www.google.com/maps/search/?api=1&query=Eighty%20Twenty%20(Johar%20Town)&query_place_id=ChIJiTDGOQABGTkReAZfsSA3cVU"
+    ],
+    "address": "6, Block R 2 Phase 2 Johar Town",
+    "phone": "+92 327 4534169",
+    "lat": 31.454131,
+    "lng": 74.275183,
+    "hours": "12:00 pm – 5:00 am",
+    "website": "http://eightytwentyburgers.pk/",
+    "google_maps": {
+      "title": "Eighty Twenty (Johar Town)",
+      "place_id": "ChIJiTDGOQABGTkReAZfsSA3cVU",
+      "rating": 4.4,
+      "reviews": 420,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhNqimr0iHYD2_Em65bhT3EKRSI6aSnp_m78KYxNPVfdsUDbK_dmyVlousHuMNkGu5hy4yxyHuHtYQSEO1r8fQBW-qUQOgRVqQD8AeBLzszoJIYLSNe6JBLUWacC-XIq19qiGTBgxT2RDb8=w408-h409-k-no",
+      "category": "Fast food restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/5e149523-dcea-56c7-94dd-dda93dc85c1e/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/5e149523-dcea-56c7-94dd-dda93dc85c1e/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/5e149523-dcea-56c7-94dd-dda93dc85c1e/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps"
+  },
+  "The Cheese Factor|DHA": {
+    "address": "3 MB, Sector B DHA Phase 6",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/a2fa/the-cheese-factor-dha",
+      "https://www.google.com/maps/search/?api=1&query=The%20Cheese%20Factor&query_place_id=ChIJLeNEBQAJGTkRPBZb_XlOrWk",
+      "https://www.instagram.com/thecheesefactorofficial/"
+    ],
+    "phone": "+92 311 1444461",
+    "lat": 31.472318,
+    "lng": 74.441488,
+    "hours": "Mon–Thu 12:00 pm – 2:00 am · Fri 2:00 pm – 2:00 am · Sat–Sun 12:00 pm – 2:00 am",
+    "website": "https://www.thecheesefactor.com/",
+    "google_maps": {
+      "title": "The Cheese Factor",
+      "place_id": "ChIJLeNEBQAJGTkRPBZb_XlOrWk",
+      "rating": 4.6,
+      "reviews": 1132,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgKQpVNT5oDwXFEZsJ0dByyaUT2a41sFzb6ZocoedVu0XFTQza0DfSgDyEgdTgvmzLqFMDh3SaatKtpS7eNSHrZHWJCFvRGvs0HADUkofX-ygoC08HRbaP_SWLt-HPGFUbr_h9Blf3bbE3T=w426-h240-k-no",
+      "category": "Pizza restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/78e4c580-9cef-54d0-8e3e-3e3f32387f14/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/78e4c580-9cef-54d0-8e3e-3e3f32387f14/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/78e4c580-9cef-54d0-8e3e-3e3f32387f14/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/thecheesefactorofficial/"
+  },
+  "Bhooka Brigade|DHA": {
+    "categories": [
+      "Pizza"
+    ],
+    "description_extra": "Pizza and fast food.",
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/s5lp/bhooka-brigade",
+      "https://www.google.com/maps/search/?api=1&query=Bhooka%20Brigade%20%7C%20Phase%206&query_place_id=ChIJYbTBwI8JGTkRO0iuUs8bn7E",
+      "https://www.instagram.com/bhookabrigade/"
+    ],
+    "address": "Plaza 156-A, Avenue 5, Sector A DHA Phase 6",
+    "phone": "+92 320 2466522",
+    "lat": 31.465425,
+    "lng": 74.437258,
+    "hours": "Mon–Sat 12:30 pm – 3:00 am · Sun 2:30 pm – 3:00 am",
+    "website": "https://bhookabrigade.com/",
+    "google_maps": {
+      "title": "Bhooka Brigade | Phase 6",
+      "place_id": "ChIJYbTBwI8JGTkRO0iuUs8bn7E",
+      "rating": 4.5,
+      "reviews": 151,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whx9zWOTDCLQnlifzi6tac7dQt55-NyHAWsnTUqTcVKwAYnAAuPA-vp0BLm9WjE4Tq4i2SOQjVswMQI7GXUT_mpvz5A2_fq_G-JVTaAiaAZQlIEFx_fpyecz_4nCYHWxcsviSpGnYIF2vKv=w408-h544-k-no",
+      "category": "Restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/c1afe4f2-234b-58f9-837d-a7f93a004f70/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/c1afe4f2-234b-58f9-837d-a7f93a004f70/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/c1afe4f2-234b-58f9-837d-a7f93a004f70/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/bhookabrigade/"
+  },
+  "Grill Badshah|Cantt": {
+    "categories": [
+      "BBQ"
+    ],
+    "sources": [
+      "https://www.foodpanda.pk/restaurant/fm1p/grill-badshah-saddar",
+      "https://www.google.com/maps/search/?api=1&query=Grill%20Badshah&query_place_id=ChIJqdFtiA8FGTkR2iXIEj_eVQo",
+      "https://www.instagram.com/grill_badshah_rustaurant/"
+    ],
+    "address": "Shop no 348 Lahore road, Saddar main road, near saddar Bazar, cantt",
+    "phone": "+92 320 4677696",
+    "lat": 31.549806,
+    "lng": 74.376833,
+    "hours": "4:00 pm – 2:00 am",
+    "google_maps": {
+      "title": "Grill Badshah",
+      "place_id": "ChIJqdFtiA8FGTkR2iXIEj_eVQo",
+      "rating": 4.1,
+      "reviews": 2948,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WheS3vDG4YXDCBqQD_YUwu8HVYkCE13EvgPorl8rSL75YN42BApq0kllCXUJNsE4F9txg6-2AGqag8221gRNm7ulfmvWxUuJTwGHKZCRHwv5K1IOhRHuAZS3m0nRnICOSQTQc6Jr-xouycK=w408-h542-k-no",
+      "category": "Barbecue restaurant"
+    },
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/a876ee29-f8c2-5962-a404-beda9c6617f6/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/a876ee29-f8c2-5962-a404-beda9c6617f6/photos/g-2.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/grill_badshah_rustaurant/"
+  },
+  "P-Friez|Allama Iqbal Town": {
+    "address": "Lahore, Zeenat Block Allama Iqbal Town",
+    "phone": "+92 325 1439292",
+    "lat": 31.521962,
+    "lng": 74.282043,
+    "hours": "12:00 pm – 3:00 am",
+    "google_maps": {
+      "title": "Pfriez",
+      "place_id": "ChIJJUxCawADGTkR28A02LRiyI0",
+      "rating": 3.9,
+      "reviews": 17,
+      "image": "https://lh3.googleusercontent.com/grass-proxy/AJKnRABPzfMuGgkp7ualgGIoRbBa_UMvaSy3ZoiY5KsAtQ0up0gnkofhW-048Lz9_mR0p-LsQP4_02SQiWiU7KhvlmSv0wBK-E2u2lyHG3WPsM8wvMnv8Dn8nlcJwNi8LiXK3hwCwS2xn_fNu-kf9i2pBKkjp5lQPi8WlaNifHzlEl5OzxUPnoBWbuy8Ig=w408-h298-k-no",
+      "category": "Fast food restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=Pfriez&query_place_id=ChIJJUxCawADGTkR28A02LRiyI0"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/af9727c6-6fc5-5ab0-a619-a1a483852a03/photos/g-1.jpg"
+    ],
+    "image_source": "google_maps"
+  },
+  "Tofu|Allama Iqbal Town": {
+    "address": "21, Huma Block Allama Iqbal Town",
+    "phone": "+92 370 8331717",
+    "lat": 31.520881,
+    "lng": 74.28805,
+    "hours": "4:00 pm – 2:00 am",
+    "google_maps": {
+      "title": "TOFU Chinese & Thai Food",
+      "place_id": "ChIJ080sKAADGTkRYHn5a1nA4R4",
+      "rating": 3.8,
+      "reviews": 148,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgE1EJuf3FjTCu9oK6PFRqZ_iRx_C5GvPP7HfdKqH1HY-1V4MMNjXuMKHjucLRICI_7pzS6ZCrkXp8GaMAQqg-vXmXoTsNXup5UWAEB4tcJFmP77sYSrhQF1eR_AjaU0fOsLi0=w408-h270-k-no",
+      "category": "Chinese restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=TOFU%20Chinese%20%26%20Thai%20Food&query_place_id=ChIJ080sKAADGTkRYHn5a1nA4R4"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/242006c5-1920-5df7-a86b-6c3704b3759a/photos/g-1.jpg"
+    ],
+    "image_source": "google_maps"
+  },
+  "Tarp|Askari": {
+    "address": "Askari XI",
+    "phone": "+92 322 1122704",
+    "lat": 31.452896,
+    "lng": 74.436931,
+    "hours": "5:00 pm – 2:30 am",
+    "website": "https://www.instagram.com/tarp.pk",
+    "google_maps": {
+      "title": "TARP",
+      "place_id": "ChIJ7VIBh9sJGTkRaDnuesy3dmk",
+      "rating": 3.9,
+      "reviews": 26,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WihISBKKOdFTBWl5xBnpejEo-Zjf3VOBIhjse9ufk5_hblrzeCmizZtPZ4VMshm6Tfk6fFXL6UPCpodtK0pHC6gwGb9SS18_vsSx2DnTH2q-AnNhfxeUr097MRf_T5Jx9RVmhX5x3luCMnS=w533-h240-k-no",
+      "category": "Fast food restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=TARP&query_place_id=ChIJ7VIBh9sJGTkRaDnuesy3dmk",
+      "https://www.instagram.com/tarp.pk/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/d07cddb1-7bf8-59ec-bb34-53e74dde9c32/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/d07cddb1-7bf8-59ec-bb34-53e74dde9c32/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/d07cddb1-7bf8-59ec-bb34-53e74dde9c32/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/tarp.pk/"
+  },
+  "Frozi|Bahria Town": {
+    "address": "64/65 Nishter Commercial, near Clock Tower, Lavandus Block Bahria Town",
+    "phone": "+92 316 4442580",
+    "lat": 31.362715,
+    "lng": 74.185316,
+    "hours": "2:00 pm – 12:00 am",
+    "website": "http://www.frozi.pk/",
+    "google_maps": {
+      "title": "FROZI iceCurl - Bahria Town - Best ice cream Popsicle",
+      "place_id": "ChIJgbxQoXP_GDkRx5jnPteYIWA",
+      "rating": 4.2,
+      "reviews": 25,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjgQVuPffRJmy12izMJgL8lUBiSS3D7glKtE6EzVC6KdntWZSfzjVv_O-nRVrmYq9Etptr9Lrm6K2KzSGzEXc_cmWkiUFwKZtaMnqQezNcFJIcX_TfIciJwCBg_rO0_bDQOi_8=w408-h725-k-no",
+      "category": "Ice cream shop"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=FROZI%20iceCurl%20-%20Bahria%20Town%20-%20Best%20ice%20cream%20Popsicle&query_place_id=ChIJgbxQoXP_GDkRx5jnPteYIWA",
+      "https://www.instagram.com/frozi.pk/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/f807bfdf-181e-5002-be08-587b33d0a541/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/f807bfdf-181e-5002-be08-587b33d0a541/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/f807bfdf-181e-5002-be08-587b33d0a541/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/frozi.pk/"
+  },
+  "IceCurl|Bahria Town": {
+    "address": "64/65 Nishter Commercial, near Clock Tower, Lavandus Block Bahria Town",
+    "phone": "+92 311 1549549",
+    "lat": 31.362729,
+    "lng": 74.185338,
+    "hours": "3:00 pm – 1:00 am",
+    "website": "http://www.icecurl.com/",
+    "google_maps": {
+      "title": "iceCurl - Bahria Town - Best ice cream",
+      "place_id": "ChIJn4YLxYT_GDkRi9o4K3kylmo",
+      "rating": 4,
+      "reviews": 239,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj_j9LzPxDaKdBePOp9wERE2APmtjXYIaeZvo-yuBwuRqwy-aTPr7gMRU3_jN86UaA_gP3ur0pG3DdaVDw02WMdjZJfkTlGl286lvBu_hdB1eg_Sw9qREP201H6fESAOdCcVDiV=w408-h725-k-no",
+      "category": "Ice cream shop"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=iceCurl%20-%20Bahria%20Town%20-%20Best%20ice%20cream&query_place_id=ChIJn4YLxYT_GDkRi9o4K3kylmo",
+      "https://www.instagram.com/icecurl/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/6708adec-f164-522f-a99b-9e7027c742c7/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/6708adec-f164-522f-a99b-9e7027c742c7/photos/g-3.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/6708adec-f164-522f-a99b-9e7027c742c7/photos/ig-1.jpg"
+    ],
+    "image_source": "instagram+google_maps",
+    "instagram": "https://www.instagram.com/icecurl/"
+  },
+  "Biryani King|Barkat Market": {
+    "address": "14civic center, Barkat Market Pedestrian Bridge, Commercial Area Garden Town",
+    "phone": "+92 322 5164001",
+    "lat": 31.499319,
+    "lng": 74.321712,
+    "hours": "10:00 am – 4:00 am",
+    "google_maps": {
+      "title": "Biryani King & Burgers",
+      "place_id": "ChIJmb-lt3YEGTkRymTOZFA4bP0",
+      "rating": 4.1,
+      "reviews": 1543,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg90ffvaBPpcs3nfTIxIaMHEPf3L7YT9zEAoWKfNJpBbkDeOABLgk5_oEPpiv1YkrZTDaVz9ReAzSxJDdkV3cwej4DpAl9P-xpwN7mPIVwHM-OoSmUC-z9EuArg9ygZjIQffkV6cw=w408-h544-k-no",
+      "category": "Fast food restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=Biryani%20King%20%26%20Burgers&query_place_id=ChIJmb-lt3YEGTkRymTOZFA4bP0",
+      "https://www.instagram.com/biryanikingpk/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/300c6da5-3a55-5f20-affa-376ccae9ee16/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/300c6da5-3a55-5f20-affa-376ccae9ee16/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/300c6da5-3a55-5f20-affa-376ccae9ee16/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/biryanikingpk/"
+  },
+  "Thali|Cantt": {
+    "address": "Fortress Squar Mall, Fortress Stadium, Saddar Town",
+    "phone": "+92 334 4666046",
+    "lat": 31.532514,
+    "lng": 74.363223,
+    "hours": "Mon–Thu 12:00 pm – 11:00 pm · Fri 2:00 pm – 11:00 pm · Sat–Sun 12:00 pm – 11:00 pm",
+    "website": "https://www.thaliipk.com/",
+    "google_maps": {
+      "title": "Thalii Restaurant - Fortress Square Mall",
+      "place_id": "ChIJk-8n960FGTkRF34bkL-DlPw",
+      "rating": 4.3,
+      "reviews": 13,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whz9Uav6_W0y2vsN7l_m85o5uz7Eg1vSCMn27mo20cIcrer4Te6auREVejHxxWPt00zYOckL1y6rt7KVq7A2cXOGaE8N8FIUDhJUoqvwMGx5ds-CJESxVRS6ha2I12ZY3GBIeIGGaTr2Fva=w532-h240-k-no",
+      "category": "Punjabi restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=Thalii%20Restaurant%20-%20Fortress%20Square%20Mall&query_place_id=ChIJk-8n960FGTkRF34bkL-DlPw",
+      "https://www.instagram.com/thaliipk/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/425f731d-29d9-5f72-a2ee-4a859ee7ae02/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/425f731d-29d9-5f72-a2ee-4a859ee7ae02/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/425f731d-29d9-5f72-a2ee-4a859ee7ae02/photos/g-3.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/425f731d-29d9-5f72-a2ee-4a859ee7ae02/photos/ig-1.jpg"
+    ],
+    "image_source": "instagram+google_maps",
+    "instagram": "https://www.instagram.com/thaliipk/"
+  },
+  "Zaiqa King|Cantt": {
+    "address": "Nadara office opposite, Zarrar Shaheed Rd, Guldasht Town",
+    "phone": "+92 325 4333006",
+    "lat": 31.545798,
+    "lng": 74.416735,
+    "hours": "3:00 pm – 2:30 am",
+    "google_maps": {
+      "title": "Zaika King Restaurant",
+      "place_id": "ChIJPeslHAAPGTkR5D07wA1K2pY",
+      "rating": 4.4,
+      "reviews": 197,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg5GS_8vm1RJwfeUue45bl2PQ998GnsDq17r9KbUYbw2WpcjsTEJKUTVdKQ--5Ud974pQ7QClfP0NnsfngihzwX2vR_XdlZo_s6UDIsSnQipIF_U6lN_LUhZz5pi7fk5oMte3r7OX9lZ7Q=w408-h544-k-no",
+      "category": "Fast food restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=Zaika%20King%20Restaurant&query_place_id=ChIJPeslHAAPGTkR5D07wA1K2pY",
+      "https://www.instagram.com/zaika.king1/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/c27d77b9-eff0-55e4-b6b6-2d0364d9fb85/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/c27d77b9-eff0-55e4-b6b6-2d0364d9fb85/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/c27d77b9-eff0-55e4-b6b6-2d0364d9fb85/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/zaika.king1/"
+  },
+  "IceCurl|Cantt": {
+    "address": "Fortress Square, Saddar Town",
+    "phone": "+92 311 1549549",
+    "lat": 31.532553,
+    "lng": 74.363156,
+    "hours": "2:00 pm – 12:00 am",
+    "website": "http://icecurl.com/",
+    "google_maps": {
+      "title": "iceCurl - Fortress Square Mall - Best ice cream in Lahore",
+      "place_id": "ChIJATAdtxwFGTkRCbpVd0HWsbk",
+      "rating": 4.2,
+      "reviews": 253,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiPpBgTvkiCffu90TEtXkKHkuxQLJ5HXDx7cb6wk0n7TBUiCa9LFN97tMmXUR0c-KdDoUilqf62z0aBG7gd2bof8bHZJusuG91elzhYShAq0e1JLQAr8udpzb7zFXLzP9MRVt2L=w426-h240-k-no",
+      "category": "Ice cream shop"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=iceCurl%20-%20Fortress%20Square%20Mall%20-%20Best%20ice%20cream%20in%20Lahore&query_place_id=ChIJATAdtxwFGTkRCbpVd0HWsbk",
+      "https://www.instagram.com/icecurl/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/adc04600-5945-5857-aab1-441876b5787d/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/adc04600-5945-5857-aab1-441876b5787d/photos/g-3.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/adc04600-5945-5857-aab1-441876b5787d/photos/ig-1.jpg"
+    ],
+    "image_source": "instagram+google_maps",
+    "instagram": "https://www.instagram.com/icecurl/"
+  },
+  "Buggerz|DHA": {
+    "address": "H, H, Block Market, Plaza No.169, Commercial Area, opposite Jaidi Pan Shop, Sector H Dha Phase 1",
+    "lat": 31.48264,
+    "lng": 74.396321,
+    "hours": "3:00 pm – 4:00 am",
+    "website": "https://linktr.ee/buggerz",
+    "google_maps": {
+      "title": "Buggerz By Chef Aamir",
+      "place_id": "ChIJXW1OhjkJGTkR-ROyliCXdlU",
+      "rating": 4.7,
+      "reviews": 139,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjBnvUB-H0jMS-MKG1zCPLxkrP4XaSkcT_PxgGP2s27WO6qsiX9BWL2xpGRkAR9OTb2AErGFEuJ7LP56-Q8Qgb1pjzXClNswCru9AnKx6I_YlrR7FtVOqActxvE-aGoV1dFAbpr=w426-h240-k-no",
+      "category": "Fast food restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=Buggerz%20By%20Chef%20Aamir&query_place_id=ChIJXW1OhjkJGTkR-ROyliCXdlU",
+      "https://www.instagram.com/buggerz_by_chef_aamir/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/6c6fc564-6f0d-51a3-98c0-f9d8812ff902/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/6c6fc564-6f0d-51a3-98c0-f9d8812ff902/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/6c6fc564-6f0d-51a3-98c0-f9d8812ff902/photos/g-3.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/6c6fc564-6f0d-51a3-98c0-f9d8812ff902/photos/g-4.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/buggerz_by_chef_aamir/"
+  },
+  "Chipsy King|DHA": {
+    "address": "FF, Sector FF Dha Phase 4",
+    "phone": "+92 323 4617033",
+    "lat": 31.464122,
+    "lng": 74.390091,
+    "hours": "1:00 pm – 1:30 am",
+    "google_maps": {
+      "title": "Chipsy King",
+      "place_id": "ChIJZbrn9HgHGTkRzvmXZ2PsrtI",
+      "rating": 4.8,
+      "reviews": 41,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wiy9CJL9AzWPOCAZMjsZDOrRC3F11KywTPf1giXbFIltu7ZfCLj__sblEy7Xrj3ezqvLhVwDMXbbQFgHWaa8Vv9t7D7uBaSFkdjdp8raEGNGpT46BGY9fVzLFsGoB9bOe93mHgg14JrYJA=w408-h508-k-no",
+      "category": "Fast food restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=Chipsy%20King&query_place_id=ChIJZbrn9HgHGTkRzvmXZ2PsrtI",
+      "https://www.instagram.com/chipsykingdha/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/5aefead3-cc79-53dc-92c5-bb4bce8a6491/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/5aefead3-cc79-53dc-92c5-bb4bce8a6491/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/chipsykingdha/"
+  },
+  "The Fries Factor|Faisal Town": {
+    "address": "513 A, usmani road, Faisal Town, Lahore Opposite Jinnah Hospital Gate 2, A, opposite Alama Iqbal Medical College, Block A Faisal Town",
+    "phone": "+92 326 4499970",
+    "lat": 31.482777,
+    "lng": 74.297671,
+    "hours": "3:30 pm – 1:00 am",
+    "website": "https://www.thefriesfactor.com/",
+    "google_maps": {
+      "title": "The Fries Factor",
+      "place_id": "ChIJvahMbiD_GDkRsFa-xkHRANo",
+      "rating": 4.6,
+      "reviews": 60,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhWeqUtavlnMQdntzazKJdF_H1RpcvcXK8x-L3h6Z7duPtFn9lKV1OJgEc-UuAgKGGnVFsKsg_LXDIyM2U72Y9ocQiuAnD2br_K75CWJzViA8v6HQH0xJHup_cFhbWTj36u5TnHPjdVGlk=w408-h544-k-no",
+      "category": "Fast food restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=The%20Fries%20Factor&query_place_id=ChIJvahMbiD_GDkRsFa-xkHRANo",
+      "https://www.instagram.com/thefriesfactor.pk/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/bfdafbec-3466-52aa-99cb-6688f770132e/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/bfdafbec-3466-52aa-99cb-6688f770132e/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/bfdafbec-3466-52aa-99cb-6688f770132e/photos/g-3.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/bfdafbec-3466-52aa-99cb-6688f770132e/photos/g-4.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/thefriesfactor.pk/"
+  },
+  "Frozi|Faisal Town": {
+    "address": "Block A، 14A Usmani Rd, Block A Faisla Town",
+    "phone": "+92 316 4442580",
+    "lat": 31.485274,
+    "lng": 74.302311,
+    "website": "http://www.frozi.pk/",
+    "google_maps": {
+      "title": "FROZI - Faisal Town - Best ice cream Popsicle",
+      "place_id": "ChIJFQKEqrwDGTkRMXYv4YGTzXo",
+      "rating": 3.9,
+      "reviews": 64,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjF8q47DprV2qBEb8DG6N5CuB_8Yi1jmOjR8l7I9thC71plA-t_gbe6t9OOZ8uYOlNZLbFtooa8weny2L4XcGf0JjXuA_h_sG-pY1juALQCQJnR4Z7K0NB-RgteBT768skvINGu=w408-h544-k-no",
+      "category": "Ice cream shop"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=FROZI%20-%20Faisal%20Town%20-%20Best%20ice%20cream%20Popsicle&query_place_id=ChIJFQKEqrwDGTkRMXYv4YGTzXo",
+      "https://www.instagram.com/frozi.pk/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/91707e38-444b-5332-850b-b0ca0a97b01e/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/91707e38-444b-5332-850b-b0ca0a97b01e/photos/g-2.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/frozi.pk/"
+  },
+  "Juicy Chuck|Gulberg": {
+    "address": "WB Mall, main Noor Jahan Rd, 6 C/3 Block C 3 Gulberg III",
+    "phone": "+92 300 4284836",
+    "lat": 31.507705,
+    "lng": 74.347121,
+    "hours": "Mon–Fri 12:00 pm – 2:00 am · Sat–Sun 12:00 pm – 3:00 am",
+    "website": "http://www.juicychuck.com/",
+    "google_maps": {
+      "title": "Juicy Chuck Gulberg (Flagship Store)",
+      "place_id": "ChIJpzi0-qsFGTkROEIeXybx3xM",
+      "rating": 4.4,
+      "reviews": 3975,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj-Ee_eM4M8SfJ0zZWgQDiJipCrqQbh9ZGiQQtx9Z3w83XZ_czkUyNZnm8wQeWOJY59czrbptjNodsp2BwqKxMyCx1o1esTrJplebaupz41YsaUVZB9KXiJVCtWs1ombn_3KuhqJbq6b9c=w408-h306-k-no",
+      "category": "Fast food restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=Juicy%20Chuck%20Gulberg%20(Flagship%20Store)&query_place_id=ChIJpzi0-qsFGTkROEIeXybx3xM",
+      "https://www.instagram.com/juicychuck.pk/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/657e9779-a09f-58f2-918b-f4cff7317833/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/657e9779-a09f-58f2-918b-f4cff7317833/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/657e9779-a09f-58f2-918b-f4cff7317833/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/juicychuck.pk/"
+  },
+  "Steakbox|Gulberg": {
+    "address": "105-B-2 Lower Ground, Ali Tower, Lower Ground, MM Alam Rd, Block B2 Block B 2 Gulberg III",
+    "phone": "+92 300 0404869",
+    "lat": 31.511131,
+    "lng": 74.351117,
+    "hours": "12:00 pm – 1:00 am",
+    "website": "https://www.steakboxpk.com/",
+    "google_maps": {
+      "title": "Steak Box",
+      "place_id": "ChIJ5X1zDwAFGTkRY1LQSXk6QUA",
+      "rating": 4.7,
+      "reviews": 997,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi_K3jSLOSoMQLpFYlc7EkwbFxpOVwiJ0qDJH4PU-vpVqH-zrap1R9UEYbDrHaf6bhDl3bAmVPmx97IcQaXatKphx7ZpmxtYa9MtnAJd8LfPoLgmBk32KrroW0p8e7oCpNxBAy5gDQG0Osx=w408-h725-k-no",
+      "category": "Steak house"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=Steak%20Box&query_place_id=ChIJ5X1zDwAFGTkRY1LQSXk6QUA",
+      "https://www.instagram.com/steakboxpk/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/712c6eff-da47-5d0b-a5c1-24bd2d82fd1e/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/712c6eff-da47-5d0b-a5c1-24bd2d82fd1e/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/712c6eff-da47-5d0b-a5c1-24bd2d82fd1e/photos/g-3.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/712c6eff-da47-5d0b-a5c1-24bd2d82fd1e/photos/g-4.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/steakboxpk/"
+  },
+  "Twippy|Gulberg": {
+    "address": "Plot B،, 3 MM Alam Rd, Block B1 Block B 1 Gulberg III",
+    "phone": "+92 310 0003629",
+    "lat": 31.517636,
+    "lng": 74.352406,
+    "google_maps": {
+      "title": "Twippy Gulberg",
+      "place_id": "ChIJX1OQaHkFGTkRKRJ8ewoNuMI",
+      "rating": 4.7,
+      "reviews": 3,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhLSebn3BRb5WGbkIM8rrNYQ_VpUHILjZanuYGZiUxfXn3_AY4DK-Ev0Ozyt_c0ERm6F-W-ROBZiwVqlmTQdXjA52r5eoQGWjzPVGvhjSLYnFC5zgHuTuhLMZlwljCaNUSuCWL1Pw=w408-h306-k-no",
+      "category": "Ice cream shop"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=Twippy%20Gulberg&query_place_id=ChIJX1OQaHkFGTkRKRJ8ewoNuMI",
+      "https://www.instagram.com/twippy.official/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/2050fa69-556b-534b-b1df-7c12d60145b1/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/2050fa69-556b-534b-b1df-7c12d60145b1/photos/ig-1.jpg"
+    ],
+    "image_source": "instagram+google_maps",
+    "instagram": "https://www.instagram.com/twippy.official/"
+  },
+  "M21 Kitchen|Gulshan-e-Ravi": {
+    "address": "10C Main Boulevard, Block C Gulshan-e-Ravi",
+    "phone": "+92 340 3666621",
+    "lat": 31.550204,
+    "lng": 74.284788,
+    "hours": "2:00 pm – 4:00 am",
+    "website": "https://www.m21kitchen.com/",
+    "google_maps": {
+      "title": "M21 Kitchen Gulshan Ravi",
+      "place_id": "ChIJN6gBLMQDGTkRgMl_1PE1qAE",
+      "rating": 4.1,
+      "reviews": 153,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhdFpVKUiffCn3y4xD-yk99k_nrn0Pg4TxUFbSh_YWLDJmlkDiwbTenttUL7dFvTaxopBA8IUUCxqnFjsyIg8LXkndvDnJ3miegGIx4FPYQU_vXLsbJtB7MX-0vEdZ4Mg0r741oPG8OExc=w408-h272-k-no",
+      "category": "Fast food restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=M21%20Kitchen%20Gulshan%20Ravi&query_place_id=ChIJN6gBLMQDGTkRgMl_1PE1qAE",
+      "https://www.instagram.com/m21kitchenofficial/"
+    ],
+    "categories": [
+      "Pizza"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/9d84b466-5762-5aeb-831e-370f9a09a973/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/9d84b466-5762-5aeb-831e-370f9a09a973/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/9d84b466-5762-5aeb-831e-370f9a09a973/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/m21kitchenofficial/"
+  },
+  "Chipsy King|Garden Town": {
+    "address": "Garden, 1 New, Aibak Block Aurangzeb Block Town",
+    "phone": "+92 300 1244779",
+    "lat": 31.498403,
+    "lng": 74.316821,
+    "hours": "11:00 am – 1:00 am",
+    "google_maps": {
+      "title": "Chipsy king, lahore",
+      "place_id": "ChIJO4I8RqsFGTkRWmbVPorU8OM",
+      "rating": 4.7,
+      "reviews": 107,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj-Ukf69o4W1aNNm9HpulZpf65z7dRwEgxwYBsccKN0y7YnWqdMHQyrxhKlaSg_3cQv02V6EslHfczTRccEzJ_7ghPeJbB4ohl9jTQ_8ooj0avVnWGrJWe3BgGsdomtLcCeTQfAuQ=w408-h272-k-no",
+      "category": "Fast food restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=Chipsy%20king%2C%20lahore&query_place_id=ChIJO4I8RqsFGTkRWmbVPorU8OM",
+      "https://www.instagram.com/chipsykingofficial/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/23f4d64a-deed-5f36-ad0c-7991b346ff08/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/23f4d64a-deed-5f36-ad0c-7991b346ff08/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/23f4d64a-deed-5f36-ad0c-7991b346ff08/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/chipsykingofficial/"
+  },
+  "BigB’s|Johar Town": {
+    "address": "Nazir Chowk, 242-C PIA Road, Johar, Block C Phase 1 Town",
+    "phone": "+92 331 4211172",
+    "lat": 31.457265,
+    "lng": 74.293775,
+    "hours": "5:00 pm – 12:30 am",
+    "google_maps": {
+      "title": "Big B's",
+      "place_id": "ChIJRR7MIPYBGTkRb6NxbJ5Jigg",
+      "rating": 4.9,
+      "reviews": 35,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjGvOniNbB-ZggJwW8UOtykD_rN-d7gV_j_YKRoL8TITpQuETL0hkTlOqz--S1GuLvYkOcJaWaHQhpWppOiajgQkqgcOmjg-iX52sd_QHls6F1A7WoH7EOLH4XGGHGb-_atD_JcPADy4fw=w408-h725-k-no",
+      "category": "Fast food restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=Big%20B's&query_place_id=ChIJRR7MIPYBGTkRb6NxbJ5Jigg",
+      "https://www.instagram.com/bigbs_lahore/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/0dfa75d6-962d-5fc0-8a3e-100a6c5f381c/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/0dfa75d6-962d-5fc0-8a3e-100a6c5f381c/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/bigbs_lahore/"
+  },
+  "Chai Studio|Johar Town": {
+    "address": "393-f,main boulevard، 6 Avenue 6, Block F Phase 1 Johar Town",
+    "phone": "+92 42 35220781",
+    "lat": 31.464466,
+    "lng": 74.288674,
+    "hours": "12:00 am – 6:00 am, 4:00 pm – 12:00 am",
+    "website": "https://www.facebook.com/ChaiStudio2016/",
+    "google_maps": {
+      "title": "Chai Studio",
+      "place_id": "ChIJl4sKCl8BGTkRBkzrdM-1ozM",
+      "rating": 4,
+      "reviews": 3718,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhWo3DeWmm85Lkx2y-n74Wh1wdVwzs-I0Pz061Y3_pUjqRWl_hHZuRlS_TWV_SycQsg9xNmM0TC1FFg0uNIhagNXrggZa_DTWHUZh6K_pnyDOGQawzuqaMsjIzAFutNheuSO-8=w425-h240-k-no",
+      "category": "Restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=Chai%20Studio&query_place_id=ChIJl4sKCl8BGTkRBkzrdM-1ozM",
+      "https://www.instagram.com/chaistudiolahore/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/6433656b-1f99-53b5-b884-def77dab5250/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/6433656b-1f99-53b5-b884-def77dab5250/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/6433656b-1f99-53b5-b884-def77dab5250/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/chaistudiolahore/"
+  },
+  "Juicy Chuck|Johar Town": {
+    "address": "Emporium, Abdul Haque Rd, Trade Centre Commercial Area Phase 2 Johar Town",
+    "phone": "+92 311 1666670",
+    "lat": 31.46736,
+    "lng": 74.265983,
+    "hours": "1:00 pm – 10:00 pm",
+    "google_maps": {
+      "title": "Juicy chuck emporium mall",
+      "place_id": "ChIJdY8UO8MDGTkRo09vLe5PS3I",
+      "rating": 3.5,
+      "reviews": 188,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WidNp-EZHcxjLrI4j3G89fN5ZwdCSqMOp6IrxgtQhWzBbfSRbOmcKoBWeUwvuRd9p-IQ2DDWTj_6xmp4RuTAoW-IHeldndr5gpHbxFJnGqg1XYDoZJB3WsG49L7SBfq4kSdX5U5=w408-h544-k-no",
+      "category": "Restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=Juicy%20chuck%20emporium%20mall&query_place_id=ChIJdY8UO8MDGTkRo09vLe5PS3I",
+      "https://www.instagram.com/juicy_chuck_emporium/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/5c856577-68f1-5c48-93ca-dafd14eb5f49/photos/g-1.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/juicy_chuck_emporium/"
+  },
+  "Kabab Kahani|Johar Town": {
+    "address": "98 A, near Chai Qawwali, Block A Revenue Employees Cooperative Housing Society",
+    "lat": 31.455399,
+    "lng": 74.281287,
+    "hours": "5:00 pm – 12:00 am",
+    "google_maps": {
+      "title": "Kababکہانی",
+      "place_id": "ChIJyyiarAkDGTkR5FClw6iqBP4",
+      "rating": 4,
+      "reviews": 333,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhhLRVSPF6jg9lMJJKPkt6FecGxI7s4p_9knqpVQQGC-c_YEJdtlLVlqTsWAoWt5QewpPRobJL4g0UQbhMKH5h_8G1XlvEVtEaJQIxdtBvzQIB4i1JuckJBvb79GFi3KT9Fa_N0Fd91sCI6=w408-h541-k-no",
+      "category": "Barbecue restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=Kabab%DA%A9%DB%81%D8%A7%D9%86%DB%8C&query_place_id=ChIJyyiarAkDGTkR5FClw6iqBP4"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/3035669c-55a9-53df-8873-b88d6dc6fb2b/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/3035669c-55a9-53df-8873-b88d6dc6fb2b/photos/g-3.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/3035669c-55a9-53df-8873-b88d6dc6fb2b/photos/g-4.jpg"
+    ],
+    "image_source": "google_maps"
+  },
+  "Mr. Pizza|Johar Town": {
+    "address": "Main PIA Main Boulevard, WAPDA Town Block C Pia Housing Scheme",
+    "phone": "+92 314 6000125",
+    "lat": 31.448327,
+    "lng": 74.283135,
+    "hours": "12:00 pm – 5:00 am",
+    "website": "http://www.instagram.com/mr.pizza.123",
+    "google_maps": {
+      "title": "Mr.Pizza PIA Branch",
+      "place_id": "ChIJGbac2VX_GDkRWrM6izBjor4",
+      "rating": 4.4,
+      "reviews": 293,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj0DkKYvhREzcZkbApX44M9Pf1d5ciGIgxUzKm63k_d4SKgWnuT0V1WerEk-wveYht4Rx_AnULCHMZBTQ-JpkW_moGUdH4gTnj5iOPn22cz_I9brvioltQh9Zud-v66NICrJghHUhkECfUM=w408-h541-k-no",
+      "category": "Pizza restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=Mr.Pizza%20PIA%20Branch&query_place_id=ChIJGbac2VX_GDkRWrM6izBjor4",
+      "https://www.instagram.com/mrpizzapia/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/821fbae1-4a3a-578b-a740-ad6e53a065d3/photos/g-1.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/mrpizzapia/"
+  },
+  "My Burger|Johar Town": {
+    "address": "24-D PIA Main Boulevard, Block D Pia Housing Scheme",
+    "phone": "+92 306 2644356",
+    "lat": 31.444891,
+    "lng": 74.279365,
+    "hours": "11:00 am – 4:00 am",
+    "google_maps": {
+      "title": "My Burger",
+      "place_id": "ChIJl4UGIW0BGTkRg5L-zKYk0mo",
+      "rating": 4.1,
+      "reviews": 4781,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjYBM25jWGpLHkw0tVtfo2HquBvWA39S9Xs9-5G2PM39vX83iWmg4D50p7XfK2oo9DpYdEe4F287O8HL-5qoMn2oHDvPx9I3uok_qFhDt5hJ6yqNBxpSdQ9cZf5i7ZRHeRB3I2GRhRgDpo=w408-h903-k-no",
+      "category": "Fast food restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=My%20Burger&query_place_id=ChIJl4UGIW0BGTkRg5L-zKYk0mo"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/1fa1eafd-7ea5-5053-b2c0-e3efc6eea182/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/1fa1eafd-7ea5-5053-b2c0-e3efc6eea182/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps"
+  },
+  "The Cheese Factor|Johar Town": {
+    "address": "21 Khayaban-e-Firdousi, Block R2 Block R 2 Phase 2 Johar Town",
+    "phone": "+92 311 1444461",
+    "lat": 31.452975,
+    "lng": 74.273553,
+    "hours": "Mon–Thu 12:00 pm – 2:00 am · Fri 2:00 pm – 2:00 am · Sat–Sun 12:00 pm – 2:00 am",
+    "website": "http://www.thecheesefactor.com/",
+    "google_maps": {
+      "title": "The Cheese Factor",
+      "place_id": "ChIJydfLkKoBGTkR7KtbDLJHFmY",
+      "rating": 4.3,
+      "reviews": 1860,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiWMjBtaaQL0bi9FYjncEpGjWI-t9fL0TYcaQyyoxMaoNieHgu3TTIzbN2iO3gyP_7fKRfFTpLkiJ8BLytTtQEa4fthDv5jHozU-8HcrmeUkXUAMXqDXt1dEkNyNTjgQG-z4mNL=w408-h341-k-no",
+      "category": "Pizza restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=The%20Cheese%20Factor&query_place_id=ChIJydfLkKoBGTkR7KtbDLJHFmY",
+      "https://www.instagram.com/thecheesefactorofficial/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/a91b92cd-c8f5-5c56-9c54-69975e68fd13/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/a91b92cd-c8f5-5c56-9c54-69975e68fd13/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/a91b92cd-c8f5-5c56-9c54-69975e68fd13/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/thecheesefactorofficial/"
+  },
+  "Frozi|Johar Town": {
+    "address": "Emporium Mall, Trade Centre Commercial Area Phase 2 Johar Town",
+    "phone": "+92 316 4442580",
+    "lat": 31.467405,
+    "lng": 74.265482,
+    "hours": "10:00 am – 11:00 pm",
+    "website": "http://frozi.pk/",
+    "google_maps": {
+      "title": "FROZI - Emporium Mall - Best ice cream Popsicle",
+      "place_id": "ChIJ_ZBVwJcDGTkR68FqMVmKyJo",
+      "rating": 4.2,
+      "reviews": 1779,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgsnUeIo1AeiaSBS9FnrizhvkpxYtJ8uCvVrjVRYT0BT1p5vL4xn9ssLEyfCv8BI3Q4whGhgARN1y7qZZU0JPdC_DrQQ-T0OMB-LnA1UdfeofQBP_N-I_DHbQKwJtVVsTH_Lwy2=w408-h544-k-no",
+      "category": "Ice cream shop"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=FROZI%20-%20Emporium%20Mall%20-%20Best%20ice%20cream%20Popsicle&query_place_id=ChIJ_ZBVwJcDGTkR68FqMVmKyJo",
+      "https://www.instagram.com/frozi.pk/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/4ab3c6f1-177f-5735-9d57-c6207f959fa2/photos/g-2.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/frozi.pk/"
+  },
+  "Bito|Johar Town": {
+    "address": "BITO Restaurant, Shadewal Rd, Shadiwal Johar Town",
+    "phone": "+92 326 5748000",
+    "lat": 31.45004,
+    "lng": 74.276739,
+    "hours": "12:00 pm – 2:00 am",
+    "google_maps": {
+      "title": "BITO - Johar Town",
+      "place_id": "ChIJ28IiJkEBGTkRppigRiiXFuI",
+      "rating": 4.5,
+      "reviews": 98,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh1qi4bynf9DD0Gdrc8-LjRiwGAwivTi4WRHL0x2jOi_oFO1JyLiP-YQJS_4jgk16lyEkU38MNIfCFBgh_9g-UmZeM_9agd2EF2BJndiJGq36HmEgmnrfXxFVK7ObXVZV76-C-6S7J-kTcj=w408-h306-k-no",
+      "category": "Fast food restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=BITO%20-%20Johar%20Town&query_place_id=ChIJ28IiJkEBGTkRppigRiiXFuI",
+      "https://www.instagram.com/bito_lahore/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/4658c298-7824-589f-a228-4cdf8d89149d/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/4658c298-7824-589f-a228-4cdf8d89149d/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/4658c298-7824-589f-a228-4cdf8d89149d/photos/g-3.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/4658c298-7824-589f-a228-4cdf8d89149d/photos/g-4.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/bito_lahore/"
+  },
+  "ABC Dhaka Grill|Islampura": {
+    "address": "Alamgir Rd, Krishan Nagar",
+    "phone": "+92 302 4496112",
+    "lat": 31.563786,
+    "lng": 74.295556,
+    "google_maps": {
+      "title": "ABC Dhaka Grill",
+      "place_id": "ChIJfeWowT0dGTkRJhw4gR6XUnE",
+      "rating": 4.4,
+      "reviews": 11,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgvrI-lHhOV7zRtPge2hy4CX-nqcVw_jo7m8lDSKpHYOOrCcu9UklV1AQv5mpe-6xsKi5X7El5B68O7f4gn4lGZmrGr7dYAbWhJM6TOgDdlYfAkoufWOD7dDQdCKaH546Q2aVS2=w408-h725-k-no",
+      "category": "Barbecue area"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=ABC%20Dhaka%20Grill&query_place_id=ChIJfeWowT0dGTkRJhw4gR6XUnE",
+      "https://www.instagram.com/abcdhakagrillofficial/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/5d22a359-bdaf-5073-b6bc-e7d2d1c1e586/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/5d22a359-bdaf-5073-b6bc-e7d2d1c1e586/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/5d22a359-bdaf-5073-b6bc-e7d2d1c1e586/photos/ig-1.jpg"
+    ],
+    "image_source": "instagram+google_maps",
+    "instagram": "https://www.instagram.com/abcdhakagrillofficial/"
+  },
+  "Juicy Chuck|Lake City": {
+    "address": "Sector M7 Lake City",
+    "phone": "+92 328 4087886",
+    "lat": 31.352784,
+    "lng": 74.251998,
+    "hours": "12:00 pm – 1:00 am",
+    "google_maps": {
+      "title": "Juicy Chuck Lake City",
+      "place_id": "ChIJFXZVrlKrGTkRndsCaDDBEug",
+      "rating": 4.8,
+      "reviews": 6402,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg6JCTf7DRJZhKLu4ff4O60_dzbDAFYpmbtACnrVh6mijd4B2AofGZJge2wSdp7cHvgOD7QFGzHCPApyFLFKciy0x1LtWOIMWiikt4e9mHEjxrg2kqLRD1L5E4jkNQTgfDV0ykU=w408-h306-k-no",
+      "category": "Restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=Juicy%20Chuck%20Lake%20City&query_place_id=ChIJFXZVrlKrGTkRndsCaDDBEug",
+      "https://www.instagram.com/juicychucklakecity/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/f044f2c3-b120-5317-8bcb-e8c29e1de796/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/f044f2c3-b120-5317-8bcb-e8c29e1de796/photos/g-3.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/f044f2c3-b120-5317-8bcb-e8c29e1de796/photos/g-4.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/juicychucklakecity/"
+  },
+  "Meatvore|Lake City": {
+    "address": "C3-32, Buisness Bay, Block M 1 Lake City",
+    "phone": "+92 328 3283280",
+    "lat": 31.355629,
+    "lng": 74.239933,
+    "website": "https://meatvore.pk/",
+    "google_maps": {
+      "title": "Meatvore",
+      "place_id": "ChIJx-0RqOWrGTkRfHh-Amnjk9I",
+      "rating": 4.4,
+      "reviews": 185,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhLLh-aCD7a74eyBNt-92UfLZncTOLXwbXazPa0aQ2aJ17m1GktC9GhwnhdXdrCfhP1wOVViJ_eC_gONz7HUe53xVEpinCw63avcoSgcGcyw5tTw2FBznymz3jW3qbzzKOcpO0luiNZ_Mvf=w408-h611-k-no",
+      "category": "Restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=Meatvore&query_place_id=ChIJx-0RqOWrGTkRfHh-Amnjk9I",
+      "https://www.instagram.com/meatvoreofficial/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/8caec97d-0fc7-5b94-a12b-b05fb171ccc7/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/8caec97d-0fc7-5b94-a12b-b05fb171ccc7/photos/ig-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/8caec97d-0fc7-5b94-a12b-b05fb171ccc7/photos/g-1.jpg"
+    ],
+    "image_source": "instagram+google_maps",
+    "instagram": "https://www.instagram.com/meatvoreofficial/"
+  },
+  "Frozi|Lake City": {
+    "address": "ground floor, Frozi, Lake City Mall, Block M 1 Lake City",
+    "phone": "+92 316 4442580",
+    "lat": 31.353928,
+    "lng": 74.251787,
+    "hours": "11:00 am – 12:00 am",
+    "website": "http://www.frozi.pk/",
+    "google_maps": {
+      "title": "Frozi - Lake City Mall - Best Ice Cream Popsicles",
+      "place_id": "ChIJG0o1FACrGTkR4yrGEb-vUiU",
+      "rating": 5,
+      "reviews": 4,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhPtV5oiGMkYWIZW5zsyK9-10wgoJxA_mZulP2F-CEromnIPTbc-Xy6DLMvovk41Fgaa5JMRE00eXhxyjNPt2thkfSEItw1AfXNPmNwbPisN2FCqlsQ_O-qAFH7Y1cIMeQQM6QBkkLN9Xt8=w408-h595-k-no",
+      "category": "Ice cream shop"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=Frozi%20-%20Lake%20City%20Mall%20-%20Best%20Ice%20Cream%20Popsicles&query_place_id=ChIJG0o1FACrGTkR4yrGEb-vUiU",
+      "https://www.instagram.com/frozi.pk/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/d6e85688-10ac-57e7-b6c4-93f26d26bb09/photos/g-1.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/frozi.pk/"
+  },
+  "Koco|MM Alam": {
+    "address": "MM Alam Rd, Block P Gulberg 2",
+    "phone": "+92 302 7794444",
+    "lat": 31.522458,
+    "lng": 74.350005,
+    "hours": "11:00 am – 2:00 am",
+    "google_maps": {
+      "title": "KOCO",
+      "place_id": "ChIJ1XInNAAFGTkRBy0bAOTX-YA",
+      "rating": 3.9,
+      "reviews": 169,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wggkc4f5NFkDzgBAdNF5JRYgG9XV2VtQUTIURAwAkhftaIZVdrBsdBINNrYPWhNgaa1xIGQGRoBren7TrbCtzxorhQdIQ907pghLOOxTOjpO1oe-oHnYOA8YE_fX5vgiq59S3lWRbqCUrn-=w408-h306-k-no",
+      "category": "Korean restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=KOCO&query_place_id=ChIJ1XInNAAFGTkRBy0bAOTX-YA",
+      "https://www.instagram.com/koco.pk/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/ca00e4a4-f5c5-5f90-b3a3-0ae1e3ab37d0/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/ca00e4a4-f5c5-5f90-b3a3-0ae1e3ab37d0/photos/g-2.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/koco.pk/"
+  },
+  "Fina Pizza|Model Town": {
+    "address": "Akram Complex, Model Town Link Rd, Muhammadpura",
+    "phone": "+92 300 0450451",
+    "lat": 31.465349,
+    "lng": 74.315208,
+    "hours": "Mon–Fri 10:00 am – 3:00 am · Sat 10:00 am – 4:00 am · Sun 10:00 am – 3:00 am",
+    "website": "http://finepizza.com.pk/",
+    "google_maps": {
+      "title": "Fine Pizza Family Restaurant",
+      "place_id": "ChIJEXnUJaoGGTkR_6CanRuuwDs",
+      "rating": 4,
+      "reviews": 6566,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjxvoL-vsrZ9NSo-7tYxu5pfeAVkNpRTPvMULDbIJpXLw-GcqBqIAHFvVOn13FAsidd2LyOwXQSpeKkhyHYy3teYNoZkt3xqhErzRLjDf47O4nBWqNnnQ8WfnegXYp7Rr9DxAAq=w408-h408-k-no",
+      "category": "Fast food restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=Fine%20Pizza%20Family%20Restaurant&query_place_id=ChIJEXnUJaoGGTkR_6CanRuuwDs",
+      "https://www.instagram.com/finepizzaofficial/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/40d1bd4c-d49b-5008-9fd2-8f5e4f309c11/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/40d1bd4c-d49b-5008-9fd2-8f5e4f309c11/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/40d1bd4c-d49b-5008-9fd2-8f5e4f309c11/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/finepizzaofficial/"
+  },
+  "Tom Yom|Model Town": {
+    "address": "Ist Floor, Bajwa Plaza, M Block International Market ModelModel, Block M Block M Commercial Area Town",
+    "phone": "+92 335 9955997",
+    "lat": 31.482246,
+    "lng": 74.310733,
+    "hours": "1:00 pm – 12:00 am",
+    "google_maps": {
+      "title": "Tom Yom Cuisine",
+      "place_id": "ChIJ0XbxOXIDGTkRyyYILfMX5GM",
+      "rating": 4.6,
+      "reviews": 532,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi43xh0uoO9BbDlupwMFYpIVkl-ZIKqN7Cb-if75bXUaFoxVfKYymvTAFDeKlv9tNJhDWzCHJeiP9y2s13usiOEFyaBc8zVh4ZhLnop6kXc2dTsJ7L6DqvUT75HXYNMIEKDb6o_-bsaO8cH=w408-h306-k-no",
+      "category": "Chinese restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=Tom%20Yom%20Cuisine&query_place_id=ChIJ0XbxOXIDGTkRyyYILfMX5GM",
+      "https://www.instagram.com/tomyom_cuisine/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/e1e49ca6-e343-5f1d-aaa8-9b05dca94ab3/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/e1e49ca6-e343-5f1d-aaa8-9b05dca94ab3/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/e1e49ca6-e343-5f1d-aaa8-9b05dca94ab3/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/tomyom_cuisine/"
+  },
+  "Qasr Al Shawarma|Muslim Town": {
+    "address": "16- C Wahdat Rd, Muslim Town",
+    "phone": "+92 321 4388099",
+    "lat": 31.519556,
+    "lng": 74.320703,
+    "hours": "5:00 pm – 4:00 am",
+    "google_maps": {
+      "title": "Qasar Al Shawarma",
+      "place_id": "ChIJbS7xJwAFGTkRfn-O-nWamA0",
+      "rating": 4.3,
+      "reviews": 12,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj8cjB0YkitcUIaPUTANDQGrTTGA_Gm8oYmPsLZR-aQIwMJWH8kGXsUL-H3x5hHclBe6wbzUU1XkR-WmTcGcWgyxECm6e2WxapONBMd9vNYLvJG1_gyOaujZpRz8iWHKrI0ssEEf5lagG6C=w408-h725-k-no",
+      "category": "Arab restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=Qasar%20Al%20Shawarma&query_place_id=ChIJbS7xJwAFGTkRfn-O-nWamA0",
+      "https://www.instagram.com/qasaralshawarma/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/c9ec3f66-57be-53fe-838c-0ff6d223fd2b/photos/g-1.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/qasaralshawarma/"
+  },
+  "IK Pizza Bite|Pak Arab": {
+    "address": "Plaza no 43, Ferozpur Road, E Block Block E pak Arab society",
+    "lat": 31.456974,
+    "lng": 74.369434,
+    "google_maps": {
+      "title": "I.k pizza Bite",
+      "place_id": "ChIJjUJwNwAHGTkRc3axRu8yx3Y",
+      "rating": 5,
+      "reviews": 2,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiLUx4wxnro73XhqRVPV6ZNMVBtGa1P4P3FYLHSaTUoN4g0reKyMHJOLdm3KLP0uABI5XkBwVHwVSBzXw3O00UqLEgCptgxu9a7LsLYOPES4ov_raWkKx0-ZJAB8PU6zRIPQ36AZQuoa8yG=w408-h544-k-no",
+      "category": "Fast food restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=I.k%20pizza%20Bite&query_place_id=ChIJjUJwNwAHGTkRc3axRu8yx3Y"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/6263cc20-af40-5534-a399-8c28202ddea8/photos/g-1.jpg"
+    ],
+    "image_source": "google_maps"
+  },
+  "Pizza That’s It|Pak Arab": {
+    "address": "Service Road, Shadab Garden",
+    "phone": "+92 306 1621111",
+    "lat": 31.42615,
+    "lng": 74.357044,
+    "google_maps": {
+      "title": "Pizza That's it Pak Arab",
+      "place_id": "ChIJg0hhRgAHGTkRNB1GJ_N5hCw",
+      "rating": 4.8,
+      "reviews": 1272,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjOOfMXLPGeYdgF10jPW6Odm8zNYsQWe0_GOoLGI3TynSHIhjV8KLBeRZJJVo_PwBlO8tBnyyuFwfzarJJAb6-kI6GHmJFrdDptUOeU0NyM1pFm9B9fvXWT7VIAX4Rc3r5CEenWMXdsx_j4=w408-h306-k-no",
+      "category": "Pizza restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=Pizza%20That's%20it%20Pak%20Arab&query_place_id=ChIJg0hhRgAHGTkRNB1GJ_N5hCw"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/41d2f810-604c-5dde-97d5-c21b9c3349b1/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/41d2f810-604c-5dde-97d5-c21b9c3349b1/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/41d2f810-604c-5dde-97d5-c21b9c3349b1/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps"
+  },
+  "Bitu|PIA Road": {
+    "address": "Shop 4, PIA, Road, 7 D Block D Pia Housing Scheme",
+    "phone": "+92 326 9946142",
+    "lat": 31.446768,
+    "lng": 74.281359,
+    "google_maps": {
+      "title": "Bitu Ice Cream Gola",
+      "place_id": "ChIJuVXRDh4EGTkR852fd1FlPfk",
+      "rating": 4.5,
+      "reviews": 148,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj6OIOCgfkwTOa7WU_j2ayyo9clx0oKw3OhcRRHMuo6iwvl19cUE4n7H2O37EYVIMXrg7_8fWLB3ksjmRSKFi0JkN4eJKWmLOMVPCVwKstyx_P5EpFiZZuSds35GSKb_xoaDbXiaU90mms=w408-h544-k-no",
+      "category": "Turkish restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=Bitu%20Ice%20Cream%20Gola&query_place_id=ChIJuVXRDh4EGTkR852fd1FlPfk",
+      "https://www.instagram.com/bituicecreamgola/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/fc4e85b3-a25a-58fe-a6ad-08b7b0eb8c08/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/fc4e85b3-a25a-58fe-a6ad-08b7b0eb8c08/photos/g-3.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/fc4e85b3-a25a-58fe-a6ad-08b7b0eb8c08/photos/ig-1.jpg"
+    ],
+    "image_source": "instagram+google_maps",
+    "instagram": "https://www.instagram.com/bituicecreamgola/"
+  },
+  "M21 Kitchen|PIA Road": {
+    "address": "230-C, PIA Road, Main Blvd, WAPDA Town Block C Pia Housing Scheme",
+    "phone": "+92 304 5777621",
+    "lat": 31.449357,
+    "lng": 74.283512,
+    "hours": "11:00 am – 5:00 am",
+    "website": "https://m21kitchen.com/",
+    "google_maps": {
+      "title": "M21 Kitchen",
+      "place_id": "ChIJTwhMzYsDGTkRZHDqMehsMs8",
+      "rating": 4,
+      "reviews": 2136,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh5a50BnSRalSTHe5AMt-RNJHRrlAn2RfxYAxBTK94lhZ4AT1TFiY_ylNIkPojt9QdAdK6Saqf-nrFoKpv9qHKnZ4k5ZCXpOEi0PK1UDOlTY8vHWP-h2fxU41UkviZvyODQ_ZyaNmuHTSU=w408-h544-k-no",
+      "category": "Pizza restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=M21%20Kitchen&query_place_id=ChIJTwhMzYsDGTkRZHDqMehsMs8",
+      "https://www.instagram.com/m21kitchenofficial/"
+    ],
+    "categories": [
+      "Pizza"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/80cec4b2-d399-5533-8349-f1380fdb9ef0/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/80cec4b2-d399-5533-8349-f1380fdb9ef0/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/80cec4b2-d399-5533-8349-f1380fdb9ef0/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/m21kitchenofficial/"
+  },
+  "Stone Fire|PIA Road": {
+    "address": "24 PIA Main Boulevard, Block D Pia Housing Scheme",
+    "phone": "+92 301 4111148",
+    "lat": 31.445025,
+    "lng": 74.27947,
+    "hours": "12:30 pm – 1:00 am",
+    "google_maps": {
+      "title": "Stone Fire",
+      "place_id": "ChIJg9tnIG0BGTkRBIumqdvde7g",
+      "rating": 4,
+      "reviews": 1152,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgL_BttmR-z9uMjIzERm0KWdjR3JKFwxgnPvGydP1Sj4-GGpzhyure-oGh2jpkUPjdFr8ANwTw8G-ZnTobbFsizOJ3xxAq5_8kjkPwnffIWnR2YWRovqkbwo2H2PKlvKvWxJ_QtewMPOVM=w408-h725-k-no",
+      "category": "Pizza restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=Stone%20Fire&query_place_id=ChIJg9tnIG0BGTkRBIumqdvde7g",
+      "https://www.instagram.com/stonefirelahore/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/01163a26-8a99-511d-a343-f9b3c8047702/photos/g-1.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/stonefirelahore/"
+  },
+  "Kashmir Bakers & Khatai Shop|Rang Mahal": {
+    "address": "F/342 Chauhatta، Mufti Bakar Chowk, inside Akbari Gate, Chota Mufti Baqar Walled City of Lahore",
+    "phone": "+92 315 0452232",
+    "lat": 31.58184,
+    "lng": 74.322837,
+    "hours": "Mon 7:00 am – 11:30 pm · Tue 7:00 am – 11:00 pm · Wed–Sat 6:30 am – 11:30 pm · Sun 7:00 am – 11:00 pm",
+    "website": "https://www.facebook.com/KashmirBakersLahore/",
+    "google_maps": {
+      "title": "Kashmir Bakers & Khatai Shop (Mochi Gate)",
+      "place_id": "ChIJ36oQRV0bGTkRZUY2ZdenKns",
+      "rating": 4.4,
+      "reviews": 98,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiTHGK7y4_oS4hq6zxRtFs_5Poo4_JrZTY7pWY4Sjj_XnrSGuTekbHAUp0sQ0nn3FTcR3HJIjRd1nlVBWfB6w0pGrnHmBArJPKc9Oc30_nbKVbbioMdbKQmrWdlGY7AVWHrNQS7qSebt-MX=w408-h725-k-no",
+      "category": "Bakery"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=Kashmir%20Bakers%20%26%20Khatai%20Shop%20(Mochi%20Gate)&query_place_id=ChIJ36oQRV0bGTkRZUY2ZdenKns",
+      "https://www.instagram.com/kashmirbakerskhataishop/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/7a04119b-a81e-5804-a342-b0baa3bdb626/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/7a04119b-a81e-5804-a342-b0baa3bdb626/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/7a04119b-a81e-5804-a342-b0baa3bdb626/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/kashmirbakerskhataishop/"
+  },
+  "Cheesy Chuck|Shadab Colony": {
+    "address": "86-A, near Alliedford School, Sherwani Town",
+    "phone": "+92 300 9779796",
+    "lat": 31.423749,
+    "lng": 74.352055,
+    "hours": "4:00 pm – 4:00 am",
+    "google_maps": {
+      "title": "Cheesy Chuck",
+      "place_id": "ChIJVfsCXgAHGTkR8dAKN_0_1M4",
+      "rating": 4.6,
+      "reviews": 29,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjOsxHKL4MTyOJfq3Ibj2sbUXyxYfxSiVyICXb3TiW9adicsPiE6BwixfHHWDVqqy5xxXcmhy16XWve5qMPJvL-RPyuCSN52qXFxmiuUDSODV5C75YZCTMwsOtscyq-fVHaPPVcEatwIa1q=w408-h544-k-no",
+      "category": "Fast food restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=Cheesy%20Chuck&query_place_id=ChIJVfsCXgAHGTkR8dAKN_0_1M4",
+      "https://www.instagram.com/cheesychuck_pk/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/3d93d8f8-deb8-5ca8-a4b2-c325df2365f4/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/3d93d8f8-deb8-5ca8-a4b2-c325df2365f4/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/3d93d8f8-deb8-5ca8-a4b2-c325df2365f4/photos/g-3.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/cheesychuck_pk/"
+  },
+  "Chick o Flame|Shalimar Link Road": {
+    "address": "Fruit and Vegetable Market, Singhpura",
+    "phone": "+92 311 1177990",
+    "lat": 31.578112,
+    "lng": 74.366599,
+    "hours": "11:00 am – 2:30 am",
+    "website": "https://www.chickoflame.co/",
+    "google_maps": {
+      "title": "Chick O Flame Shalimar",
+      "place_id": "ChIJy5WYx2kRGTkRGjRbmeH4jrY",
+      "rating": 4.7,
+      "reviews": 346,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WilkQ3YCZXdvllT1dpuailbwayZCPO3MTfj4LI8W-KQhkiAoPjKt_oZ3wrvHZ2SMyXrk5dQ3KuqiZFckn9retA5cCBifvxxbyMuJy-2tSgrf6IenN2hyeBzGjgazZW0IIMUR1Q1tVt1Cy-Z=w408-h408-k-no",
+      "category": "Restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=Chick%20O%20Flame%20Shalimar&query_place_id=ChIJy5WYx2kRGTkRGjRbmeH4jrY"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/6ffa7379-b916-5a62-9c53-ab9a2621e07c/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/6ffa7379-b916-5a62-9c53-ab9a2621e07c/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/6ffa7379-b916-5a62-9c53-ab9a2621e07c/photos/g-3.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/6ffa7379-b916-5a62-9c53-ab9a2621e07c/photos/g-4.jpg"
+    ],
+    "image_source": "google_maps"
+  },
+  "Spin Stories|Township": {
+    "address": "Shop#544, Haider Rd, Township Block 2 Sector A 2",
+    "phone": "+92 300 1114371",
+    "lat": 31.456343,
+    "lng": 74.315341,
+    "website": "http://sipnstories.pk/",
+    "google_maps": {
+      "title": "Sip N Stories",
+      "place_id": "ChIJZ66JUYMBGTkR8c3WWDCDpaU",
+      "rating": 4.7,
+      "reviews": 26,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjYq1fI_5V9GtoZtEssnNosMuglyPIRyTdYYkPD3BTzq5Z_sz22g5RL604B0Akc6nBFdQBFE1d7KS7hW5q0u0K-rlxTdF9mbFY1RnW-yhAgTTwYIXiPQGhxC7e7niUY4zJO2TJak6b-PRNc=w408-h544-k-no",
+      "category": "Restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=Sip%20N%20Stories&query_place_id=ChIJZ66JUYMBGTkR8c3WWDCDpaU",
+      "https://www.instagram.com/sipnstoriees/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/eac6807f-f37e-5c62-a0b6-8f0b78407c87/photos/g-1.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/sipnstoriees/"
+  },
+  "Bird N Bite|Valencia Town": {
+    "address": "19-C C, Muhafiz Town Phase 2 Audit and Accounts Housing Society",
+    "phone": "+92 314 4286119",
+    "lat": 31.395606,
+    "lng": 74.272574,
+    "hours": "4:30 pm – 1:00 am",
+    "google_maps": {
+      "title": "Bird n Bite",
+      "place_id": "ChIJTVV7BgABGTkRipCOlK2mBw0",
+      "rating": 5,
+      "reviews": 22,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh-Kx8ye7FCilFwUZYFPhnmeRAh-irhZl6o7YLZQaX0C54yi6ve95AAhLib_sOfzxhgs6vto0cL1jaKWd_r88CIFPEcBHIn5c7sXaqod_mrC3QhVWo_wFLD6MQCPEKmOn1hEpmD5-Ib7tA=w408-h544-k-no",
+      "category": "Fast food restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=Bird%20n%20Bite&query_place_id=ChIJTVV7BgABGTkRipCOlK2mBw0"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/2996981d-43cd-5a84-9941-86b451c886ee/photos/g-1.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/2996981d-43cd-5a84-9941-86b451c886ee/photos/g-2.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/2996981d-43cd-5a84-9941-86b451c886ee/photos/g-3.jpg",
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/2996981d-43cd-5a84-9941-86b451c886ee/photos/g-4.jpg"
+    ],
+    "image_source": "google_maps"
+  },
+  "Momolicious|Packages Mall": {
+    "address": "Carrefour Packages Mall, Nishtar Town",
+    "phone": "+92 327 4857104",
+    "lat": 31.471602,
+    "lng": 74.356507,
+    "hours": "2:00 pm – 3:00 am",
+    "google_maps": {
+      "title": "Momolicious Carrefour Packages Mall",
+      "place_id": "ChIJyaeKQgAHGTkRXsXcIswxFFs",
+      "rating": 3.8,
+      "reviews": 51,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhnQ5cgUx53L1IA5y8qsC94fNgkp0GNbtYswpeM-uK8h9d0Fq6Q65yLMMQs9Z2HCO9bTT0klMxDBv59Zyf4aV0hrIKl8X13rP2aKKNkejoOitQ5doecdpeKLSiYlh0FlRZTW_JfbBzwGhbT=w408-h725-k-no",
+      "category": "Restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=Momolicious%20Carrefour%20Packages%20Mall&query_place_id=ChIJyaeKQgAHGTkRXsXcIswxFFs"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/eb1bfa5e-8128-5f9e-9c14-52450e858dc0/photos/g-1.jpg"
+    ],
+    "image_source": "google_maps"
+  },
+  "Corny Kabab|Packages Mall": {
+    "address": "Shop #، 1077، Packages Mall Road, 54800, 9242111، 000-107 Khayaban-e-Iqbal, Nishtar Town",
+    "phone": "+92 303 3336052",
+    "lat": 31.470862,
+    "lng": 74.355761,
+    "hours": "Mon–Thu 11:00 am – 12:00 am · Fri 2:00 pm – 12:00 am · Sat–Sun 11:00 am – 12:00 am",
+    "website": "https://order.cornykabab.com/packages-mall",
+    "google_maps": {
+      "title": "Corny kabab - Packages Mall",
+      "place_id": "ChIJ09TCEAAHGTkRwSyov3nt3z0",
+      "rating": 4.1,
+      "reviews": 16,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjb-IcHzPje0zoW2_oSEYiz_dG48l9HWok5AC5-WNvNnNkNmSL9ye1JJDH8G6FbztnLP4QR-CUmSWGvfFCNarBxRPYov9EVKYT31VU_4pWXNHb84CZT43rDZEpmRKT5Dax5A5KtPKPkZE_y=w408-h544-k-no",
+      "category": "Fast food restaurant"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=Corny%20kabab%20-%20Packages%20Mall&query_place_id=ChIJ09TCEAAHGTkRwSyov3nt3z0",
+      "https://www.instagram.com/cornykababofficial/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/26ddeae6-4ad4-55a2-88c8-e78019da1646/photos/g-1.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/cornykababofficial/"
+  },
+  "Frozi|Packages Mall": {
+    "address": "Frozi, Food court Packages Mall, Nishtar Town",
+    "phone": "+92 316 4442580",
+    "lat": 31.470088,
+    "lng": 74.354842,
+    "website": "http://www.frozi.pk/",
+    "google_maps": {
+      "title": "Frozi - Packages Mall - Best ice cream Popsicles",
+      "place_id": "ChIJAyA-EwAHGTkRjPYHVeqTMQg",
+      "rating": 5,
+      "reviews": 1,
+      "image": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjwt5xUnnxidyRi8SWFBNhnidR_2U7gL9VOgnuJuAPhsophUF3xmBh-flVcgQVVXyp7iAfWaDH-_WOCXzAr1iW7YrVWVT4v3tJEDAS1VWthE8JyTGYnr3p3aP0zEeVpUC-vwBx_-girnu1z=w408-h723-k-no",
+      "category": "Ice cream shop"
+    },
+    "sources": [
+      "https://www.google.com/maps/search/?api=1&query=Frozi%20-%20Packages%20Mall%20-%20Best%20ice%20cream%20Popsicles&query_place_id=ChIJAyA-EwAHGTkRjPYHVeqTMQg",
+      "https://www.instagram.com/frozi.pk/"
+    ],
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/8d9051dd-8735-5ab1-9b63-6320da3dbc82/photos/g-1.jpg"
+    ],
+    "image_source": "google_maps",
+    "instagram": "https://www.instagram.com/frozi.pk/"
+  },
+  "Namak Mandi|Johar Town": {
+    "instagram": "https://www.instagram.com/namakmandijohartown/",
+    "sources": [
+      "https://www.instagram.com/namakmandijohartown/"
+    ]
+  },
+  "Frozi|Cantt": {
+    "images": [
+      "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/4ab3c6f1-177f-5735-9d57-c6207f959fa2/photos/g-2.jpg"
+    ],
+    "image_source": "google_maps (Frozi Emporium Mall)",
+    "instagram": "https://www.instagram.com/frozi.pk/",
+    "sources": [
+      "https://www.instagram.com/frozi.pk/"
+    ]
+  },
+  "Laal Qila|Gulberg": {},
+  "Dough Master Pizza|Johar Town": {},
+  "Food Mohalla|Johar Town": {},
+  "Gana Khana|Johar Town": {},
+  "Rodeo Grill|Johar Town": {},
+  "Shahi Murgh Chanay|Johar Town": {},
+  "Al Makkah Foods|Pak Arab": {},
+  "Grill Badshah|Park View City": {
+    "instagram": "https://www.instagram.com/grill_badshah_rustaurant/",
+    "sources": [
+      "https://www.instagram.com/grill_badshah_rustaurant/"
+    ]
+  }
 }

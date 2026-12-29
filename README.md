@@ -57,14 +57,18 @@ one restaurant (a chain gets one row per area, e.g. Frozi in seven areas) with o
 offers**, all active and verified.
 
 - **From the list:** name, area (the section heading), branch, discount and its scope, branch-only notes, minimum bill.
-- **From web research** (`supabase/import/research/partners-details.json`, each entry with its source URLs, saved to
-  `restaurants.source_urls`): 64 street addresses, 10 phone numbers, 17 opening hours, 3 map positions, and food types.
-  Most of it comes from the restaurants' Foodpanda listings, plus OpenStreetMap, the Punjab registered-restaurants list
-  and restaurant websites. Facebook, Instagram and Google Maps couldn't be read, so the rest have only the branch text
-  from the list as their address. Restaurants (or the admin) fill in the gaps in their portal.
-- **Photos:** The Nishat uses a photo from its own website (stored in the `restaurant-images` bucket under its id). Every
-  other restaurant uses one of 48 free-licence Unsplash food photos under `stock/`, picked by food type
-  (`research/stock-photos.json`), until it uploads its own. No photos were copied from Foodpanda or other third parties.
+- **From Google Maps** (scraped with Apify's Google Maps actor; each match checked by hand against the partner's name and
+  branch): 120 street addresses, 112 phone numbers, 105 opening hours, 116 map positions and 61 websites. 21 partners
+  have no Google listing that fits (6 of them are marked permanently closed on Google: 1010 Grill, Falafel Tazaj, Cafe
+  Spotlight, T2 Tea & Tandoor, Zalmi's Kitchen and Qabail), so they keep the branch text from the list as their address.
+  Earlier web research (Foodpanda, OpenStreetMap, the Punjab registered-restaurants list) fills a few more. Everything
+  is in `supabase/import/research/partners-details.json` with its source URLs, saved to `restaurants.source_urls`
+  (the Google Maps place and, for 99 partners, their own Instagram page).
+- **Photos:** 118 restaurants have their own photos (275 in all, up to 4 each), stored in the `restaurant-images` bucket
+  under `<restaurant_id>/photos/`: photos the restaurant posted on its Google listing or its own Instagram, picked by
+  hand to leave out promos, menus and memes. Partners should know ESR features their photos. The other 18 use one of
+  48 free-licence Unsplash food photos under `stock/`, picked by food type (`research/stock-photos.json`), until they
+  upload their own.
 - **Offers:** the listed percentage, titled e.g. "15% off the complete menu" (or the Hi-Tea, dinner buffet or bakery
   items), every day, starting 2026-12-29 with **no end date**, because the list gives none. No maximum saving
   (`max_discount = 1,000,000`, which both apps show as no cap); minimum bill only where the list sets one (Amjad Sweets

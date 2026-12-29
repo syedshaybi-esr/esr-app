@@ -229,9 +229,10 @@ The service-role key (bypasses RLS) is only needed server-side for: sending rest
 ### 3.6 Current data
 
 - **136 restaurants**, all active and verified, imported from the official partner list (`esr-app/docs/restaurants_data.md`,
-  via `supabase/import/partners.py`). Chains have one row per area. Web research added 64 addresses, 10 phones,
-  17 opening hours and 3 map positions (sources in `source_urls`); the rest still need completing by the admin.
-  5 have no category.
+  via `supabase/import/partners.py`). Chains have one row per area. Google Maps and web research added 120 addresses,
+  112 phones, 105 opening hours, 116 map positions and 61 websites (sources in `source_urls`, including each partner's
+  Instagram page where found); the rest still need completing by the admin. 118 have their own photos under
+  `<restaurant_id>/photos/` (from their Google listing or Instagram), 18 use stock photos. 2 have no category.
 - **136 live offers**, one per restaurant, from 2026-12-29 with **no end date** (`end_date` null). The admin offer form must allow an empty end date. They have no maximum saving: `max_discount` is
   `1000000`, which the apps treat as "no cap". Only Amjad Sweets has a minimum bill (PKR 500).
 - No restaurant users exist; the import removed the earlier ones.
