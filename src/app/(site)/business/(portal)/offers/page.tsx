@@ -28,7 +28,7 @@ export default async function OffersPage() {
           o.title,
           restaurant.name,
           `${o.discount_percent}%`,
-          `${o.start_date} → ${o.end_date}`,
+          `${o.start_date} → ${o.end_date ?? "no end date"}`,
           <StatusPill key="s">{isOfferLive(o) ? "Live" : o.status === "paused" ? "Paused" : "Outside validity"}</StatusPill>,
           <span key="a" className="form-actions" style={{ marginTop: 0 }}>
             <Link className="outline" href={`/business/offers/${o.id}`}>

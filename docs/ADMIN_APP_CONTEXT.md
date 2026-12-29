@@ -76,6 +76,7 @@ NEXT_PUBLIC_ESR_APP_URL=http://localhost:3000  # the diner/restaurant app (for l
      any new table needs explicit grants or every query fails with "permission denied")
   3. `20261228000100_fix_manages_restaurant_null.sql`: `manages_restaurant()` returns `false`, never `null`
   4. `20261228000200_directory_fields.sql`: optional price/hours; `website`, `source_urls`, `verified` on restaurants
+  5. `20261229000000_offer_open_end.sql`: `offers.end_date` is nullable; null means no end date, and `offer_is_live()` treats it as open-ended
 
 ### 3.1 Tables
 
@@ -227,16 +228,13 @@ The service-role key (bypasses RLS) is only needed server-side for: sending rest
 
 ### 3.6 Current data
 
-- **261 restaurants** imported from the community directory (`esr-app/docs/ESR Restaurant Directory.csv`, enriched in
-  `esr-app/docs/ESR Restaurant Directory - enriched.csv`).
-  - **100 active**: 97 with a confirmed address (`verified = true`) plus 3 area-only restaurants that have a discount.
-  - **161 inactive**: only an area or nothing confirmed. **These are the admin's main backlog**: complete the address,
-    phone and photos, then set Active.
-  - Imported descriptions are factual ("Recommended by the ESR food community for … Ramadan 2026 iftar buffet was PKR …").
-  - `price_per_person` and `hours` are mostly empty; diners just don't see them.
-- **4 live offers** (90 days from 2026-12-28): Butcher's Burger 15%, Captain Cook's 20%, Saudi Xpress 25%, Villa 20%
-  (min bill 0, cap PKR 5,000).
-- Test restaurant login: `villa@esr.test` → Villa (delete before launch).
+- **136 restaurants**, all active and verified, imported from the official partner list (`esr-app/docs/restaurants_data.md`,
+  via `supabase/import/partners.py`). Chains have one row per area. Web research added 64 addresses, 10 phones,
+  17 opening hours and 3 map positions (sources in `source_urls`); the rest still need completing by the admin.
+  5 have no category.
+- **136 live offers**, one per restaurant, from 2026-12-29 with **no end date** (`end_date` null). The admin offer form must allow an empty end date. They have no maximum saving: `max_discount` is
+  `1000000`, which the apps treat as "no cap". Only Amjad Sweets has a minimum bill (PKR 500).
+- No restaurant users exist; the import removed the earlier ones.
 - No admin user exists yet (see §5.1).
 
 ---

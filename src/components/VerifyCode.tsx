@@ -3,7 +3,7 @@
 import { useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
 import { lookupVoucher, verifyVoucher, type VoucherLookup } from "@/app/actions/business";
-import { money } from "@/lib/format";
+import { money, offerLimits } from "@/lib/format";
 import { useToast } from "./Toast";
 
 export function VerifyCode() {
@@ -66,7 +66,7 @@ export function VerifyCode() {
             <br />
             <strong>{voucher.diner_name}</strong> · {voucher.restaurant_name}
             <br />
-            {voucher.discount_percent}% off · Minimum {money(voucher.min_bill)} · Saving capped at {money(voucher.max_discount)}
+            {[`${voucher.discount_percent}% off`, offerLimits(voucher, "Saving capped at")].filter(Boolean).join(" · ")}
           </div>
           <form action={finish}>
             <label className="field">

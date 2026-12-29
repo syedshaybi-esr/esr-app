@@ -89,7 +89,7 @@ export async function saveOffer(_: ActionResult | null, form: FormData): Promise
     max_discount: int(form, "max_discount"),
     status: str(form, "status") === "paused" ? "paused" : "active",
     start_date: str(form, "start_date"),
-    end_date: str(form, "end_date"),
+    end_date: str(form, "end_date") || null,
     available_days: str(form, "available_days"),
     terms: str(form, "terms"),
   };
@@ -97,8 +97,8 @@ export async function saveOffer(_: ActionResult | null, form: FormData): Promise
   if (!(record.discount_percent >= 1 && record.discount_percent <= 90)) return { ok: false, error: "Discount must be between 1% and 90%." };
   if (!(record.min_bill >= 0)) return { ok: false, error: "Minimum bill can’t be negative." };
   if (!(record.max_discount >= 1)) return { ok: false, error: "Maximum discount must be at least PKR 1." };
-  if (!record.start_date || !record.end_date) return { ok: false, error: "Choose the validity dates." };
-  if (record.end_date < record.start_date) return { ok: false, error: "End date must be after the start date." };
+  if (!record.start_date) return { ok: false, error: "Choose the start date." };
+  if (record.end_date && record.end_date < record.start_date) return { ok: false, error: "End date must be after the start date." };
 
   const { error } = id
     ? await ctx.supabase.from("offers").update(record).eq("id", id).eq("restaurant_id", ctx.restaurantId)

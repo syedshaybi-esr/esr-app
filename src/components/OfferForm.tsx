@@ -46,8 +46,8 @@ export function OfferForm({ offer, restaurantName }: { offer?: Offer; restaurant
             <input name="start_date" type="date" required defaultValue={o?.start_date ?? todayPKT()} />
           </label>
           <label className="field">
-            Valid until *
-            <input name="end_date" type="date" required defaultValue={o?.end_date ?? "2027-12-31"} />
+            Valid until (leave empty for no end date)
+            <input name="end_date" type="date" defaultValue={o?.end_date ?? ""} />
           </label>
           <label className="field">
             Available days and times

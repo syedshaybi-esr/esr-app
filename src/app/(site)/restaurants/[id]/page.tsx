@@ -7,7 +7,7 @@ import { ReviewsSection } from "@/components/ReviewsSection";
 import { SaveButton } from "@/components/SaveButton";
 import { getSession } from "@/lib/auth";
 import { getPublishedReviews, getSavedIds } from "@/lib/data";
-import { fallbackImage, isOfferLive, money, placeLabel } from "@/lib/format";
+import { fallbackImage, isOfferLive, money, offerLimits, placeLabel } from "@/lib/format";
 import type { MenuItem, Offer, Restaurant } from "@/lib/types";
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
@@ -98,9 +98,13 @@ export default async function RestaurantPage({ params }: PageProps<"/restaurants
               </span>
               <h3>{o.title}</h3>
               <p>
-                Minimum bill {money(o.min_bill)} · Maximum saving {money(o.max_discount)}
-                <br />
-                Valid {o.start_date} to {o.end_date}
+                {offerLimits(o) && (
+                  <>
+                    {offerLimits(o)}
+                    <br />
+                  </>
+                )}
+                {o.end_date ? `Valid ${o.start_date} to ${o.end_date}` : `Valid from ${o.start_date} · No end date`}
                 <br />
                 {o.terms}
               </p>

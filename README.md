@@ -39,6 +39,7 @@ Migrations live in `supabase/migrations/` and have been applied to the project i
 2. `20261228000000_grants.sql`: table privileges for the `anon` / `authenticated` API roles (this project doesn't auto-grant them)
 3. `20261228000100_fix_manages_restaurant_null.sql`: null-safe ownership check used by the voucher RPCs
 4. `20261228000200_directory_fields.sql`: optional price and hours, plus `website`, `source_urls` and `verified`
+5. `20261229000000_offer_open_end.sql`: offers may have no end date (`end_date` null = runs until ended)
 
 To apply a new migration:
 
@@ -51,28 +52,30 @@ psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -1 -f supabase/migrations/<file>.sql
 
 ### Restaurant directory
 
-The restaurants come from `docs/ESR Restaurant Directory.csv`: the 261 rows with category *Restaurant or dining lead*.
-Each one was matched against public listings (OpenStreetMap, the Punjab Department of Tourist Services registered-restaurants
-list, and web searches of hotel, delivery and review sites). Facebook posts were not scraped.
+The restaurants come from `docs/restaurants_data.md`, the official ESR partner list for Lahore. Each partner line becomes
+one restaurant (a chain gets one row per area, e.g. Frozi in seven areas) with one live offer: **136 restaurants, 136
+offers**, all active and verified.
 
-- **Active (shown in the app):** 100 restaurants: 97 with a confirmed street address, plus 3 that have a reported
-  discount but only an area (Butcher's Burger, Captain Cook's, Saudi Xpress).
-- **Inactive (hidden):** 161 restaurants with only an area or nothing confirmed. A restaurant (or the admin) can complete
-  the details and set the status to Active; saving from the restaurant portal marks the details as verified.
-- **Offers:** the 4 discounts reported in the CSV are **live** for 90 days: Butcher's Burger 15%, Captain Cook's 20%,
-  Saudi Xpress 25%, Villa 20% (no minimum bill, PKR 5,000 cap). Every other restaurant shows "No ESR discount yet" until
-  the restaurant or the admin adds an offer. Restaurants with a discount are listed first under *Featured*.
-- **Photos:** no photos were copied from restaurant pages. 48 free-licence Unsplash food photos are stored in the
-  `restaurant-images` storage bucket under `stock/` and assigned by food type (`supabase/import/research/stock-photos.json`).
-  Restaurants replace them by uploading their own photos in the portal (stored in the same bucket under their id).
-- Price per person and hours are left empty unless a listing gave them.
+- **From the list:** name, area (the section heading), branch, discount and its scope, branch-only notes, minimum bill.
+- **From web research** (`supabase/import/research/partners-details.json`, each entry with its source URLs, saved to
+  `restaurants.source_urls`): 64 street addresses, 10 phone numbers, 17 opening hours, 3 map positions, and food types.
+  Most of it comes from the restaurants' Foodpanda listings, plus OpenStreetMap, the Punjab registered-restaurants list
+  and restaurant websites. Facebook, Instagram and Google Maps couldn't be read, so the rest have only the branch text
+  from the list as their address. Restaurants (or the admin) fill in the gaps in their portal.
+- **Photos:** The Nishat uses a photo from its own website (stored in the `restaurant-images` bucket under its id). Every
+  other restaurant uses one of 48 free-licence Unsplash food photos under `stock/`, picked by food type
+  (`research/stock-photos.json`), until it uploads its own. No photos were copied from Foodpanda or other third parties.
+- **Offers:** the listed percentage, titled e.g. "15% off the complete menu" (or the Hi-Tea, dinner buffet or bakery
+  items), every day, starting 2026-12-29 with **no end date**, because the list gives none. No maximum saving
+  (`max_discount = 1,000,000`, which both apps show as no cap); minimum bill only where the list sets one (Amjad Sweets
+  PKR 500). Terms carry the list's rules: not valid on deals, soft drinks, or add-ons and extras.
 
-`docs/ESR Restaurant Directory - enriched.csv` lists every restaurant with its status, address and where the address came
-from. To regenerate and reload the import (re-running replaces the imported rows by id):
+To regenerate and reload (updates partners in place by id, so restaurant users, menus, vouchers and reviews survive;
+restaurants no longer on the list are deleted):
 
 ```bash
-python3 supabase/import/build.py      # reads supabase/import/research/*.json
-psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f supabase/import/directory.sql
+python3 supabase/import/partners.py --print   # writes supabase/import/partners.sql, prints the parsed rows
+psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f supabase/import/partners.sql
 ```
 
 ## Before going live (Supabase dashboard)
@@ -127,5 +130,5 @@ src/
   lib/                     Supabase clients, auth helpers, types, formatting
 supabase/
   migrations/              schema, RLS, RPCs, storage bucket
-  import/                  directory import (build.py, research data, generated directory.sql)
+  import/                  partner import (partners.py, generated partners.sql, stock photo list)
 ```

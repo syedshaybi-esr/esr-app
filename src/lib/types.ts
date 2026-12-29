@@ -29,7 +29,7 @@ export type Offer = {
   min_bill: number;
   max_discount: number;
   start_date: string;
-  end_date: string;
+  end_date: string | null;
   available_days: string;
   terms: string;
   status: "active" | "paused";

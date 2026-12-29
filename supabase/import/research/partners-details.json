@@ -1,0 +1,749 @@
+{
+ "_note": "Details found by web search for docs/restaurants_data.md partners. Key: 'name|area'. Only facts a cited source states.",
+ "Hotsi BBQ Shawarma|Allama Iqbal Town": {
+  "address": "Plot 505, opposite Pizza Place, near Chaman Ice Cream, Karim Block, Allama Iqbal Town, Lahore",
+  "categories": [
+   "BBQ"
+  ],
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/v6zc"
+  ]
+ },
+ "Villa The Grand Buffet|Gulberg": {
+  "address": "67-A, Block B-I, MM Alam Road, Gulberg III, Lahore",
+  "phone": "0300 4500756",
+  "hours": "Dinner 7:00 pm – 11:00 pm",
+  "price_per_person": 3395,
+  "sources": [
+   "https://dts.punjab.gov.pk/system/files/registered-restaurants.pdf",
+   "https://blogpakistan.pk/best-dinner-buffet-restaurants-in-lahore"
+  ]
+ },
+ "Villa The Grand Buffet|Lake City": {
+  "address": "Plot C43-25, Canal Commercial, Block M-3A, Lake City, Lahore",
+  "phone": "0304 1110852",
+  "sources": [
+   "https://app.wanderlog.com/place/details/2924095"
+  ]
+ },
+ "Tofu|Lake City": {
+  "categories": [
+   "Chinese"
+  ],
+  "description_extra": "Chinese and Thai.",
+  "sources": [
+   "https://foodpanda.pk/restaurant/f288/tofu-chinese-and-thai-lake-city"
+  ]
+ },
+ "Super Grill Burger|Allama Iqbal Town": {
+  "categories": [
+   "Burgers"
+  ],
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/v7rx/super-grill-burger-v7rx"
+  ]
+ },
+ "Laal Qila|Barkat Market": {
+  "address": "11-A, Main Boulevard, Babar Block, New Garden Town, Lahore",
+  "phone": "0311 1525551",
+  "hours": "Dinner buffet from 7:00 pm",
+  "categories": [
+   "Pakistani",
+   "Buffet"
+  ],
+  "sources": [
+   "https://app.wanderlog.com/place/details/1990494",
+   "https://blogpakistan.pk/best-dinner-buffet-restaurants-in-lahore"
+  ]
+ },
+ "Ranchers|Baghbanpura": {
+  "address": "Near UET, Baghbanpura, Lahore",
+  "categories": [
+   "Burgers"
+  ],
+  "website": "https://rancherscafe.com",
+  "sources": [
+   "https://dts.punjab.gov.pk/system/files/registered-restaurants.pdf"
+  ]
+ },
+ "Ranchers|Johar Town": {
+  "categories": [
+   "Burgers"
+  ],
+  "website": "https://rancherscafe.com",
+  "sources": [
+   "https://wanderlog.com/place/details/11584477/ranchers",
+   "https://www.foodpanda.pk/restaurant/ao5j/ranchers-cafe"
+  ],
+  "address": "Plot 439, G3, Tikka Chowk, Johar Town, Lahore"
+ },
+ "Ranchers|Gulberg": {
+  "categories": [
+   "Burgers"
+  ],
+  "website": "https://rancherscafe.com",
+  "sources": [
+   "https://wanderlog.com/place/details/11584477/ranchers",
+   "https://www.foodpanda.pk/restaurant/xnsd/ranchers-gulberg"
+  ],
+  "address": "Shop UG5, Mall 1, 94-D Main Boulevard, Gulberg III, Lahore"
+ },
+ "Steak Studio|Johar Town": {
+  "address": "Iqbal Avenue Phase 1, Lahore",
+  "phone": "0300 4554999",
+  "hours": "12:00 pm – 12:00 am",
+  "categories": [
+   "Continental",
+   "BBQ"
+  ],
+  "sources": [
+   "https://graana.com/blog/finding-the-best-steakhouse-in-lahore",
+   "https://dts.punjab.gov.pk/system/files/registered-restaurants.pdf",
+   "https://propakistani.pk/foodnama/10-best-juicy-grilled-steaks-places-in-lahore/"
+  ]
+ },
+ "Fiery|Cantt": {
+  "name": "Fiery Fried Chicken",
+  "address": "Shop 1 & 2, PAF Market, Sarfraz Rafiqui Road, Lahore Cantt",
+  "categories": [
+   "Burgers"
+  ],
+  "description_extra": "Fried chicken, burgers and fries.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/ys45/fiery-fried-chicken-cantt"
+  ]
+ },
+ "DUMx|Shalimar Link Road": {
+  "address": "9 Shalimar Link Road, Muslim Colony, Lahore",
+  "categories": [
+   "Burgers"
+  ],
+  "description_extra": "Spicy broast.",
+  "sources": [
+   "https://foodpanda.pk/restaurant/gtyo/dumx-broast-shalamar"
+  ]
+ },
+ "Steak Studio|Canal Bank Road": {
+  "address": "184-A, Iqbal Avenue Phase 3, Main Canal Bank Road, Lahore",
+  "phone": "0302 4554999",
+  "hours": "12:00 pm – 12:00 am",
+  "categories": [
+   "Continental",
+   "BBQ"
+  ],
+  "sources": [
+   "https://graana.com/blog/finding-the-best-steakhouse-in-lahore"
+  ]
+ },
+ "Craft Burger|DHA": {
+  "address": "232, Sector FF, DHA Phase 4, Lahore",
+  "categories": [
+   "Burgers"
+  ],
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/yos1/craft-burger"
+  ]
+ },
+ "Jaybees|DHA": {
+  "address": "Street 8, Civic Commercial Area, Sector T, DHA Phase 2 (Lalik Chowk), Lahore",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/koxz/jay-bees-t-block-dha-koxz"
+  ]
+ },
+ "Saudi Xpress|DHA": {
+  "address": "21-H, DHA Phase 1, Lahore",
+  "hours": "12:30 pm – 5:30 am",
+  "categories": [
+   "BBQ"
+  ],
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/x4yd/saudi-xpress"
+  ]
+ },
+ "Thalii Restaurant|DHA": {
+  "address": "84, H Block Market, DHA Phase 1, Lahore",
+  "categories": [
+   "Pakistani",
+   "BBQ"
+  ],
+  "description_extra": "BBQ, karahi and handi.",
+  "sources": [
+   "https://foodpanda.pk/restaurant/new/u1mc/thalii-restaurant"
+  ]
+ },
+ "What a Paratha|DHA": {
+  "address": "Shop 85, H Block, DHA Phase 1, Lahore",
+  "categories": [
+   "Pakistani"
+  ],
+  "description_extra": "Stuffed parathas, from pizza paratha to Nutella paratha.",
+  "sources": [
+   "https://www.foodpanda.pk/chain/cn3bc/what-a-paratha-fortress-stadium"
+  ]
+ },
+ "What a Paratha|Johar Town": {
+  "address": "391, F Block, Main Boulevard, Johar Town, Lahore",
+  "categories": [
+   "Pakistani"
+  ],
+  "description_extra": "Stuffed parathas, from pizza paratha to Nutella paratha.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/s6ko/what-a-paratha-johar-town/reviews"
+  ]
+ },
+ "Artisano Cheese Factor|DHA": {
+  "address": "Lalik Jan Chowk, Sector T, DHA Phase 2, Lahore",
+  "categories": [
+   "Pizza"
+  ],
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/u6e1/artisano-cheese-factory"
+  ]
+ },
+ "Kunafa House|Gulberg": {
+  "address": "Mall 94, Gaba Street, D1 Block (near Tim Hortons), Gulberg III, Lahore",
+  "categories": [
+   "Cafés"
+  ],
+  "description_extra": "Kunafa desserts: cheese, Lotus, Nutella and pistachio.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/u6jd/kunafa-house-u6jd"
+  ]
+ },
+ "New Beijing Chinese|Gulberg": {
+  "address": "162-G, Raja Center, Block A, Gulberg II, Lahore",
+  "categories": [
+   "Chinese"
+  ],
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/mhb8/new-beijing-express-chinese-restaurant"
+  ]
+ },
+ "Ocean Cup|Gulberg": {
+  "address": "Mall 1, Block D1, Gulberg III, Lahore",
+  "hours": "9:00 am – 12:00 am",
+  "categories": [
+   "Cafés",
+   "Continental"
+  ],
+  "description_extra": "Coffee, tea, desserts and continental food.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/jxqx/ocean-cup"
+  ]
+ },
+ "Butcher’s Burger|Faisal Town": {
+  "categories": [
+   "Burgers"
+  ],
+  "sources": [
+   "https://foodpanda.pk/restaurant/tm94/butchers-burger-faisal-town"
+  ]
+ },
+ "Swad by Siddique Sons Premium|Gulberg": {
+  "address": "29-C1, Ghalib Road, Gulberg III, Lahore",
+  "categories": [
+   "Pakistani"
+  ],
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/k5os/swad-premium-by-siddique-sons-k5os",
+   "https://reviewmaster.pk/?p=7520"
+  ]
+ },
+ "The Nishat|Gulberg": {
+  "address": "Mian Mehmood Ali Kasoori Road, Block A3, Gulberg III, Lahore",
+  "phone": "+92 42 111 000 777",
+  "hours": "Hi-Tea 3:00 pm – 6:00 pm",
+  "website": "https://nishatemporium.com/nishat-hotel-gulberg/",
+  "categories": [
+   "Buffet"
+  ],
+  "description_extra": "Hotel restaurant serving Hi-Tea and dinner buffets.",
+  "sources": [
+   "https://nishatemporium.com/nishat-hotel-gulberg/"
+  ],
+  "images": [
+   "https://xnepvwolsubcclyzvvhy.supabase.co/storage/v1/object/public/restaurant-images/6aa23422-b79e-5f42-9913-fa6cf888c8ae/photos/cover.jpg"
+  ],
+  "image_source": "https://nishatemporium.com/nishat-hotel-gulberg/wp-content/uploads/2021/02/slide1.jpg"
+ },
+ "Zero Degree|Gulberg": {
+  "address": "Shop G9, Block C3, near Noor Jehan Road, Liberty Market, Gulberg III, Lahore",
+  "description_extra": "Discount valid at all Zero Degree branches.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/hkoy/zero-degree"
+  ]
+ },
+ "Keprek|Gulberg": {
+  "address": "119-P, near Mini Market, Block P, Gulberg II, Lahore",
+  "categories": [
+   "Chinese"
+  ],
+  "description_extra": "Smashed chicken rice bowls with sambal, baos and spring rolls.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/x3t6/keprek-smashed-chicken"
+  ]
+ },
+ "Bun Man|Johar Town": {
+  "address": "Plot 579, Block F, Phase 1, Johar Town, Lahore",
+  "categories": [
+   "Burgers"
+  ],
+  "description_extra": "Premium smash burgers.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/ylw4/bunman-premium-smash-burgers"
+  ]
+ },
+ "Buqayvia|Johar Town": {
+  "address": "Building 6, Block H, Main Canal Road, Phase 2, Johar Town, Lahore",
+  "sources": [
+   "https://www.leadstal.com/sb/buqayvia-restaurant",
+   "https://joinpearl.co/restaurants/lahore/buqayvia-restaurant"
+  ]
+ },
+ "Doctor’s Cafe|Johar Town": {
+  "address": "44 Service Road, Airline Society (near UCP), Lahore",
+  "phone": "+92 346 4625114",
+  "categories": [
+   "Cafés",
+   "Chinese"
+  ],
+  "description_extra": "Chinese, fast food, wraps and drinks.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/avq7/doctors-cafe-ucp"
+  ]
+ },
+ "Kyber Koyla Karahi|Johar Town": {
+  "address": "17-F, Main Boulevard, Block F, Phase 1, Johar Town, Lahore",
+  "categories": [
+   "BBQ",
+   "Pakistani"
+  ],
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/c9dd/khyber-koyla-karahi-c9dd"
+  ]
+ },
+ "Grill’d Abu Shawarma|Johar Town": {
+  "address": "436-G1, Usman Plaza, opposite Butt Sweets, Abdul Haq Road, Johar Town, Lahore",
+  "categories": [
+   "BBQ"
+  ],
+  "description_extra": "Shawarma and platters.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/l900/abu-shawarma-pia-l900"
+  ]
+ },
+ "Hunger Bites|Johar Town": {
+  "address": "424, Block E, PIA Main Boulevard, Lahore",
+  "categories": [
+   "Burgers",
+   "Pizza"
+  ],
+  "description_extra": "Burgers, pizza, pasta, rolls and loaded fries.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/e75s/hunger-bites-pia-road"
+  ]
+ },
+ "Little Olives|Johar Town": {
+  "address": "5-A1, PIA Main Boulevard, Block A1, PIA Housing Scheme, Lahore",
+  "categories": [
+   "Chinese"
+  ],
+  "description_extra": "Chinese food.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/uc0d/little-olives"
+  ]
+ },
+ "Mister Broast|Johar Town": {
+  "address": "Shop 2 & 4, Mian Plaza, Plot 32, Civic Centre, Block D2, Phase 1, Johar Town, Lahore",
+  "categories": [
+   "Burgers"
+  ],
+  "description_extra": "Broast, wings and burgers.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/pf5l/mister-broast"
+  ]
+ },
+ "Soda Voda|Johar Town": {
+  "address": "Shop 2, Block C, PIA Main Boulevard, PIA Housing Scheme, Lahore",
+  "hours": "1:00 pm – 12:00 am",
+  "categories": [
+   "Cafés"
+  ],
+  "description_extra": "Flavoured sodas and ice cream.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/wnqx/soda-voda-wnqx"
+  ]
+ },
+ "The Dollar Cafe|Johar Town": {
+  "address": "Khayaban-e-Jinnah, next to UCP, Johar Town, Lahore",
+  "hours": "2:00 pm – 12:00 am",
+  "categories": [
+   "Cafés",
+   "Burgers"
+  ],
+  "description_extra": "Burgers, wings, pasta, churros and boba tea.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/h3dm/the-dollar-cafe-h3dm"
+  ]
+ },
+ "XO Chinese|Johar Town": {
+  "address": "Food Court, 2nd Floor, Emporium Mall, Johar Town, Lahore",
+  "hours": "11:00 am – 12:00 am",
+  "categories": [
+   "Chinese"
+  ],
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/xvc1/xo-chinese-chips-jt"
+  ]
+ },
+ "SteamIn|Johar Town": {
+  "address": "871, Block R1, Phase 2, Johar Town, Lahore",
+  "categories": [
+   "Chinese"
+  ],
+  "description_extra": "Dumplings, momos and noodles.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/xi9k/steamin-dumplings-momos-and-noodles"
+  ]
+ },
+ "Meemus|Lake City": {
+  "address": "Lake City Roundabout, Block M-1, Lake City, Lahore",
+  "hours": "11:00 am – 11:00 pm",
+  "categories": [
+   "Cafés"
+  ],
+  "description_extra": "Cakes, bakery, desserts and ice cream.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/xiuy/meemus-kitchen-lake-city"
+  ]
+ },
+ "Amjad Sweets|Model Town": {
+  "address": "Circular Road, Model Town, Lahore",
+  "categories": [
+   "Cafés",
+   "Pakistani"
+  ],
+  "description_extra": "Sweets, samosas and halwa puri breakfast.",
+  "sources": [
+   "https://www.openstreetmap.org/",
+   "https://www.foodpanda.pk/restaurant/p3ax/amjad-sweet"
+  ],
+  "lat": 31.482919,
+  "lng": 74.3301926
+ },
+ "French Corner|Model Town": {
+  "address": "Shop 34, Bank Square Market (near Sindh Bank), Block C, Model Town, Lahore",
+  "categories": [
+   "Cafés",
+   "Continental"
+  ],
+  "description_extra": "Sandwiches, pasta, coffee and desserts.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/umjz/french-corner-umjz"
+  ]
+ },
+ "Punjtoon|Model Town": {
+  "address": "Shop 162, Bank Square Market, Block C, Model Town, Lahore",
+  "phone": "+92 313 4322562",
+  "categories": [
+   "Pakistani"
+  ],
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/mo5e/punjtoon-model-town"
+  ]
+ },
+ "Yum Bao|Model Town": {
+  "categories": [
+   "Chinese"
+  ],
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/dwi9/yum-bao"
+  ]
+ },
+ "Chinese Golden Wok|Pak Arab": {
+  "address": "Main Boulevard, Block B, Pak Arab Housing Scheme, Lahore",
+  "hours": "From 5:00 pm",
+  "categories": [
+   "Chinese"
+  ],
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/sp4f/chinese-golden-wok"
+  ]
+ },
+ "Tofu|PIA Road": {
+  "address": "3, PIA Main Boulevard, Block E, PIA Housing Scheme, Lahore",
+  "categories": [
+   "Chinese"
+  ],
+  "description_extra": "Chinese and Thai.",
+  "sources": [
+   "https://www.foodpanda.pk/city/lahore/cuisine/thai"
+  ]
+ },
+ "Tofu|Bahria Town": {
+  "categories": [
+   "Chinese"
+  ],
+  "description_extra": "Chinese and Thai.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/kc75/tofu-bahria-town"
+  ]
+ },
+ "PizzaBank|PIA Road": {
+  "address": "16-F, PIA Society, near Wapda Town, Lahore",
+  "categories": [
+   "Pizza",
+   "Burgers"
+  ],
+  "description_extra": "Pizza, burgers, pasta and fries.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/gvix/pizza-bank-gvix",
+   "https://dts.punjab.gov.pk/system/files/registered-restaurants.pdf"
+  ]
+ },
+ "Chick o Flame|Raiwind": {
+  "address": "Ali Raza Abad, Hassanabad, Raiwind Road, Lahore",
+  "categories": [
+   "Burgers",
+   "Pizza"
+  ],
+  "description_extra": "Broast, zinger burgers and pizza.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/jz7d/chick-o-flame"
+  ]
+ },
+ "Faisal Restaurant|Township": {
+  "address": "687-4-A2, Main Haider Road, Township, Lahore",
+  "categories": [
+   "Pakistani",
+   "Seafood"
+  ],
+  "description_extra": "Karahi, handi, fish and halwa puri breakfast.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/czdo/faisal-restaurant-czdo"
+  ]
+ },
+ "BUN|Valencia Town": {
+  "address": "Jinnah Tower, Valencia Main Boulevard, Valencia Town, Lahore",
+  "categories": [
+   "Burgers"
+  ],
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/u6z4/the-bun"
+  ]
+ },
+ "London Melt|Wapda Town": {
+  "address": "11-J2, Wapda Town, Lahore",
+  "categories": [
+   "Pizza",
+   "Burgers"
+  ],
+  "description_extra": "Pizza, burgers, wraps and pasta.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/s2ob/london-melt-wapda-town"
+  ]
+ },
+ "Wrap City|Wapda Town": {
+  "address": "11-K2, Wapda Town, Lahore",
+  "categories": [
+   "Burgers"
+  ],
+  "description_extra": "Wraps and rolls.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/n3qc/wrap-city"
+  ]
+ },
+ "Yumyard|Wapda Town": {
+  "address": "Block M, Wapda Town Phase 2, Lahore",
+  "hours": "12:00 pm – 12:00 am",
+  "categories": [
+   "Pakistani",
+   "Chinese"
+  ],
+  "description_extra": "Karahi, handi, biryani and Chinese.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/vwzr/yum-yard-haute-cuisine"
+  ]
+ },
+ "Corny Kabab|Wapda Town": {
+  "address": "7-D, PIA Main Boulevard, Block D, PIA Housing Scheme (near Wapda Town), Lahore",
+  "categories": [
+   "BBQ"
+  ],
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/a9e7/corny-kabab-wapda-town"
+  ]
+ },
+ "Sugar Valley|Wapda Town": {
+  "address": "21-F, Wapda Town, Lahore",
+  "categories": [
+   "Cafés"
+  ],
+  "description_extra": "Ice cream, waffles and iced coffee.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/y54j/sugar-valley-ice-cream-parlor"
+  ]
+ },
+ "Mangal|Packages Mall": {
+  "address": "Food Court, Packages Mall, Main Walton Road, Nishtar Town, Lahore",
+  "hours": "11:00 am – 12:00 am",
+  "categories": [
+   "BBQ"
+  ],
+  "description_extra": "Arabian shawarma, BBQ platters, mandi and broast.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/p4zn/mangal-arabian-kitchen-packages"
+  ]
+ },
+ "Besterio|Packages Mall": {
+  "address": "Food Court, Packages Mall, Main Walton Road, Nishtar Town, Lahore",
+  "phone": "+92 322 8054464",
+  "categories": [
+   "BBQ",
+   "Burgers"
+  ],
+  "description_extra": "Portuguese rotisserie chicken, burgers and rice bowls.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/l9pc/besteiro-portuguese-chicken-packages"
+  ]
+ },
+ "IceCurl|DHA": {
+  "address": "20-TT, Lalak Chowk, Sector T, DHA Phase 2, Lahore",
+  "hours": "2:00 pm – 11:30 pm",
+  "categories": [
+   "Cafés"
+  ],
+  "description_extra": "Rolled ice cream.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/t7na/ice-curl"
+  ]
+ },
+ "Frozi|DHA": {
+  "address": "Lalak Chowk, Sector T, DHA Phase 2, Lahore",
+  "hours": "3:00 pm – 12:00 am",
+  "categories": [
+   "Cafés"
+  ],
+  "description_extra": "Frozen desserts and popsicles.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/wswe/frozi-wswe"
+  ]
+ },
+ "DUMx|Johar Town": {
+  "address": "13, Block G, Phase 1, Johar Town, Lahore",
+  "categories": [
+   "Burgers"
+  ],
+  "description_extra": "Spicy broast.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/ilo0/dumx-broast-johar-town"
+  ]
+ },
+ "DUMx|Bahria Town": {
+  "address": "Shop 4-5, Zainab Center, near Talwar Chowk, Bahria Town, Lahore",
+  "categories": [
+   "Burgers"
+  ],
+  "description_extra": "Spicy broast.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/n9qc/dumx-broast-bahria"
+  ]
+ },
+ "DUMx|DHA": {
+  "address": "Plaza 5, Block F, DHA Phase 1, Lahore",
+  "categories": [
+   "Burgers"
+  ],
+  "description_extra": "Spicy broast.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/unqt/dumx-unqt"
+  ]
+ },
+ "DUMx|Jail Road": {
+  "address": "Shadman 1, Jail Road, Lahore",
+  "categories": [
+   "Burgers"
+  ],
+  "description_extra": "Spicy broast.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/m4e2/dumx-broast-jail-road"
+  ]
+ },
+ "Qabail|Johar Town": {
+  "address": "429 Main Boulevard, Block G4, Phase 2, Johar Town, Lahore",
+  "phone": "+92 42 35290204",
+  "hours": "12:00 pm – 1:00 am",
+  "lat": 31.474236,
+  "lng": 74.2712004,
+  "categories": [
+   "BBQ",
+   "Pakistani"
+  ],
+  "description_extra": "Afghan, BBQ and Pakistani food.",
+  "sources": [
+   "https://www.openstreetmap.org/"
+  ]
+ },
+ "IceCurl|Johar Town": {
+  "address": "Emporium Mall, Abdul Haq Road, Johar Town, Lahore",
+  "lat": 31.4676982,
+  "lng": 74.2645377,
+  "categories": [
+   "Cafés"
+  ],
+  "description_extra": "Rolled ice cream.",
+  "sources": [
+   "https://www.openstreetmap.org/"
+  ]
+ },
+ "Deenz Food|Ferozpur Road": {
+  "address": "18 KM Ferozpur Road, near GO Petrol Pump, Lahore",
+  "categories": [
+   "Pakistani"
+  ],
+  "sources": [
+   "https://dts.punjab.gov.pk/system/files/registered-restaurants.pdf"
+  ]
+ },
+ "Eighty Twenty|Askari": {
+  "categories": [
+   "Burgers"
+  ],
+  "description_extra": "Smash burgers, wraps and loaded fries.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/rvny/eighty-twenty-fazaiya"
+  ]
+ },
+ "Eighty Twenty|Johar Town": {
+  "categories": [
+   "Burgers"
+  ],
+  "description_extra": "Smash burgers, wraps and loaded fries.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/dqia/eighty-twenty-smash-burger-johar-town"
+  ]
+ },
+ "The Cheese Factor|DHA": {
+  "address": "32/5, Sector A, DHA Phase 1, Lahore",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/a2fa/the-cheese-factor-dha"
+  ]
+ },
+ "Bhooka Brigade|DHA": {
+  "categories": [
+   "Pizza"
+  ],
+  "description_extra": "Pizza and fast food.",
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/s5lp/bhooka-brigade"
+  ]
+ },
+ "Grill Badshah|Cantt": {
+  "categories": [
+   "BBQ"
+  ],
+  "sources": [
+   "https://www.foodpanda.pk/restaurant/fm1p/grill-badshah-saddar"
+  ]
+ }
+}
