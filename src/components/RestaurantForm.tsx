@@ -1,49 +1,33 @@
 "use client";
 
 import Link from "next/link";
-import { useActionState, useState } from "react";
-import { updateRestaurant } from "@/app/actions/business";
-import { createClient } from "@/lib/supabase/client";
+import { useActionState, useState, useTransition } from "react";
+import { saveRestaurantPhotos, updateRestaurant } from "@/app/actions/business";
 import { CATEGORIES, CITIES } from "@/lib/format";
-import { shrinkImage } from "@/lib/image";
 import type { Restaurant } from "@/lib/types";
-
-const MAX_PHOTOS = 10;
+import { PhotoManager } from "./PhotoManager";
+import { useToast } from "./Toast";
 
 export function RestaurantForm({ r, readonly = false }: { r: Restaurant; readonly?: boolean }) {
   const [state, formAction, pending] = useActionState(updateRestaurant, null);
   const [images, setImages] = useState<string[]>(r.images);
   const [uploadError, setUploadError] = useState<string | null>(null);
-  const [uploading, setUploading] = useState(false);
+  const [saving, startSaving] = useTransition();
+  const toast = useToast();
 
-  // Photos upload straight to Supabase storage (restaurant-images/<restaurant id>/…) as soon as they're picked; the
-  // list of photo URLs is saved with the rest of the form.
-  async function addPhotos(files: FileList | null) {
-    const picked = Array.from(files ?? []).filter((f) => f.type.startsWith("image/"));
-    if (!picked.length) return;
-    setUploadError(null);
-    if (images.length + picked.length > MAX_PHOTOS) return setUploadError(`You can have up to ${MAX_PHOTOS} photos.`);
-    setUploading(true);
-    const supabase = createClient();
-    const added: string[] = [];
-    try {
-      for (const file of picked) {
-        const blob = await shrinkImage(file);
-        const path = `${r.id}/${crypto.randomUUID()}.jpg`;
-        const { error } = await supabase.storage.from("restaurant-images").upload(path, blob, { contentType: "image/jpeg" });
-        if (error) throw new Error(`Upload failed: ${error.message}`);
-        added.push(supabase.storage.from("restaurant-images").getPublicUrl(path).data.publicUrl);
-      }
-    } catch (e) {
-      setUploadError(e instanceof Error ? e.message : "Upload failed.");
-    } finally {
-      if (added.length) setImages((list) => [...list, ...added]);
-      setUploading(false);
-    }
+  // On the read-only My restaurant page, photo changes save straight away.
+  function savePhotos(next: string[]): Promise<string | null> {
+    return new Promise((resolve) =>
+      startSaving(async () => {
+        const res = await saveRestaurantPhotos(next);
+        if (res.ok) {
+          setImages(next);
+          toast(res.message || "Photos saved.");
+        }
+        resolve(res.ok ? null : res.error);
+      }),
+    );
   }
-
-  const makeCover = (src: string) => setImages((list) => [src, ...list.filter((x) => x !== src)]);
-  const remove = (src: string) => setImages((list) => list.filter((x) => x !== src));
 
   function submit(form: FormData) {
     setUploadError(null);
@@ -134,50 +118,16 @@ export function RestaurantForm({ r, readonly = false }: { r: Restaurant; readonl
               <textarea name="description" required defaultValue={r.description} />
             </label>
           </div>
-          <div className="field" style={{ marginTop: 18 }}>
-            Photos {!readonly && <small>(the first photo is the cover on your listing)</small>}
-            <div className="photo-grid">
-              {images.map((src, i) => (
-                <figure key={src} className="photo-tile">
-                  <img src={src} alt={i === 0 ? "Cover photo" : "Restaurant photo"} />
-                  {i === 0 && <span className="photo-cover">Cover</span>}
-                  {!readonly && (
-                    <figcaption>
-                      {i > 0 && (
-                        <button type="button" onClick={() => makeCover(src)}>
-                          Make cover
-                        </button>
-                      )}
-                      <button type="button" onClick={() => remove(src)} aria-label="Remove photo">
-                        Remove
-                      </button>
-                    </figcaption>
-                  )}
-                </figure>
-              ))}
-              {!readonly && images.length < MAX_PHOTOS && (
-                <label className="photo-add">
-                  <input
-                    type="file"
-                    accept="image/*"
-                    multiple
-                    disabled={uploading}
-                    onChange={(e) => {
-                      addPhotos(e.target.files);
-                      e.target.value = "";
-                    }}
-                  />
-                  <span>{uploading ? "Uploading…" : "+ Add photos"}</span>
-                  <small>JPG, PNG or WebP</small>
-                </label>
-              )}
+          {!readonly && (
+            <div style={{ marginTop: 18 }}>
+              <PhotoManager restaurantId={r.id} images={images} onChange={setImages} hint="the first photo is the cover on your listing" />
             </div>
-          </div>
+          )}
           {error && <p className="error-text">{error}</p>}
           {!readonly && (
             <div className="form-actions">
-              <button className="primary" disabled={pending || uploading}>
-                {uploading ? "Uploading photos…" : pending ? "Saving…" : "Save restaurant"}
+              <button className="primary" disabled={pending}>
+                {pending ? "Saving…" : "Save restaurant"}
               </button>
               <Link className="outline" href="/business/restaurant">
                 Cancel
@@ -186,6 +136,17 @@ export function RestaurantForm({ r, readonly = false }: { r: Restaurant; readonl
           )}
         </fieldset>
       </form>
+      {readonly && (
+        <div style={{ marginTop: 18 }}>
+          <PhotoManager
+            restaurantId={r.id}
+            images={images}
+            onChange={savePhotos}
+            busy={saving}
+            hint="the first photo is the cover on your listing · changes save straight away"
+          />
+        </div>
+      )}
     </div>
   );
 }

@@ -23,6 +23,32 @@ const int = (form: FormData, key: string) => Math.round(Number(form.get(key)));
 // Restaurant profile
 // ---------------------------------------------------------------------------
 
+type StaffContext = NonNullable<Awaited<ReturnType<typeof staffContext>>>;
+
+// Photos must be ones uploaded to this restaurant's storage folder, ESR stock photos, or ones already on the listing.
+async function checkPhotos(ctx: StaffContext, images: string[]): Promise<string | null> {
+  if (!images.length) return "Add at least one photo.";
+  if (images.length > 10) return "You can have up to 10 photos.";
+  const bucket = `${process.env.NEXT_PUBLIC_SUPABASE_URL}/storage/v1/object/public/restaurant-images/`;
+  const { data: current } = await ctx.supabase.from("restaurants").select("images").eq("id", ctx.restaurantId).single();
+  const allowed = (x: string) =>
+    x.startsWith(`${bucket}${ctx.restaurantId}/`) || x.startsWith(`${bucket}stock/`) || (current?.images ?? []).includes(x);
+  return images.every(allowed) ? null : "Add photos with the upload button.";
+}
+
+/** Save just the photo list (first = cover), from the photo manager on the My restaurant page. */
+export async function saveRestaurantPhotos(images: string[]): Promise<ActionResult> {
+  const ctx = await staffContext();
+  if (!ctx) return NO_ACCESS;
+  if (!Array.isArray(images) || images.some((x) => typeof x !== "string")) return { ok: false, error: "Invalid photos." };
+  const photoError = await checkPhotos(ctx, images);
+  if (photoError) return { ok: false, error: photoError };
+  const { error } = await ctx.supabase.from("restaurants").update({ images }).eq("id", ctx.restaurantId);
+  if (error) return { ok: false, error: error.message };
+  revalidatePath("/", "layout");
+  return { ok: true, message: "Photos saved." };
+}
+
 export async function updateRestaurant(_: ActionResult | null, form: FormData): Promise<ActionResult> {
   const ctx = await staffContext();
   if (!ctx) return NO_ACCESS;
@@ -31,14 +57,8 @@ export async function updateRestaurant(_: ActionResult | null, form: FormData): 
   if (!categories.length) return { ok: false, error: "Choose at least one restaurant category." };
 
   const images = str(form, "images").split("\n").map((x) => x.trim()).filter(Boolean);
-  if (!images.length) return { ok: false, error: "Add at least one photo." };
-  if (images.length > 10) return { ok: false, error: "You can have up to 10 photos." };
-  // Photos must be ones uploaded to this restaurant's storage folder, ESR stock photos, or ones already on the listing.
-  const bucket = `${process.env.NEXT_PUBLIC_SUPABASE_URL}/storage/v1/object/public/restaurant-images/`;
-  const { data: current } = await ctx.supabase.from("restaurants").select("images").eq("id", ctx.restaurantId).single();
-  const allowed = (x: string) =>
-    x.startsWith(`${bucket}${ctx.restaurantId}/`) || x.startsWith(`${bucket}stock/`) || (current?.images ?? []).includes(x);
-  if (!images.every(allowed)) return { ok: false, error: "Add photos with the upload button." };
+  const photoError = await checkPhotos(ctx, images);
+  if (photoError) return { ok: false, error: photoError };
 
   const latRaw = str(form, "lat");
   const lngRaw = str(form, "lng");
