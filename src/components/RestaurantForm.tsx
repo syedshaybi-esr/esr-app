@@ -1,45 +1,55 @@
 "use client";
 
 import Link from "next/link";
-import { startTransition, useActionState, useState } from "react";
+import { useActionState, useState } from "react";
 import { updateRestaurant } from "@/app/actions/business";
 import { createClient } from "@/lib/supabase/client";
 import { CATEGORIES, CITIES } from "@/lib/format";
+import { shrinkImage } from "@/lib/image";
 import type { Restaurant } from "@/lib/types";
 
-const TYPES = ["image/jpeg", "image/png", "image/webp"];
+const MAX_PHOTOS = 10;
 
 export function RestaurantForm({ r, readonly = false }: { r: Restaurant; readonly?: boolean }) {
   const [state, formAction, pending] = useActionState(updateRestaurant, null);
+  const [images, setImages] = useState<string[]>(r.images);
   const [uploadError, setUploadError] = useState<string | null>(null);
   const [uploading, setUploading] = useState(false);
 
-  async function submit(form: FormData) {
+  // Photos upload straight to Supabase storage (restaurant-images/<restaurant id>/…) as soon as they're picked; the
+  // list of photo URLs is saved with the rest of the form.
+  async function addPhotos(files: FileList | null) {
+    const picked = Array.from(files ?? []).filter((f) => f.type.startsWith("image/"));
+    if (!picked.length) return;
     setUploadError(null);
-    const files = (form.getAll("uploads") as File[]).filter((f) => f.size > 0);
-    form.delete("uploads");
-    if (files.length > 5 || files.some((f) => f.size > 1_048_576 || !TYPES.includes(f.type))) {
-      return setUploadError("Upload up to 5 JPG, PNG or WebP images, each under 1 MB.");
-    }
-    if (files.length) {
-      setUploading(true);
-      const supabase = createClient();
-      const urls: string[] = [];
-      for (const file of files) {
-        const ext = file.name.split(".").pop()?.toLowerCase() || "jpg";
-        const path = `${r.id}/${crypto.randomUUID()}.${ext}`;
-        const { error } = await supabase.storage.from("restaurant-images").upload(path, file, { contentType: file.type });
-        if (error) {
-          setUploading(false);
-          return setUploadError(`Upload failed: ${error.message}`);
-        }
-        urls.push(supabase.storage.from("restaurant-images").getPublicUrl(path).data.publicUrl);
+    if (images.length + picked.length > MAX_PHOTOS) return setUploadError(`You can have up to ${MAX_PHOTOS} photos.`);
+    setUploading(true);
+    const supabase = createClient();
+    const added: string[] = [];
+    try {
+      for (const file of picked) {
+        const blob = await shrinkImage(file);
+        const path = `${r.id}/${crypto.randomUUID()}.jpg`;
+        const { error } = await supabase.storage.from("restaurant-images").upload(path, blob, { contentType: "image/jpeg" });
+        if (error) throw new Error(`Upload failed: ${error.message}`);
+        added.push(supabase.storage.from("restaurant-images").getPublicUrl(path).data.publicUrl);
       }
+    } catch (e) {
+      setUploadError(e instanceof Error ? e.message : "Upload failed.");
+    } finally {
+      if (added.length) setImages((list) => [...list, ...added]);
       setUploading(false);
-      const existing = String(form.get("images") || "").trim();
-      form.set("images", [existing, ...urls].filter(Boolean).join("\n"));
     }
-    startTransition(() => formAction(form));
+  }
+
+  const makeCover = (src: string) => setImages((list) => [src, ...list.filter((x) => x !== src)]);
+  const remove = (src: string) => setImages((list) => list.filter((x) => x !== src));
+
+  function submit(form: FormData) {
+    setUploadError(null);
+    if (!images.length) return setUploadError("Add at least one photo.");
+    form.set("images", images.join("\n"));
+    formAction(form);
   }
 
   const error = uploadError || (state && !state.ok ? state.error : null);
@@ -123,27 +133,51 @@ export function RestaurantForm({ r, readonly = false }: { r: Restaurant; readonl
               Description
               <textarea name="description" required defaultValue={r.description} />
             </label>
-            <label className="field wide">
-              Image URLs (one HTTPS URL per line)
-              <textarea name="images" defaultValue={r.images.join("\n")} />
-            </label>
-            {!readonly && (
-              <label className="field wide">
-                Upload restaurant images (up to 5, 1 MB each)
-                <input name="uploads" type="file" accept="image/png,image/jpeg,image/webp" multiple />
-              </label>
-            )}
           </div>
-          <div className="gallery" style={{ margin: "18px 0" }}>
-            {r.images.map((src) => (
-              <img key={src} src={src} alt="Restaurant image" />
-            ))}
+          <div className="field" style={{ marginTop: 18 }}>
+            Photos {!readonly && <small>(the first photo is the cover on your listing)</small>}
+            <div className="photo-grid">
+              {images.map((src, i) => (
+                <figure key={src} className="photo-tile">
+                  <img src={src} alt={i === 0 ? "Cover photo" : "Restaurant photo"} />
+                  {i === 0 && <span className="photo-cover">Cover</span>}
+                  {!readonly && (
+                    <figcaption>
+                      {i > 0 && (
+                        <button type="button" onClick={() => makeCover(src)}>
+                          Make cover
+                        </button>
+                      )}
+                      <button type="button" onClick={() => remove(src)} aria-label="Remove photo">
+                        Remove
+                      </button>
+                    </figcaption>
+                  )}
+                </figure>
+              ))}
+              {!readonly && images.length < MAX_PHOTOS && (
+                <label className="photo-add">
+                  <input
+                    type="file"
+                    accept="image/*"
+                    multiple
+                    disabled={uploading}
+                    onChange={(e) => {
+                      addPhotos(e.target.files);
+                      e.target.value = "";
+                    }}
+                  />
+                  <span>{uploading ? "Uploading…" : "+ Add photos"}</span>
+                  <small>JPG, PNG or WebP</small>
+                </label>
+              )}
+            </div>
           </div>
           {error && <p className="error-text">{error}</p>}
           {!readonly && (
             <div className="form-actions">
               <button className="primary" disabled={pending || uploading}>
-                {uploading ? "Uploading images…" : pending ? "Saving…" : "Save restaurant"}
+                {uploading ? "Uploading photos…" : pending ? "Saving…" : "Save restaurant"}
               </button>
               <Link className="outline" href="/business/restaurant">
                 Cancel

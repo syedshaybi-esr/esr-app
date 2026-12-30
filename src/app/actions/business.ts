@@ -31,8 +31,14 @@ export async function updateRestaurant(_: ActionResult | null, form: FormData): 
   if (!categories.length) return { ok: false, error: "Choose at least one restaurant category." };
 
   const images = str(form, "images").split("\n").map((x) => x.trim()).filter(Boolean);
-  if (images.some((x) => !/^https:\/\//.test(x))) return { ok: false, error: "Image URLs must begin with https://" };
-  if (!images.length) return { ok: false, error: "Add at least one restaurant image." };
+  if (!images.length) return { ok: false, error: "Add at least one photo." };
+  if (images.length > 10) return { ok: false, error: "You can have up to 10 photos." };
+  // Photos must be ones uploaded to this restaurant's storage folder, ESR stock photos, or ones already on the listing.
+  const bucket = `${process.env.NEXT_PUBLIC_SUPABASE_URL}/storage/v1/object/public/restaurant-images/`;
+  const { data: current } = await ctx.supabase.from("restaurants").select("images").eq("id", ctx.restaurantId).single();
+  const allowed = (x: string) =>
+    x.startsWith(`${bucket}${ctx.restaurantId}/`) || x.startsWith(`${bucket}stock/`) || (current?.images ?? []).includes(x);
+  if (!images.every(allowed)) return { ok: false, error: "Add photos with the upload button." };
 
   const latRaw = str(form, "lat");
   const lngRaw = str(form, "lng");
