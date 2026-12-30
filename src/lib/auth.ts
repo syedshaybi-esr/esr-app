@@ -4,11 +4,15 @@ import { redirect } from "next/navigation";
 import { createClient } from "./supabase/server";
 import type { Profile, Restaurant, StaffMembership } from "./types";
 
+export type SessionUser = { id: string; email?: string };
+
 export const getSession = cache(async () => {
   const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
+  // getClaims verifies the session token locally against the project's signing key (ES256), so pages don't wait on a
+  // round trip to Supabase Auth. The proxy has already refreshed the session cookie.
+  const { data } = await supabase.auth.getClaims();
+  const claims = data?.claims;
+  const user: SessionUser | null = claims?.sub ? { id: claims.sub, email: typeof claims.email === "string" ? claims.email : undefined } : null;
   if (!user) return { supabase, user: null, profile: null };
   const { data: profile } = await supabase
     .from("profiles")

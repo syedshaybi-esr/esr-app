@@ -1,3 +1,4 @@
+import { Photo } from "@/components/Photo";
 import Link from "next/link";
 import { fallbackImage, money, placeLabel } from "@/lib/format";
 import type { Offer, Restaurant } from "@/lib/types";
@@ -8,7 +9,7 @@ export function RestaurantCard({ r, offer, saved }: { r: Restaurant; offer?: Off
     <article className="card">
       <div className="pic">
         <Link href={`/restaurants/${r.id}`}>
-          <img src={r.images[0] || fallbackImage(r)} alt={r.name} loading="lazy" />
+          <Photo src={r.images[0] || fallbackImage(r)} alt={r.name} width={760} height={370} sizes="(max-width: 750px) 92vw, 400px" quality={70} />
         </Link>
         <SaveButton restaurantId={r.id} initialSaved={saved} />
         {offer && <span className="badge">{offer.discount_percent}% OFF · DINE-IN</span>}

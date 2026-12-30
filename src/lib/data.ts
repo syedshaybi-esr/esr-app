@@ -8,7 +8,12 @@ type Client = Awaited<ReturnType<typeof createClient>>;
 /** Active restaurants with their live offers (RLS hides inactive restaurants from the public). */
 export async function getDiscoverData(supabase: Client) {
   const [{ data: restaurants }, { data: offers }] = await Promise.all([
-    supabase.from("restaurants").select("*").eq("status", "active").order("name"),
+    supabase
+      .from("restaurants")
+      // Only what the cards, search and map need: keeps the home page payload small.
+      .select("id,name,city,area,address,lat,lng,categories,images,price_per_person,status")
+      .eq("status", "active")
+      .order("name"),
     supabase.from("offers").select("*").eq("status", "active"),
   ]);
   return {

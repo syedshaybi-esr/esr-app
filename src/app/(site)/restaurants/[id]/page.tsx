@@ -1,3 +1,4 @@
+import { Photo } from "@/components/Photo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ClaimButton } from "@/components/ClaimButton";
@@ -61,12 +62,12 @@ export default async function RestaurantPage({ params }: PageProps<"/restaurants
           </p>
           <SaveButton restaurantId={r.id} initialSaved={savedIds.includes(r.id)} variant="outline" />
         </div>
-        <img src={r.images[0] || fallbackImage(r)} alt={r.name} />
+        <Photo src={r.images[0] || fallbackImage(r)} alt={r.name} width={1200} height={760} sizes="(max-width: 750px) 92vw, 600px" quality={70} preload fetchPriority="high" />
       </section>
       {r.images.length > 1 && (
         <div className="gallery">
           {r.images.slice(1).map((src) => (
-            <img key={src} src={src} alt="Restaurant gallery" />
+            <Photo key={src} src={src} alt="Restaurant gallery" width={220} height={160} quality={70} />
           ))}
         </div>
       )}

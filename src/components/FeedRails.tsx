@@ -1,5 +1,6 @@
 "use client";
 
+import { Photo } from "@/components/Photo";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import type { Offer, Restaurant } from "@/lib/types";
@@ -8,7 +9,7 @@ import { readVisits } from "./RecentVisits";
 function RailPlace({ place, detail }: { place: Restaurant; detail?: string }) {
   return (
     <Link className="feed-rail-place" href={`/restaurants/${place.id}`}>
-      {place.images[0] ? <img src={place.images[0]} alt="" loading="lazy" /> : <span className="feed-rail-placeholder" />}
+      {place.images[0] ? <Photo src={place.images[0]} alt="" width={78} height={78} quality={70} /> : <span className="feed-rail-placeholder" />}
       <span>
         <strong>{place.name}</strong>
         <small>{detail || [place.area, place.city].filter(Boolean).join(", ")}</small>

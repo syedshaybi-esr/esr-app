@@ -1,3 +1,4 @@
+import { Photo } from "@/components/Photo";
 import Link from "next/link";
 import { Discover } from "@/components/Discover";
 import { getSession } from "@/lib/auth";
@@ -37,7 +38,7 @@ export default async function DiscoverPage() {
           </p>
         </div>
         <div className="heroimage">
-          <img src={FALLBACK_IMAGES[0]} alt="Freshly grilled food" />
+          <Photo src={FALLBACK_IMAGES[0]} alt="Freshly grilled food" width={1200} height={760} sizes="(max-width: 750px) 92vw, 600px" quality={70} preload fetchPriority="high" />
           <div className="photo-tag">
             <span className="label">GOOD FOOD. GREAT COMPANY.</span>
             <strong>More flavour. More value.</strong>

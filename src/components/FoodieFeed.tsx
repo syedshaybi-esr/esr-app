@@ -1,3 +1,4 @@
+import { Photo } from "@/components/Photo";
 import Link from "next/link";
 import type { Offer, Restaurant, Review } from "@/lib/types";
 import { ActivityRail, DiscoveryRail } from "./FeedRails";
@@ -39,7 +40,7 @@ export function FoodieFeed({
                     </Link>
                   </div>
                   <Link className="feed-photo" href={`/feed/${review.id}`}>
-                    {p.images[0] && <img src={p.images[0]} alt={`Food at ${p.name}`} loading={index === 0 ? "eager" : "lazy"} />}
+                    {p.images[0] && <Photo src={p.images[0]} alt={`Food at ${p.name}`} width={1220} height={915} sizes="(max-width: 640px) 100vw, 610px" quality={70} loading={index === 0 ? "eager" : "lazy"} />}
                     <span className="feed-rating">★ {Number(review.rating).toFixed(1)}</span>
                   </Link>
                   {review.body?.trim() && <p className="feed-comment">{review.body}</p>}
