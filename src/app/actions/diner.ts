@@ -24,7 +24,9 @@ export async function toggleSaved(restaurantId: string): Promise<ActionResult & 
   return { ok: true, saved: !existing };
 }
 
-export async function claimOffer(_: ActionResult | null, form: FormData): Promise<ActionResult> {
+export type ClaimResult = { ok: true; code: string; message?: string } | { ok: false; error: string };
+
+export async function claimOffer(_: ClaimResult | null, form: FormData): Promise<ClaimResult> {
   const { supabase, user } = await getSession();
   if (!user) return { ok: false, error: "Sign in as a diner to avail a discount." };
 
@@ -33,7 +35,7 @@ export async function claimOffer(_: ActionResult | null, form: FormData): Promis
   if (![1, 2, 3, 4, 5].includes(rating)) return { ok: false, error: "Choose an overall rating." };
   if (body.length < 10) return { ok: false, error: "Tell other diners a little more (at least 10 characters)." };
 
-  const { error } = await supabase.rpc("claim_offer", {
+  const { data, error } = await supabase.rpc("claim_offer", {
     p_offer_id: String(form.get("offerId")),
     p_rating: rating,
     p_body: body,
@@ -42,7 +44,8 @@ export async function claimOffer(_: ActionResult | null, form: FormData): Promis
 
   revalidatePath("/vouchers");
   revalidatePath("/feed");
-  return { ok: true };
+  const voucher = (Array.isArray(data) ? data[0] : data) as { code?: string } | null;
+  return { ok: true, code: voucher?.code ?? "" };
 }
 
 export async function updateProfile(_: ActionResult | null, form: FormData): Promise<ActionResult> {
