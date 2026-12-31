@@ -1,11 +1,10 @@
 import Link from "next/link";
 import { ProfileForm } from "@/components/ProfileForm";
 import { SignOutButton } from "@/components/SignOutButton";
-import { getStaff, requireDiner } from "@/lib/auth";
+import { requireDiner } from "@/lib/auth";
 
 export default async function AccountPage() {
   const { user, profile } = await requireDiner("/account");
-  const staff = await getStaff();
   const name = profile?.full_name || user.email || "";
 
   return (
@@ -26,7 +25,6 @@ export default async function AccountPage() {
           <Link className="outline" href="/my-reviews">My reviews →</Link>
           <Link className="outline" href="/vouchers">My discounts →</Link>
           <Link className="outline" href="/saved">Saved restaurants →</Link>
-          {staff?.status === "active" && <Link className="outline" href="/business/overview">Restaurant workspace →</Link>}
         </div>
       </div>
     </>

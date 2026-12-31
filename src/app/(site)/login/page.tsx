@@ -34,10 +34,6 @@ export default async function LoginPage({ searchParams }: PageProps<"/login">) {
             </form>
           </>
         )}
-        <p style={{ fontSize: 12 }}>
-          Restaurant teams: use the <a href="/business" style={{ textDecoration: "underline" }}>Business workspace</a> with the email address
-          registered by your ESR admin.
-        </p>
       </div>
       <DevSignIn next={next} defaultEmail="diner@esr.test" />
     </section>
