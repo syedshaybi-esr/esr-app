@@ -27,6 +27,11 @@ export default async function RestaurantPage({ params }: PageProps<"/restaurants
   ]);
   if (!r) return <div className="empty">Restaurant not found.</div>;
 
+  // The big tile already shows the percentage, so "20% off the complete menu" becomes "On the complete menu".
+  const offerScope = (o: Offer) => {
+    const rest = o.title.replace(new RegExp(`^\\s*${o.discount_percent}\\s*%\\s*off\\s*(on\\s+)?`, "i"), "").trim();
+    return rest && rest !== o.title.trim() ? `On ${rest}` : o.title;
+  };
   const live = ((offers ?? []) as Offer[]).filter((o) => isOfferLive(o));
   const dishes = (menu ?? []) as MenuItem[];
   const hasCoords = Number.isFinite(r.lat) && Number.isFinite(r.lng) && (r.lat !== 0 || r.lng !== 0);
@@ -87,7 +92,7 @@ export default async function RestaurantPage({ params }: PageProps<"/restaurants
                   </strong>
                   <div>
                     <span className="label">ESR DISCOUNT · {o.available_days.toUpperCase()}</span>
-                    <h2>{o.title}</h2>
+                    <h2>{offerScope(o)}</h2>
                   </div>
                 </div>
                 <ul className="rp-offer-terms">

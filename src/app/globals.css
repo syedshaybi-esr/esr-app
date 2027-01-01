@@ -255,3 +255,6 @@ select:disabled{cursor:not-allowed;opacity:.6}
   .rp-actions>*{text-align:center;padding:10px 6px;font-size:13px}
   .rp-section,.rp-info,.rp-offer{padding:18px}
 }
+.rp-photos.n4 img:nth-child(4){grid-column:span 2}
+.rp-offer-top>strong{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;font-size:34px;line-height:1;letter-spacing:-1px}
+.rp-offer-top>strong small{margin:0;font-size:11px;letter-spacing:2.5px;line-height:1;opacity:.9}
