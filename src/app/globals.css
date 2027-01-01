@@ -132,3 +132,126 @@ header .logo,.footer-brand .logo{display:inline-flex;line-height:0;color:#c0202e
 .esr-logo{display:block;height:52px;width:auto}
 .footer-brand .esr-logo{height:74px}
 @media(max-width:700px){header .esr-logo{height:44px}}
+
+/* ---- whole-card link ---- */
+.card{position:relative;cursor:pointer}
+.card .card-link::after{content:"";position:absolute;inset:0;z-index:1}
+.card .card-link:focus-visible{outline:none}
+.card .card-link:focus-visible::after{outline:2px solid #bb3542;outline-offset:-2px;border-radius:16px}
+.card .save{z-index:2}
+.card .cardcontent{padding:16px 20px 18px}
+.card .meta{margin:7px 0 0}
+.card:hover h3{color:#a33746}
+
+/* ---- dropdowns ---- */
+:root{--chevron:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23a33746' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+select:not([multiple]){appearance:none;-webkit-appearance:none;background-color:#fff;background-image:var(--chevron);background-repeat:no-repeat;background-position:right 14px center;background-size:12px 8px;padding-right:40px;border:1px solid #ecd9d6;border-radius:10px;color:#4b2026;cursor:pointer;transition:border-color .15s,box-shadow .15s}
+select:not([multiple]):hover{border-color:#d9a9ae;background:#fff8f6 var(--chevron) no-repeat right 14px center/12px 8px}
+select:not([multiple]):focus-visible{outline:none;border-color:#bb3542;box-shadow:0 0 0 3px #bb354226}
+select:disabled{cursor:not-allowed;opacity:.6}
+/* Styled option list where the browser supports it (Chrome/Edge); others keep their native list. */
+@supports (appearance:base-select){
+  select:not([multiple]){appearance:base-select}
+  select::picker-icon{display:none}
+  select::picker(select){appearance:base-select;border:1px solid #ecd9d6;border-radius:12px;padding:6px;margin-top:6px;background:#fff;box-shadow:0 14px 34px #4b202622;min-width:anchor-size(width);max-height:min(340px,60vh);overflow:auto}
+  select option{padding:10px 12px;border-radius:8px;color:#4b2026;font-size:15px;cursor:pointer;gap:10px}
+  select option:hover,select option:focus-visible{background:#fbefec;outline:none}
+  select option:checked{background:#fbe1dd;color:#8e2637;font-weight:600}
+  select option::checkmark{content:"✓";color:#bb3542;order:1;margin-left:auto}
+  select option[value=""]{display:none} /* placeholder: shown in the field, not offered as a choice */
+}
+
+/* ---- foodie feed: compact review cards ---- */
+.foodie-feed .feed-grid{gap:12px}
+.foodie-feed .feed-compact{padding:14px 16px;border-radius:14px;box-shadow:0 2px 10px #7526320a}
+.foodie-feed .feed-compact:hover{transform:none;box-shadow:0 6px 18px #75263214}
+.feed-place{display:flex;align-items:center;gap:12px}
+.feed-thumb{flex:0 0 52px;width:52px;height:52px;border-radius:12px;overflow:hidden;background:#f5ded9;display:block}
+.feed-thumb img{width:100%;height:100%;object-fit:cover;object-position:50% 46%;transform:scale(1.6);display:block}
+.feed-place-text{min-width:0;flex:1}
+.feed-place-name{display:block;font-family:Fraunces;font-size:17px;font-weight:500;color:#4b2026;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.feed-place-name:hover{color:#a33746}
+.feed-place-text small{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px;color:#916970;margin-top:3px}
+.feed-chip{background:#fbe1dd;color:#8e2637;font-size:10px;font-weight:700;letter-spacing:.5px;padding:2px 7px;border-radius:999px}
+.feed-score{text-align:right;flex-shrink:0}
+.feed-score .feed-stars{font-size:14px;letter-spacing:1px;display:block}
+.feed-score small{font-size:11px;color:#a08287}
+.foodie-feed .feed-compact .feed-comment{margin:10px 0 0;font-size:15px;line-height:1.6;color:#4b2026}
+.foodie-feed .feed-compact .feed-reply{margin-top:10px}
+.feed-author{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:12px;color:#7a5a60;font-weight:600}
+.foodie-feed .feed-author .feed-initial{width:22px;height:22px;font-size:11px}
+@media(max-width:520px){.feed-place-name{font-size:16px}.feed-thumb{flex-basis:46px;width:46px;height:46px}}
+
+/* ---- restaurant page ---- */
+.rp-back{display:inline-block;font-size:13px;color:#865e65;margin-bottom:18px}
+.rp-back:hover{color:#a33746}
+.rp-head{display:flex;align-items:center;gap:22px;background:#fff;border:1px solid #efddda;border-radius:20px;padding:22px 24px;box-shadow:0 6px 24px #7526320a}
+.rp-logo{flex:0 0 96px;width:96px;height:96px;border-radius:20px;overflow:hidden;background:#f5ded9;box-shadow:0 4px 14px #4b202622}
+.rp-logo img{width:100%;height:100%;object-fit:cover;display:block}
+.rp-logo.is-logo img{object-position:50% 46%;transform:scale(1.6)}
+.rp-title{flex:1;min-width:0}
+.rp-title h1{font-size:clamp(28px,3.4vw,42px);letter-spacing:-1px;margin:6px 0 8px;line-height:1.1}
+.rp-facts{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;font-size:14px;color:#7a5a60}
+.rp-rating{color:#4b2026;font-weight:700}.rp-rating small{font-weight:400;color:#916970}
+.rp-chip{background:#bb3542;color:#fff;font-size:11px;font-weight:700;letter-spacing:.6px;padding:4px 10px;border-radius:999px}
+.rp-actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+.rp-actions .outline{margin:0;border-radius:999px;padding:10px 18px;font-size:14px;white-space:nowrap}
+.rp-layout{display:grid;grid-template-columns:minmax(0,1fr) 370px;gap:28px;margin-top:24px;align-items:start}
+.rp-main{grid-column:1;grid-row:1;min-width:0}
+.rp-side{grid-column:2;grid-row:1;position:sticky;top:100px;display:grid;gap:16px}
+.rp-offer{background:linear-gradient(160deg,#fff 0%,#fff3f0 100%);border:1px solid #efcfca;border-radius:20px;padding:22px;box-shadow:0 10px 30px #7526321a}
+.rp-offer-top{display:flex;gap:16px;align-items:center}
+.rp-offer-top>strong{flex-shrink:0;display:grid;place-items:center;width:86px;height:86px;border-radius:18px;background:#bb3542;color:#fff;font:600 30px/1 Fraunces;text-align:center}
+.rp-offer-top>strong small{display:block;font:700 11px 'DM Sans',sans-serif;letter-spacing:2px;margin-top:2px}
+.rp-offer-top h2{font-size:21px;line-height:1.25;margin:5px 0 0}
+.rp-offer-terms{list-style:none;padding:0;margin:16px 0;display:grid;gap:7px;font-size:13px;color:#7a5a60;line-height:1.5}
+.rp-offer-terms li{padding-left:18px;position:relative}
+.rp-offer-terms li::before{content:"✓";position:absolute;left:0;color:#bb3542;font-weight:700}
+.rp-offer .primary{width:100%;padding:15px 22px;font-size:15px;border-radius:12px;box-shadow:0 8px 20px #bb354233;cursor:pointer}
+.rp-steps{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;font-size:11px;color:#865e65;text-align:center;line-height:1.35}
+.rp-steps b{display:grid;place-items:center;width:24px;height:24px;margin:0 auto 5px;border-radius:50%;background:#fbe1dd;color:#8e2637;font-size:11px}
+.rp-offer-none p{margin:8px 0 0;font-size:14px;line-height:1.6;color:#7a5a60}
+.rp-info{background:#fff;border:1px solid #efddda;border-radius:20px;padding:20px 22px}
+.rp-info h3{font-size:19px;margin:0 0 10px}
+.rp-info dl{margin:0;display:grid}
+.rp-info dl>div{display:grid;grid-template-columns:96px 1fr;gap:10px;padding:10px 0;border-top:1px solid #f4e7e4;font-size:13px;line-height:1.5}
+.rp-info dl>div:first-child{border-top:0}
+.rp-info dt{color:#a08287}
+.rp-info dd{margin:0;color:#4b2026;overflow-wrap:anywhere}
+.rp-info dd a{color:#a33746;font-weight:600}
+.rp-info dd a:hover{text-decoration:underline}
+.rp-info dd>a{display:block;margin-top:3px}
+.rp-photos{display:grid;gap:8px;grid-template-columns:2fr 1fr 1fr;grid-auto-rows:150px;border-radius:18px;overflow:hidden;margin-bottom:22px}
+.rp-photos img{width:100%;height:100%;object-fit:cover;display:block}
+.rp-photos img:first-child{grid-row:span 2}
+.rp-photos.n1{grid-template-columns:1fr;grid-auto-rows:300px}.rp-photos.n1 img:first-child{grid-row:auto}
+.rp-photos.n2{grid-template-columns:1fr 1fr;grid-auto-rows:260px}.rp-photos.n2 img:first-child{grid-row:auto}
+.rp-photos.n3{grid-template-columns:2fr 1fr}
+.rp-section{background:#fff;border:1px solid #efddda;border-radius:20px;padding:22px 24px;margin-bottom:22px}
+.rp-section h2{font-size:24px;margin:0 0 10px}
+.rp-section>p{margin:0;line-height:1.7;color:#6b4a50}
+.rp-menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.rp-menu .panel{margin:0;padding:16px}
+.rp-main .restaurant-reviews{margin-top:0}
+@media(max-width:980px){
+  .rp-layout{grid-template-columns:1fr;gap:20px}
+  /* One column: offer first, then photos, about, menu and reviews, then details. */
+  .rp-side{display:contents}
+  .rp-side,.rp-main{grid-column:1;grid-row:auto;position:static}
+  .rp-offer{order:1}.rp-main{order:2}.rp-info{order:3}
+  .rp-main>:last-child{margin-bottom:0}
+  .rp-head{flex-wrap:wrap}
+  .rp-actions{width:100%;justify-content:flex-start}
+}
+@media(max-width:560px){
+  .rp-head{padding:18px;gap:14px}
+  .rp-logo{flex-basis:72px;width:72px;height:72px;border-radius:16px}
+  .rp-title h1{font-size:26px}
+  .rp-photos{grid-template-columns:1fr 1fr;grid-auto-rows:120px}
+  .rp-photos img:first-child{grid-column:span 2;grid-row:auto}
+  .rp-photos.n1 img:first-child,.rp-photos.n2 img:first-child{grid-column:auto}
+  .rp-menu{grid-template-columns:1fr}
+  .rp-actions{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .rp-actions>*{text-align:center;padding:10px 6px;font-size:13px}
+  .rp-section,.rp-info,.rp-offer{padding:18px}
+}

@@ -53,40 +53,37 @@ export function FoodieFeed({
               const name = review.author_name?.trim() || "Diner";
               const offer = offers.find((o) => o.restaurant_id === p.id);
               return (
-                <article className="feed-review" key={review.id}>
-                  <header className="feed-credit">
+                <article className="feed-review feed-compact" key={review.id}>
+                  <div className="feed-place">
+                    <Link className="feed-thumb" href={`/restaurants/${p.id}`} aria-hidden="true" tabIndex={-1}>
+                      {p.images[0] && <Photo src={p.images[0]} alt="" width={112} height={112} sizes="56px" quality={70} loading={index < 6 ? "eager" : "lazy"} />}
+                    </Link>
+                    <div className="feed-place-text">
+                      <Link className="feed-place-name" href={`/restaurants/${p.id}`}>
+                        {p.name}
+                      </Link>
+                      <small>
+                        {[p.area, p.categories[0]].filter(Boolean).join(" · ")}
+                        {offer && <b className="feed-chip">{offer.discount_percent}% OFF</b>}
+                      </small>
+                    </div>
+                    <div className="feed-score">
+                      <Stars rating={Number(review.rating)} />
+                      <small>{pktDate(review.created_at, { day: "numeric", month: "short" })}</small>
+                    </div>
+                  </div>
+                  {review.body?.trim() && <p className="feed-comment">{review.body}</p>}
+                  {review.reply && (
+                    <div className="feed-reply">
+                      <b>Response from {p.name}</b>
+                      <p>{review.reply}</p>
+                    </div>
+                  )}
+                  <div className="feed-author">
                     <span className="feed-initial" aria-hidden="true">
                       {name[0].toUpperCase()}
                     </span>
-                    <div>
-                      <strong>{name}</strong>
-                      <small>
-                        reviewed <Link href={`/restaurants/${p.id}`}>{p.name}</Link> · {pktDate(review.created_at, { day: "numeric", month: "short" })}
-                      </small>
-                    </div>
-                  </header>
-                  <Link className="feed-photo" href={`/restaurants/${p.id}`}>
-                    {p.images[0] && (
-                      <Photo src={p.images[0]} alt={`Food at ${p.name}`} width={1220} height={763} sizes="(max-width: 640px) 100vw, 610px" quality={70} loading={index < 2 ? "eager" : "lazy"} />
-                    )}
-                    {offer && <span className="feed-offer">{offer.discount_percent}% OFF</span>}
-                  </Link>
-                  <div className="feed-body">
-                    <Stars rating={Number(review.rating)} />
-                    {review.body?.trim() && <p className="feed-comment">{review.body}</p>}
-                    {review.reply && (
-                      <div className="feed-reply">
-                        <b>Response from {p.name}</b>
-                        <p>{review.reply}</p>
-                      </div>
-                    )}
-                    <div className="feed-footer">
-                      <span>
-                        {[p.area, p.city].filter(Boolean).join(", ")}
-                        {p.categories[0] ? ` · ${p.categories[0]}` : ""}
-                      </span>
-                      <Link href={`/restaurants/${p.id}`}>View restaurant →</Link>
-                    </div>
+                    <span>{name}</span>
                   </div>
                 </article>
               );

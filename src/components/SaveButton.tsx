@@ -34,8 +34,8 @@ export function SaveButton({
 
   if (variant === "outline") {
     return (
-      <button type="button" className="outline" onClick={onClick} disabled={pending}>
-        {saved ? "♥ Saved" : "♡ Save restaurant"}
+      <button type="button" className="outline" onClick={onClick} disabled={pending} aria-pressed={saved} aria-label={saved ? "Remove from saved" : "Save restaurant"}>
+        {saved ? "♥ Saved" : "♡ Save"}
       </button>
     );
   }
