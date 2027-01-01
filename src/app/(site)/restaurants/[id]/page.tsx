@@ -34,7 +34,7 @@ export default async function RestaurantPage({ params }: PageProps<"/restaurants
 
   return (
     <>
-      <RememberVisit restaurantId={r.id} />
+      <RememberVisit restaurantId={r.id} signedIn={!!user} />
       <Link href="/">← Back to restaurants</Link>
       <section className="hero">
         <div>

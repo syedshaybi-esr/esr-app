@@ -8,6 +8,7 @@ import { useToast } from "./Toast";
 
 type Mode = "all" | "nearby" | "latest";
 const MODE_KEY = "esr-discovery-mode";
+const PAGE = 12;
 
 function hasCoordinates(r: Restaurant) {
   return Number.isFinite(r.lat) && Number.isFinite(r.lng) && (r.lat !== 0 || r.lng !== 0);
@@ -38,6 +39,7 @@ export function Discover({
   const [category, setCategory] = useState("All");
   const [mode, setMode] = useState<Mode>("all");
   const [position, setPosition] = useState<GeolocationCoordinates | null>(null);
+  const [limit, setLimit] = useState(PAGE);
 
   useEffect(() => {
     // Restore the last discovery sort (client-only preference).
@@ -69,6 +71,7 @@ export function Discover({
   }, [restaurants, onlySaved, savedIds, city, category, q, mode, latestFor, position]);
 
   function chooseMode(next: Mode) {
+    setLimit(PAGE);
     if (next === "nearby") {
       if (!navigator.geolocation) return toast("Location is unavailable. Try the city filter.");
       navigator.geolocation.getCurrentPosition(
@@ -104,8 +107,8 @@ export function Discover({
         ))}
       </div>
       <div className="search">
-        <input aria-label="Search restaurants" placeholder="Restaurant, cuisine or area — e.g. Gulberg" value={q} onChange={(e) => setQ(e.target.value)} />
-        <select className="outline" aria-label="City" value={city} onChange={(e) => setCity(e.target.value)}>
+        <input aria-label="Search restaurants" placeholder="Restaurant, cuisine or area — e.g. Gulberg" value={q} onChange={(e) => (setQ(e.target.value), setLimit(PAGE))} />
+        <select className="outline" aria-label="City" value={city} onChange={(e) => (setCity(e.target.value), setLimit(PAGE))}>
           {["All cities", ...CITIES].map((c) => (
             <option key={c}>{c}</option>
           ))}
@@ -113,7 +116,7 @@ export function Discover({
       </div>
       <div className="subnav">
         {["All", ...CATEGORIES].map((c) => (
-          <button key={c} type="button" className={`chip ${c === category ? "active" : ""}`} onClick={() => setCategory(c)}>
+          <button key={c} type="button" className={`chip ${c === category ? "active" : ""}`} onClick={() => (setCategory(c), setLimit(PAGE))}>
             {c}
           </button>
         ))}
@@ -127,11 +130,23 @@ export function Discover({
         </div>
       )}
       {results.length ? (
-        <div className="cards">
-          {results.map((r) => (
-            <RestaurantCard key={r.id} r={r} offer={offerFor(r.id)} saved={savedIds.includes(r.id)} />
-          ))}
-        </div>
+        <>
+          <div className="cards">
+            {results.slice(0, limit).map((r) => (
+              <RestaurantCard key={r.id} r={r} offer={offerFor(r.id)} saved={savedIds.includes(r.id)} />
+            ))}
+          </div>
+          {results.length > limit && (
+            <div className="show-more">
+              <small>
+                Showing {limit} of {results.length} restaurants
+              </small>
+              <button type="button" className="outline" onClick={() => setLimit((n) => n + PAGE)}>
+                Show more restaurants
+              </button>
+            </div>
+          )}
+        </>
       ) : (
         <div className="empty">{onlySaved && !savedIds.length ? "Tap ♡ on a restaurant to save it here." : "No restaurants match. Try another city or cuisine."}</div>
       )}

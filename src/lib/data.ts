@@ -1,7 +1,7 @@
 import "server-only";
 import { createClient } from "./supabase/server";
 import { isOfferLive } from "./format";
-import type { Offer, Restaurant, Review } from "./types";
+import type { Offer, Rating, Restaurant, Review, View } from "./types";
 
 type Client = Awaited<ReturnType<typeof createClient>>;
 
@@ -38,4 +38,29 @@ export async function getPublishedReviews(supabase: Client, restaurantId?: strin
   if (restaurantId) query = query.eq("restaurant_id", restaurantId);
   const { data } = await query;
   return ((data ?? []) as Review[]).map((r) => ({ ...r, rating: Number(r.rating) }));
+}
+
+/** Restaurants this diner opened, newest first (synced across devices). */
+export async function getRecentViews(supabase: Client, userId: string | undefined): Promise<View[]> {
+  if (!userId) return [];
+  const { data } = await supabase
+    .from("restaurant_views")
+    .select("restaurant_id,viewed_at")
+    .eq("user_id", userId)
+    .order("viewed_at", { ascending: false })
+    .limit(12);
+  return (data ?? []).map((v) => ({ id: v.restaurant_id as string, at: Date.parse(v.viewed_at as string) }));
+}
+
+/** Average diner rating per restaurant, from published reviews. */
+export async function getRatings(supabase: Client): Promise<Record<string, Rating>> {
+  const { data } = await supabase.from("reviews").select("restaurant_id,rating").eq("status", "published").limit(5000);
+  const sums: Record<string, { total: number; count: number }> = {};
+  for (const r of data ?? []) {
+    const k = r.restaurant_id as string;
+    sums[k] ??= { total: 0, count: 0 };
+    sums[k].total += Number(r.rating);
+    sums[k].count += 1;
+  }
+  return Object.fromEntries(Object.entries(sums).map(([k, v]) => [k, { avg: v.total / v.count, count: v.count }]));
 }

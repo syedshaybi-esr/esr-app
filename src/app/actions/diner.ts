@@ -65,3 +65,13 @@ export async function updateProfile(_: ActionResult | null, form: FormData): Pro
   revalidatePath("/", "layout");
   return { ok: true, message: "Profile saved" };
 }
+
+/** Remembers that a signed-in diner opened a restaurant (feeds "Recently viewed" on every device). */
+export async function recordView(restaurantId: string): Promise<void> {
+  if (!/^[0-9a-f-]{36}$/i.test(restaurantId)) return;
+  const { supabase, user } = await getSession();
+  if (!user) return;
+  await supabase
+    .from("restaurant_views")
+    .upsert({ user_id: user.id, restaurant_id: restaurantId, viewed_at: new Date().toISOString() }, { onConflict: "user_id,restaurant_id" });
+}

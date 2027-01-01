@@ -96,3 +96,9 @@ export type StaffMembership = {
 };
 
 export type ActionResult = { ok: true; message?: string } | { ok: false; error: string };
+
+/** A restaurant the diner opened, with the time in ms. */
+export type View = { id: string; at: number };
+
+/** Average published diner rating for a restaurant. */
+export type Rating = { avg: number; count: number };

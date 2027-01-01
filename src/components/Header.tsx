@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { EsrLogo } from "./EsrLogo";
 import { getSession } from "@/lib/auth";
 import { firstName } from "@/lib/format";
 import { HeaderNav } from "./HeaderNav";
@@ -10,9 +11,8 @@ export async function Header() {
 
   return (
     <header>
-      <Link href="/" className="logo">
-        esr<span style={{ color: "#ceaa58" }}>.</span>
-        <small>EAT SLEEP REPEAT</small>
+      <Link href="/" className="logo" aria-label="ESR home">
+        <EsrLogo />
       </Link>
       <HeaderNav />
       <NotificationsButton signedIn={!!user} />

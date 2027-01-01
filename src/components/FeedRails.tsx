@@ -3,8 +3,8 @@
 import { Photo } from "@/components/Photo";
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import type { Offer, Restaurant } from "@/lib/types";
-import { readVisits } from "./RecentVisits";
+import type { Offer, Rating, Restaurant, View } from "@/lib/types";
+import { mergeVisits, readVisits } from "./RecentVisits";
 
 function RailPlace({ place, detail }: { place: Restaurant; detail?: string }) {
   return (
@@ -18,15 +18,16 @@ function RailPlace({ place, detail }: { place: Restaurant; detail?: string }) {
   );
 }
 
-function useVisits() {
-  const [visits, setVisits] = useState<string[]>([]);
+/** Recently opened restaurants: this browser merged with the signed-in diner's account history. */
+function useVisits(accountViews: View[]) {
+  const [local, setLocal] = useState<View[]>([]);
   // eslint-disable-next-line react-hooks/set-state-in-effect
-  useEffect(() => setVisits(readVisits()), []);
-  return visits;
+  useEffect(() => setLocal(readVisits()), []);
+  return mergeVisits(accountViews, local);
 }
 
-export function ActivityRail({ restaurants }: { restaurants: Restaurant[] }) {
-  const visits = useVisits();
+export function ActivityRail({ restaurants, views }: { restaurants: Restaurant[]; views: View[] }) {
+  const visits = useVisits(views);
   const recent = visits.map((id) => restaurants.find((r) => r.id === id)).filter(Boolean).slice(0, 3) as Restaurant[];
   return (
     <aside className="feed-rail" aria-label="Your dining activity">
@@ -47,24 +48,56 @@ export function ActivityRail({ restaurants }: { restaurants: Restaurant[] }) {
   );
 }
 
-export function DiscoveryRail({ restaurants, offers, savedIds }: { restaurants: Restaurant[]; offers: Offer[]; savedIds: string[] }) {
-  const visits = useVisits();
+const stars = (r: Rating) => `★ ${r.avg.toFixed(1)} · ${r.count} review${r.count === 1 ? "" : "s"}`;
+
+export function DiscoveryRail({
+  restaurants,
+  offers,
+  savedIds,
+  views,
+  ratings,
+}: {
+  restaurants: Restaurant[];
+  offers: Offer[];
+  savedIds: string[];
+  views: View[];
+  ratings: Record<string, Rating>;
+}) {
+  const visits = useVisits(views);
   const byId = (id: string) => restaurants.find((r) => r.id === id);
+  const bestOffer = (id: string) => Math.max(0, ...offers.filter((o) => o.restaurant_id === id).map((o) => o.discount_percent));
+  // Most recent interests first, so "Similar to" names the place the diner looked at last.
   const interests = [...new Set([...visits, ...savedIds])].map(byId).filter(Boolean) as Restaurant[];
-  const sortedOffers = [...offers].sort((a, b) => Date.parse(b.published_at) - Date.parse(a.published_at));
+  const seen = new Set(interests.map((r) => r.id));
 
-  const scored = restaurants
+  // 1. For you: restaurants sharing a cuisine with ones the diner viewed or saved.
+  const similar = restaurants
+    .filter((place) => !seen.has(place.id))
     .map((place) => {
-      const related = interests.find(
-        (i) => i.id !== place.id && (i.city === place.city || i.categories.some((c) => place.categories.includes(c))),
-      );
-      const score =
-        (related ? 4 : 0) + (offers.some((o) => o.restaurant_id === place.id) ? 1 : 0) - (visits.includes(place.id) || savedIds.includes(place.id) ? 2 : 0);
-      return { place, related, score };
+      const related = interests.find((i) => i.categories.some((c) => place.categories.includes(c)));
+      const shared = interests.reduce((n, i) => n + i.categories.filter((c) => place.categories.includes(c)).length, 0);
+      const rating = ratings[place.id];
+      return { place, related, score: shared * 2 + (rating ? rating.avg / 5 : 0) + (bestOffer(place.id) ? 0.5 : 0) };
     })
+    .filter((x) => x.related)
     .sort((a, b) => b.score - a.score)
-    .slice(0, 3);
+    .slice(0, 3)
+    .map(({ place, related }) => ({ place, detail: `Similar to ${related!.name}` }));
 
+  // 2. Top rated by diners, then the biggest discounts, to fill any remaining slots.
+  const taken = new Set(similar.map((x) => x.place.id));
+  const fill = restaurants
+    .filter((place) => !seen.has(place.id) && !taken.has(place.id))
+    .map((place) => {
+      const rating = ratings[place.id];
+      return { place, rating, score: rating ? rating.avg * Math.log2(rating.count + 1) : 0, offer: bestOffer(place.id) };
+    })
+    .sort((a, b) => b.score - a.score || b.offer - a.offer)
+    .slice(0, 3 - similar.length)
+    .map(({ place, rating, offer }) => ({ place, detail: rating ? stars(rating) : offer ? `${offer}% off with ESR` : "" }));
+
+  const picks = [...similar, ...fill];
+  const sortedOffers = [...offers].sort((a, b) => Date.parse(b.published_at) - Date.parse(a.published_at));
   const deals = [...new Set(sortedOffers.map((o) => o.restaurant_id))]
     .map((id) => ({ place: byId(id), offer: sortedOffers.find((o) => o.restaurant_id === id)! }))
     .filter((d) => d.place)
@@ -73,9 +106,9 @@ export function DiscoveryRail({ restaurants, offers, savedIds }: { restaurants: 
   return (
     <aside className="feed-rail feed-discovery-rail" aria-label="Restaurant recommendations">
       <div className="feed-rail-card">
-        <h2>{interests.length ? "For you" : "Worth exploring"}</h2>
-        {scored.length ? (
-          scored.map(({ place, related }) => <RailPlace key={place.id} place={place} detail={related ? `Similar to ${related.name}` : ""} />)
+        <h2>{similar.length ? "For you" : "Top rated"}</h2>
+        {picks.length ? (
+          picks.map(({ place, detail }) => <RailPlace key={place.id} place={place} detail={detail} />)
         ) : (
           <p>Explore restaurants to start discovering new places.</p>
         )}

@@ -8,6 +8,7 @@ export function HeaderNav() {
   const links: [string, string][] = [
     ["/", "Discover"],
     ["/feed", "Foodie feed"],
+    ["/saved", "Saved"],
   ];
   return (
     <nav>

@@ -1,13 +1,14 @@
 import { Suspense } from "react";
 import Link from "next/link";
+import { EsrLogo } from "@/components/EsrLogo";
+import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 
 function HeaderFallback() {
   return (
     <header>
-      <Link href="/" className="logo">
-        esr<span style={{ color: "#ceaa58" }}>.</span>
-        <small>EAT SLEEP REPEAT</small>
+      <Link href="/" className="logo" aria-label="ESR home">
+        <EsrLogo />
       </Link>
       <nav />
     </header>
@@ -21,7 +22,9 @@ export default function SiteLayout({ children }: { children: React.ReactNode }) 
         <Header />
       </Suspense>
       <main className="wrap">{children}</main>
-      <div className="demo">Pakistani dining, better together · ESR Pakistan</div>
+      <Suspense fallback={null}>
+        <Footer />
+      </Suspense>
     </>
   );
 }

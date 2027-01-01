@@ -1,3 +1,4 @@
+import { GoogleLogo } from "@/components/GoogleLogo";
 import { redirect } from "next/navigation";
 import { sendDinerMagicLink, signInWithGoogle } from "@/app/actions/auth";
 import { DevSignIn } from "@/components/DevSignIn";
@@ -28,8 +29,8 @@ export default async function LoginPage({ searchParams }: PageProps<"/login">) {
             <p style={{ textAlign: "center" }}>or</p>
             <form action={signInWithGoogle}>
               <input type="hidden" name="next" value={next} />
-              <button className="outline" style={{ width: "100%" }}>
-                <span className="google-icon">G</span> &nbsp; Continue with Google
+              <button className="outline google-button" style={{ width: "100%" }}>
+                <GoogleLogo /> Continue with Google
               </button>
             </form>
           </>
